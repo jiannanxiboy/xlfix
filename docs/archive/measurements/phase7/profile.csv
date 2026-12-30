@@ -1,0 +1,13 @@
+build,round,sheet,read_ms,filter_ms,dim_spans_ms,references_ms,cache_ms
+profile,1,xl/worksheets/sheet8.xml,278.9728,315.5009,1.2074,16.5367,13.6851
+profile,1,xl/worksheets/sheet13.xml,211.7931,231.9189,0.8062,12.407,9.7787
+profile,2,xl/worksheets/sheet8.xml,290.112,329.9443,1.3914,17.3527,14.2536
+profile,2,xl/worksheets/sheet13.xml,211.0995,230.718,0.8459,12.3755,9.9052
+profile,3,xl/worksheets/sheet8.xml,279.3271,317.3376,0.994,16.4183,12.6899
+profile,3,xl/worksheets/sheet13.xml,212.411,233.8208,1.0217,12.7213,10.0174
+miniz,1,xl/worksheets/sheet8.xml,366.2971,306.6145,0.9126,16.6453,0.0065
+miniz,1,xl/worksheets/sheet13.xml,275.4386,222.4563,0.7874,12.6884,0.0062
+miniz,2,xl/worksheets/sheet8.xml,391.4769,326.775,1.3094,17.8679,0.0084
+miniz,2,xl/worksheets/sheet13.xml,286.2651,229.2592,0.9274,13.0526,0.0063
+miniz,3,xl/worksheets/sheet8.xml,373.331,306.2158,1.1638,16.6533,0.0076
+miniz,3,xl/worksheets/sheet13.xml,276.083,225.1164,0.8711,12.352,0.0058

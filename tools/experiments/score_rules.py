@@ -1,0 +1,189 @@
+"""Print the optimize rankings and sample comparisons from a score_rules.ps1 run."""
+import argparse
+from collections import defaultdict
+import csv
+from math import isfinite, sqrt
+from pathlib import Path
+from statistics import median
+import sys
+from typing import NamedTuple
+
+
+KIB = 1024
+MIB = 1024 * KIB
+# Freeze the 2026-12-18 default medians so a new file cannot rescale other rules.
+TIME_MS = 1_480
+SIZE_BYTES = 1_703_936
+DEFAULT_OPEN_WEIGHT = 0.7
+ARCHIVE = Path(__file__).resolve().parents[2] / "docs/archive/measurements/rule-scores/timings.csv"
+RUST_SCORES = Path(__file__).resolve().parents[2] / "crates/xlfix-core/src/rule_scores.rs"
+
+
+def comparisons(path, round_id=None):
+    groups = defaultdict(list)
+    with path.open(encoding="utf-8-sig", newline="") as stream:
+        for row in csv.DictReader(stream):
+            groups[int(row["sample"]), row["group"]].append(row)
+
+    values = {}
+    counts = {}
+    for key, rows in groups.items():
+        if sorted(r["round"] for r in rows) != ["1", "2", "3"]:
+            raise ValueError(f"Expected three rounds for {key}")
+        if len({(r["bytes"], r["nonempty"]) for r in rows}) != 1:
+            raise ValueError(f"Inconsistent file or COUNTA results for {key}")
+        if round_id is not None:
+            rows = [r for r in rows if r["round"] == round_id]
+            if not rows:
+                raise ValueError(f"Unknown round {round_id}")
+        times = [int(r["open_ms"]) for r in rows]
+        size = int(rows[0]["bytes"])
+        if min(times) <= 0 or size <= 0:
+            raise ValueError(f"Expected positive open times and file size for {key}")
+        values[key] = (median(times), size)
+        counts[key] = rows[0]["nonempty"]
+        if counts[key]:
+            runtime = [float(r["counta_ms"]) for r in rows]
+            if any(not isfinite(t) or t <= 0 for t in runtime):
+                raise ValueError(f"Invalid COUNTA times for {key}")
+            values[key] += (median(runtime),)
+
+    pairs = defaultdict(dict)
+    for (sample, group), variant in sorted(values.items()):
+        if group == "default":
+            continue
+        if (sample, "default") not in values:
+            raise ValueError(f"Missing default for {sample}")
+        default = values[sample, "default"]
+        # Default-on rules use the variant as control. Optional rules use default.
+        rule = group.removeprefix("no-")
+        if sample in pairs[rule]:
+            raise ValueError(f"Duplicate comparison for {sample} {rule}")
+        before, after = (variant, default) if rule != group else (default, variant)
+        if rule in ("tail", "column-style", "blank-styles"):
+            if not counts[sample, group] or counts[sample, group] != counts[sample, "default"]:
+                raise ValueError(f"Missing or mismatched COUNTA results for {sample} {group}")
+        else:
+            before, after = before[:2], after[:2]
+        pairs[rule][sample] = list(zip(before, after, strict=True))
+    if not pairs:
+        raise ValueError("No rule comparisons")
+    if path == ARCHIVE:
+        # Retain the original controls for other rules. The replacement was
+        # measured separately with both sides rebuilt in the same session.
+        del pairs["tail"], pairs["column-style"]
+        fresh = comparisons(ARCHIVE.parents[1] / "blank-edges/timings.csv", round_id)
+        if set(fresh) != {"blank-styles"}:
+            raise ValueError("Expected only blank-styles in the replacement measurements")
+        pairs.update(fresh)
+    return pairs
+
+
+def reduction(before, after):
+    return 100 * (before - after) / before
+
+
+def score(before, after, scale):
+    """Signed geometric mean of normalized absolute and relative savings."""
+    delta = before - after
+    return 100 * delta / sqrt((abs(delta) + scale) * max(before, after))
+
+
+class RuleScore(NamedTuple):
+    rule: str
+    total: float
+    by_sample: dict[int, float]
+
+
+def ranking(pairs, open_weight=DEFAULT_OPEN_WEIGHT):
+    if not 0 <= open_weight <= 1:
+        raise ValueError("Open weight must be between 0 and 1")
+    scores = []
+    for rule, samples in pairs.items():
+        # Combine effects on the same workbook before taking a median across files.
+        totals = {}
+        for sample, (opening, size, *_) in samples.items():
+            totals[sample] = (open_weight * score(*opening, TIME_MS)
+                              + (1 - open_weight) * score(*size, SIZE_BYTES))
+        scores.append(RuleScore(rule, median(totals.values()), totals))
+    return sorted(scores, key=lambda row: (-row.total, row.rule))
+
+
+def leave_one_out(totals):
+    if len(totals) < 2:
+        return "—"
+    # Removing the largest or smallest observation bounds every leave-one-out median.
+    ordered = sorted(totals)
+    return f"{median(ordered[:-1]):.2f}–{median(ordered[1:]):.2f}"
+
+
+def rust_scores():
+    """Only the published baseline may change the compiled defaults."""
+    scores = ranking(comparisons(ARCHIVE))
+    lines = ["// Generated by tools/experiments/score_rules.py --write-scores. Do not round before comparing."]
+    for row in sorted(scores, key=lambda r: r.rule):
+        name = row.rule.upper().replace("-", "_")
+        lines.append(f"pub const {name}: f64 = {row.total!r};")
+    return "\n".join(lines) + "\n"
+
+
+def cell(metric, size=False):
+    value = median(a - b for a, b in metric)
+    percent = median(reduction(a, b) for a, b in metric)
+    if size:
+        if abs(value) >= MIB:
+            amount = f"{value / MIB:.2f} MiB"
+        elif abs(value) >= KIB:
+            amount = f"{value / KIB:.2f} KiB"
+        else:
+            amount = f"{value:g} B"
+    else:
+        amount = f"{value / 1000:.2f} s" if abs(value) >= 1000 else f"{value:g} ms"
+    return f"{amount}（{percent:.2f}%）"
+
+
+def report(pairs, open_weight=DEFAULT_OPEN_WEIGHT):
+    scores = ranking(pairs, open_weight)
+    details = []
+    previous = None
+    for i, (rule, total, totals) in enumerate(scores, 1):
+        if previous != total:
+            rank = i
+            previous = total
+        metrics = list(zip(*pairs[rule].values(), strict=True))
+        print(f"| {rank} | [`{rule}`](#{rule}) | **{total:.2f}** | {cell(metrics[0])} "
+              f"| {cell(metrics[1], size=True)} | {len(totals)} |")
+        points = [median(score(a, b, scale) for a, b in metric)
+                  for metric, scale in zip(metrics, (TIME_MS, SIZE_BYTES, TIME_MS))]
+        runtime = f"{points[2]:.2f}" if len(points) == 3 else "—"
+        details.append(f"| `{rule}` | {points[0]:.2f} | {points[1]:.2f} | {runtime} "
+                       f"| {leave_one_out(totals.values())} |")
+    print()
+    print(*details, sep="\n")
+    print()
+    for rule, _, totals in scores:
+        for sample, metrics in pairs[rule].items():
+            (a, b), (x, y) = metrics[:2]
+            print(f"| `{rule}` | {sample} | {a:,} → {b:,} | {a - b:,} | {reduction(a, b):.2f}% "
+                  f"| {x - y:,} | {reduction(x, y):.2f}% | {totals[sample]:.2f} |")
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("timings", nargs="?", type=Path, default=ARCHIVE)
+    parser.add_argument("--open-weight", type=float, default=DEFAULT_OPEN_WEIGHT,
+                        help="Weight for opening time from 0 to 1 (default %(default)s), remainder for size")
+    parser.add_argument("--round", choices=("1", "2", "3"),
+                        help="Check one round instead of taking the three-round median")
+    parser.add_argument("--write-scores", action="store_true",
+                        help="Update the Rust score constants from the published baseline")
+    args = parser.parse_args()
+    try:
+        report(comparisons(args.timings, args.round), args.open_weight)
+        if args.write_scores:
+            if args.timings != ARCHIVE or args.round or args.open_weight != DEFAULT_OPEN_WEIGHT:
+                parser.error("--write-scores requires the default archive, rounds and weights")
+            RUST_SCORES.write_text(rust_scores(), encoding="utf-8", newline="\n")
+    except ValueError as error:
+        parser.error(str(error))

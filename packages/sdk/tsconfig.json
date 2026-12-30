@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ES2022",
+    "lib": ["ES2022", "DOM"],
+    "declaration": true,
+    "outDir": "dist",
+    "strict": true,
+    "noEmitOnError": true,
+    "noUncheckedIndexedAccess": true
+  },
+  "include": ["src/*.ts"]
+}

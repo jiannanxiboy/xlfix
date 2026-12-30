@@ -1,0 +1,13 @@
+round,sample,input_bytes,output_bytes,same_stream,different_stream,rewritten,added,removed,different_parts,identical_file
+1,workbook1,4435,11232,0,0,7,5,2,,0
+1,workbook11,14164480,14841250,151,0,358,1,46,,0
+1,workbook14,3800321,3804692,285,0,107,0,0,,0
+1,workbook15,7372588,7387333,98,0,190,0,0,,0
+1,workbook8,3798829,3803126,268,0,124,0,0,,0
+1,workbook9,908701,883385,110,0,72,0,0,,0
+2,workbook1,11232,11233,9,0,3,0,0,,0
+2,workbook11,14841250,14851435,159,0,351,0,0,,0
+2,workbook14,3804692,3804727,319,0,73,0,0,,0
+2,workbook15,7387333,7387370,244,0,44,0,0,,0
+2,workbook8,3803126,3803155,319,0,73,0,0,,0
+2,workbook9,883385,882968,130,0,52,0,0,,0

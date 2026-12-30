@@ -1,0 +1,14 @@
+[package]
+name = "xlfix-native"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+rayon-core.workspace = true
+tempfile.workspace = true
+xlfix-core.workspace = true
+blake3 = { workspace = true, features = ["rayon"] }
+
+[dev-dependencies]
+serde_json.workspace = true

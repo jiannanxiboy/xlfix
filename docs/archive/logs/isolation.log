@@ -1,0 +1,27 @@
+16.0 20625
+opening x8_names.xlsx
+ok 5035ms sheets=18 repair= saved=True styles=78 names=3
+opening x8_arrays.xlsx
+ok 4626ms sheets=18 repair= saved=True styles=78 names=20473
+opening x8_sparse.xlsx
+ok 1741ms sheets=18 repair= saved=True styles=78 names=32701
+opening x8_base.xlsx
+ok 4726ms sheets=18 repair= saved=True styles=78 names=32701
+opening x8_manual.xlsx
+ok 4516ms sheets=18 repair= saved=True styles=78 names=32701
+opening x11_names.xlsx
+ok 5840ms sheets=48 repair= saved=True styles=2773 names=5
+opening x11_arrays.xlsx
+ok 4662ms sheets=48 repair= saved=True styles=2773 names=10988
+opening x11_base.xlsx
+ok 4557ms sheets=48 repair= saved=True styles=2773 names=11588
+opening x11_manual.xlsx
+ok 4050ms sheets=48 repair= saved=True styles=2773 names=11588
+opening x7_names.xlsx
+ok 3015ms sheets=46 repair= saved=True styles=110 names=4
+opening x7_arrays.xlsx
+ok 3430ms sheets=46 repair= saved=True styles=110 names=30670
+opening x7_base.xlsx
+ok 4309ms sheets=46 repair= saved=True styles=110 names=49220
+opening x7_manual.xlsx
+ok 4115ms sheets=46 repair= saved=True styles=110 names=49220

@@ -1,0 +1,13 @@
+{
+  "blake3": "5bbb8485b73da176b6ba70d5cce770a623641b959c981a1e66de1b7a4b6e5b71",
+  "level": "runtime",
+  "actions": [
+    {
+      "rule": "column-style",
+      "level": "runtime",
+      "object": "xl/worksheets/sheet5.xml",
+      "count": 15317280,
+      "effect": "将 N868:IS64689 的重复空白格式移至列默认样式，保留 A:M 及末行。第 64691 行起 N:IS 的新增输入格式会变化"
+    }
+  ]
+}

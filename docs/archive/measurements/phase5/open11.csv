@@ -1,0 +1,4 @@
+"group","mode","state","cells","differences","errors","value_errors","new_value_errors","na_errors"
+"manual","-4135","2","62068","0","12","0","0","2"
+"auto","-4105","0","62068","0","12","0","0","2"
+"full","-4105","0","62068","14500","14491","14479","14479","2"

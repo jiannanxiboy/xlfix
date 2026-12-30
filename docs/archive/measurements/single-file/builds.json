@@ -1,0 +1,38 @@
+{
+  "default": {
+    "before": "d35f5d98bac54417cf9999b598e414755ff0e63dda57873b17fcc8c0649de95d",
+    "after": "715ca4f94c137a2f4de88ec640014788bce5f07e6ae2c07a1c006d63cb52fe56",
+    "source": "515d13484c161897f82e62bba605ab75895bd62845a57d2eff922c2d5862d7fe",
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  "cores": {
+    "before": "d35f5d98bac54417cf9999b598e414755ff0e63dda57873b17fcc8c0649de95d",
+    "after": "715ca4f94c137a2f4de88ec640014788bce5f07e6ae2c07a1c006d63cb52fe56",
+    "source": "515d13484c161897f82e62bba605ab75895bd62845a57d2eff922c2d5862d7fe",
+    "affinity": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10
+    ]
+  }
+}

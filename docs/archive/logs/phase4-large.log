@@ -1,0 +1,10 @@
+workbook11.xlsx runtime seconds=0.496 limit_MiB=128 peak_commit_MiB=11.10 max_gap_ms=9
+expanded11.xlsx runtime seconds=0.474 limit_MiB=128 peak_commit_MiB=7.40 max_gap_ms=9
+OK runtime xl/externalLinks/externalLink3.xml size=25166202 compressed=243450
+OK runtime xl/workbook.xml size=26131408 compressed=366420
+workbook3.xlsx recovery seconds=0.013 limit_MiB=128 peak_commit_MiB=2.79 max_gap_ms=1
+expanded3.xlsx recovery seconds=6.392 limit_MiB=128 peak_commit_MiB=2.78 max_gap_ms=190
+OK recovery xl/styles.xml size=4295076653 compressed=4295076653
+workbook3.xlsx style seconds=0.014 limit_MiB=128 peak_commit_MiB=2.84 max_gap_ms=1
+expanded3.xlsx style seconds=9.281 limit_MiB=128 peak_commit_MiB=3.74 max_gap_ms=5
+OK style xl/styles.xml size=4295076758 compressed=41512576

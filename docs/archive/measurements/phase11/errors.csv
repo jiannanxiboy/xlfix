@@ -1,0 +1,14 @@
+sheet,type,cached_error,count
+2,other_formula,#N/A,4
+4,other_formula,#N/A,16
+4,other_formula,#REF!,428
+6,direct_lookup_3,#N/A,66756
+7,constant,#N/A,1
+7,direct_lookup_3,#N/A,9
+8,direct_lookup_3,#N/A,70327
+9,direct_lookup_3,#N/A,22000
+10,direct_lookup_3,#N/A,280919
+14,direct_lookup_3,#N/A,1594
+14,other_formula,#REF!,1
+15,direct_lookup_3,#N/A,187670
+16,direct_lookup_3,#N/A,6

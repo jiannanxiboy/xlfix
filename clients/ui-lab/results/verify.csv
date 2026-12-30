@@ -1,0 +1,17 @@
+kind,case,mode,round,visible_ms,painted_ms,private_mib,rss_mib,cpu_ms,sample_s,picker_ms
+win32,external,verify,0,31.23,117.62,,,,,346.85
+femto,external,verify,0,787.56,843.77,,,,,361.73
+skia,external,verify,0,987.62,1031.09,,,,,342.33
+gp,external,verify,0,359.18,479.65,,,,,324.94
+win32,saved,verify,0,28.37,150.43,,,,,
+femto,saved,verify,0,384.61,540.82,,,,,
+skia,saved,verify,0,502.76,550.42,,,,,
+gp,saved,verify,0,377.72,534.8,,,,,
+win32,snapshot,verify,0,43.3,195.19,,,,,
+femto,snapshot,verify,0,431.44,585.82,,,,,
+skia,snapshot,verify,0,491.67,569.88,,,,,
+gp,snapshot,verify,0,335.76,475.85,,,,,
+win32,error,verify,0,67.33,206.8,,,,,
+femto,error,verify,0,493.82,557.49,,,,,
+skia,error,verify,0,515.46,573.82,,,,,
+gp,error,verify,0,302.77,433.88,,,,,

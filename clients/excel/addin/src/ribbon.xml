@@ -1,0 +1,12 @@
+<customUI xmlns="http://schemas.microsoft.com/office/2006/01/customui">
+  <ribbon>
+    <tabs>
+      <tab id="bgTab" label="bg">
+        <group id="bgTools" label="工作簿工具">
+          <button id="bgOpen" label="打开 bg" size="large" imageMso="FileOpen"
+                  onAction="OpenBg" supertip="打开本机工作簿修复窗口。"/>
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>

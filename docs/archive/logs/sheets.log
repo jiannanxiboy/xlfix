@@ -1,0 +1,13 @@
+16.0 20625
+opening y11_empty.xlsx
+ok 6193ms sheets=48 repair= saved=True styles=2773 names=11587
+opening y7_object.xlsx
+failed 3983ms Unable to get the Open property of the Workbooks class
+opening y11_values.xlsx
+ok 4114ms sheets=48 repair= saved=True styles=2773 names=11587
+opening y11_base.xlsx
+ok 5034ms sheets=48 repair= saved=True styles=2773 names=11588
+opening y7_empty.xlsx
+ok 5963ms sheets=46 repair= saved=True styles=110 names=49220
+opening y7_base.xlsx
+ok 4807ms sheets=46 repair= saved=True styles=110 names=49220

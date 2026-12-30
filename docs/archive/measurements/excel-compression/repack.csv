@@ -1,0 +1,13 @@
+source,sample,repacked_bytes,excel_bytes,same_stream,different_stream,rewritten,added,removed,different_parts,identical_file
+stored,workbook1,11232,11232,12,0,0,0,0,,1
+native,workbook1,11232,11232,12,0,0,0,0,,1
+stored,workbook11,14843576,14841250,504,6,0,0,0,customUI/customUI.xml customUI/images/AddRow.jpg customUI/images/DeleteRow.jpg customUI/images/Extract.jpg xl/workbook.xml xl/worksheets/sheet44.xml,0
+native,workbook11,14841250,14841250,510,0,0,0,0,,1
+stored,workbook14,3804692,3804692,392,0,0,0,0,,1
+native,workbook14,3804692,3804692,392,0,0,0,0,,1
+stored,workbook15,7387352,7387333,287,1,0,0,0,xl/workbook.xml,0
+native,workbook15,7387333,7387333,288,0,0,0,0,,1
+stored,workbook8,3803126,3803126,392,0,0,0,0,,1
+native,workbook8,3803126,3803126,392,0,0,0,0,,1
+stored,workbook9,882360,883385,178,4,0,0,0,xl/worksheets/sheet12.xml xl/worksheets/sheet13.xml xl/worksheets/sheet14.xml xl/worksheets/sheet15.xml,0
+native,workbook9,883385,883385,182,0,0,0,0,,1

@@ -1,0 +1,10 @@
+round,group,preview,pls,pls_diff_vs_saved_B,setup_diff_sheets_vs_saved_B,setup_ignored_copies_only,other_record_diffs_vs_saved_B,setup_changed_from_input,setup_changed_outside_noPls
+1,B,3-4-5-6-8-9-23,3-4-5-6-8-9-23,0,,0,0,11,0
+1,OTHER,3,3,6,20,1,0,11,0
+1,NORMAL,,,7,,0,0,11,0
+2,OTHER,3,3,6,20,1,0,11,0
+2,NORMAL,,,7,20,1,0,11,0
+2,B,3-4-5-6-8-9-23,3-4-5-6-8-9-23,0,,0,0,11,0
+3,NORMAL,,,7,14,1,0,11,0
+3,B,3-4-5-6-8-9-23,3-4-5-6-8-9-23,0,,0,0,11,0
+3,OTHER,3,3,6,,0,0,11,0

@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>xlfix · Excel 插件窗口启动实测</title>
+<style>
+:root{color-scheme:light dark;--ink:light-dark(#122d2b,#eaf6f3);--dim:light-dark(#506564,#a8bfbd);--bg:light-dark(#f7f9f8,#101918);--paper:light-dark(white,#182322);--line:light-dark(#d8e2df,#334542);--muted:light-dark(#eaf0ed,#233331);--green:light-dark(#006c4c,#7fe4bb);--blue:light-dark(#335e9c,#8eb9ee);--warm:light-dark(#9b5219,#ffbe82);--on:light-dark(white,#122b25)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--bg);font:15px/1.65 "Segoe UI","Microsoft YaHei UI",sans-serif}
+main{width:min(1152px,94%);margin:auto;padding:24px 0 60px}
+header,.row,.control,.tabs,.tags,.numbers,.title{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.row,.title{justify-content:space-between}
+header{padding:0 0 20px;border-bottom:1px solid var(--line);font-size:14px;color:var(--dim)}
+.brand{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:740;color:var(--green)}
+.brand svg{height:30px;width:30px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(26px,3.5vw,40px);letter-spacing:-.03em;line-height:1.28;margin-bottom:8px}
+h2{font-size:clamp(19px,2.2vw,24px);line-height:1.45;letter-spacing:-.02em}
+h3{font-size:16px}
+small,.caption,.subtitle{font-size:13px;color:var(--dim)}
+.intro{padding:28px 0 20px}
+.intro p{color:var(--dim);font-size:15px}
+.control{gap:10px;color:var(--dim);font-size:13px}
+.tabs{background:var(--muted);border-radius:10px;padding:4px;gap:2px}
+#switches{justify-content:flex-start;gap:12px 28px}
+button,input{font:inherit;accent-color:var(--green)}
+button{cursor:pointer;border:0;background:transparent;color:var(--dim);padding:7px 14px;border-radius:7px;font-weight:600}
+button[aria-pressed=true]{background:var(--paper);color:var(--ink);box-shadow:0 1px 4px #101b1915}
+button:hover{color:var(--green)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+#play{background:var(--green);color:var(--on);padding:10px 18px;min-width:104px;font-size:14px}
+.units,td,output,.ms,.duration{font-variant-numeric:tabular-nums}
+.scenes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:20px 0}
+.scene{min-width:0;--tone:var(--blue)}
+.scene:nth-child(2){--tone:var(--warm)}
+.scene:nth-child(3){--tone:var(--green)}
+.title{align-items:baseline;gap:4px;margin-bottom:8px}
+.ms{font-size:23px;font-weight:670;letter-spacing:-.025em;color:var(--tone)}
+.frame{background:var(--muted);border-radius:11px;overflow:hidden;aspect-ratio:990/700;position:relative;box-shadow:0 2px 4px #102b2412}
+.frame img,.frame .state{position:absolute;inset:0;width:100%;height:100%}
+.state{display:grid;place-items:center;font-size:14px;color:var(--dim)}
+[data-phase=window] .state{background:var(--paper)}
+.bar{height:6px;border-radius:9px;overflow:hidden;background:var(--muted);margin:18px 0 10px;display:flex}
+.bar i{display:block;background:var(--tone)}
+.bar i+ i{opacity:.28}
+.duration{font-weight:600;color:var(--tone)}
+.subtitle{display:flex;flex-wrap:wrap;gap:0 14px}
+.subtitle span{white-space:nowrap}
+.transport{padding:16px 0;display:grid;grid-template-columns:auto auto minmax(80px,1fr) auto;gap:15px;align-items:center;border-top:1px solid var(--line)}
+output{font-weight:600;min-width:72px;text-align:right}
+input{width:100%;margin:0}
+.note{font-size:14px;color:var(--dim);margin-top:6px}
+.call{margin:12px 0 0;color:var(--green);font-weight:600}
+section{margin-top:34px;padding-top:28px;border-top:1px solid var(--line)}
+.table{overflow:auto;margin-top:16px}
+table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:15px;background:var(--paper);border-radius:10px}
+th,td{padding:13px 16px;text-align:right;border-bottom:1px solid var(--line)}
+thead th{font-weight:500;background:var(--muted);font-size:13px;color:var(--dim)}
+th:first-child{text-align:left}
+tbody th{font-weight:600}
+tbody tr:last-child>*{border-bottom:0}
+tbody tr:hover{background:color-mix(in srgb,var(--green) 5%,var(--paper))}
+td:last-child{font-weight:640}
+.mini{color:var(--dim);font-size:12px;margin-top:6px}
+details{margin-top:24px;border-top:1px solid var(--line);padding:22px 0 0}
+summary{font-weight:600;cursor:pointer}
+li{margin-top:6px;color:var(--dim)}
+footer{margin-top:24px;font-size:13px;color:var(--dim)}
+[hidden]{display:none!important}
+@media(max-width:810px){.scenes{gap:10px}.title{display:block}.ms{font-size:20px}h3{font-size:14px}.transport{gap:8px}.duration{font-size:13px}table{font-size:14px}th,td{padding:12px}}
+@media(max-width:710px){
+table,tbody{display:block}
+thead{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+tbody tr{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px;padding:12px;border-bottom:1px solid var(--line)}
+tbody tr:last-child{border:0}
+tbody th,tbody td{padding:0;text-align:left;border:0}
+tbody th{grid-column:1/-1}
+tbody td{font-size:16px}
+tbody td::before{content:attr(data-label);display:block;color:var(--dim);font-size:12px;font-weight:400}
+tbody td:last-child:nth-child(even){grid-column:1/-1}
+button{min-height:40px}
+}
+@media(max-width:580px){.scenes{grid-template-columns:1fr;gap:14px}.scene{display:grid;grid-template-columns:42% 1fr;column-gap:15px;align-items:center}.frame{grid-column:1;grid-row:1/5}
+.title{margin:0}.bar{margin:4px 0}.subtitle,.caption{font-size:12px}.transport{grid-template-columns:auto 1fr auto}.transport label{display:none}.transport output{grid-column:3;grid-row:1}.transport input{grid-row:1;grid-column:2}.control{gap:6px}.intro{padding-top:20px}.tabs button{padding:8px 10px}.note{font-size:13px}.state{font-size:11px}header{gap:6px}.ms{font-size:18px}}
+</style>
+</head>
+<body>
+<main>
+<header><span class="brand"><svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="26" height="26" rx="6"/><path d="M4 12h24M4 20h9M13 4v24m4-7 3 3 5-6"/></svg>xlfix</span><span>Excel 插件实验　/　Windows x64　·　@@date@@</span></header>
+<div class="intro"><h1>打开窗口，多久能选文件？</h1><p>同一台电脑、同一套 Rust 引擎。比较当前 Slint、直接加载 Vue 和先提供原生入口三种方案。</p></div>
+<div class="row" id="switches">
+<div class="control">处理器 <div class="tabs" role="group" aria-label="处理器" id="cpu">
+<button value="all">本机全核</button><button value="two" aria-pressed="true">@@compact@@</button></div></div>
+<div class="control">WebView2 <div class="tabs" role="group" aria-label="WebView2 渲染" id="render">
+<button value="" aria-pressed="true">默认渲染</button><button value="-sw">软件渲染实验</button></div></div>
+<div class="control">原生入口 <div class="tabs" role="group" aria-label="何时启动 WebView2" id="strategy">
+<button value="defer" aria-pressed="true">按需加载</button><button value="fast">并行加载</button></div></div>
+</div>
+<div class="scenes" id="windows"></div>
+<div class="transport">
+<button id="play">▶　回放</button><label for="clock" class="caption">实测时间轴</label>
+<input aria-label="回放位置，单位为毫秒" id="clock" type="range" min="0" step="1">
+<output id="position" for="clock"></output>
+</div>
+<p class="caption">拖动时间轴，按 30 轮中位数切换真实截图。主数字是从创建进程到选择按钮出现的时间，浅色条延伸至完整首页可见。此处没有模拟点击。</p>
+<p id="verdict" class="call" aria-live="polite"></p>
+<p id="mount" class="note"></p>
+<section>
+<div class="row"><h2>从选文件到看见方案</h2>
+<div class="control">选择器就绪后停留 <div class="tabs" id="dwell" role="group" aria-label="文件选择用时">
+<button value="quick">0.1 秒</button><button value="flow" aria-pressed="true">1.5 秒</button></div></div></div>
+<p class="note">看到按钮就点击，等系统对话框能响应后再停留指定时间，打开同一份 5.2 KiB 的 XLSX。按需版在选择器出现之后才启动 WebView2。</p>
+<div class="table"><table><thead><tr><th>窗口方案</th><th>按钮出现</th><th>选择器就绪</th><th>选定后等方案</th><th>启动到方案</th></tr></thead><tbody id="flow"></tbody></table></div>
+<p class="mini">每种条件 7 轮，单位为毫秒。各项独立取中位数。启动到方案的时间包含设定的停留时间。选择器就绪指标准控件存在且窗口已响应消息。此组独立于上方的首屏测试，几十毫秒的差距应谨慎解读。</p>
+<p class="call" id="flow-note" aria-live="polite"></p>
+<p class="note" id="longest"></p>
+</section>
+<section>
+<h2>首次使用、再次打开与内存</h2>
+<p class="note">重新启动独立进程和再次显示已载入的同一窗口，是两种不同的等待。</p>
+<div class="table"><table><thead><tr><th>窗口方案</th><th>新配置首开</th><th>重开中位数</th><th>重开 P95</th><th>隐藏后再显示</th><th>首页私有内存</th></tr></thead><tbody id="cost"></tbody></table></div>
+<p class="mini">耗时为毫秒，按完整首页计。新配置首开共 10 轮，WebView2 每轮使用空目录，系统磁盘缓存未清空。重开 30 轮，P95 取第 29 项。隐藏 1 秒后再显示与首页稳定 1 秒后的内存分别测 5 轮。</p>
+<p class="note" id="mem"></p>
+</section>
+<section><h2>如果直接打开已保存的工作簿</h2><p class="note" id="saved"></p></section>
+<details open><summary>同一台机器上，启动时间会波动多少？</summary>
+<p class="note">首屏组启动时请求不主动激活窗口。随后在另一时段把常规启动与该参数交替复测，各 10 轮。下表固定使用默认渲染，单位为毫秒，显示完整首页的中位数。</p>
+<div class="table"><table><thead><tr><th>窗口方案</th><th>首屏组 · 不主动激活</th><th>复测 · 不主动激活</th><th>复测 · 常规</th></tr></thead><tbody id="display"></tbody></table></div>
+<p class="mini">同一列的两项可直接对照。跨时段的差异还会受到桌面会话、图形驱动、缓存和系统负载影响，不能用它推断某个参数的加速效果。</p>
+</details>
+<details><summary>测试环境与解读范围</summary>
+<ul>
+<li>@@device@@两核组让测试程序与其子进程@@limited@@，没有模拟慢盘、低内存或其他设备的显示驱动。</li>
+<li>模拟 Excel 发送启动消息，测量独立桌面窗口。没有计入 Excel 冷启动、COM 回调或编辑快照。计时采用可见画面中的标题与按钮，包含轮询、桌面合成和屏幕采样开销，不含远程终端网络传输。</li>
+<li>原生首屏由当前 Vue 首页在构建时生成，选择区域响应真实点击。WebView2 接管后才有完整界面。未打开选择器时，按需版只显示原生入口。</li>
+<li>内存按宿主和所有子进程的 Private Bytes 求和，不等同于物理内存或显存。隐藏测试保留进程和页面，演示版正常关闭后不驻留。</li>
+<li>WebView2 程序仅验证只读诊断和方案交互，未接入写出、完整性能报告或细分日志。软件渲染使用实验性浏览器参数，仅供对照。</li>
+</ul></details>
+<footer>xlfix　/　启动实验　·　离线报告　·　所有结果均来自本次测量</footer>
+</main>
+<script>
+const data=@@data@@;
+const $=id=>document.getElementById(id), config={cpu:"two",render:"",strategy:"defer",dwell:"flow"};
+const num=v=>Math.round(v).toLocaleString("zh-CN");
+const ms=v=>num(v)+" ms";
+const fmt=v=>v.toFixed(1)+" MiB";
+const shots=["@@slint@@","@@web@@","@@defer@@"];
+const names=["当前 Slint","直接加载 Vue","原生首屏并行加载","选择时按需加载"];
+let run=0,limit=0,items=[];
+function drawTable(id,rows) {
+  const heads=$(id).closest("table").querySelectorAll("thead th");
+  $(id).replaceChildren(...rows.map(cells=>{
+    const tr=document.createElement("tr");
+    cells.forEach((text,i)=>{
+      const el=document.createElement(i?"td":"th");el.textContent=text;
+      if(i)el.dataset.label=heads[i].textContent;else el.scope="row";
+      tr.append(el)
+    });
+    return tr
+  }))
+}
+function updateFlow(){
+  const {cpu,render:r,dwell}=config, group=data[dwell][cpu];
+  const rows=["slint","web"+r,"fast"+r,"defer"+r].map(key=>group[key]);
+  drawTable("flow",rows.map((s,i)=>[names[i],num(s.button_ms),num(s.responsive_ms),num(s.confirm_to_report_ms),num(s.total_ms)]));
+  const diff=rows[3].total_ms-rows[0].total_ms;
+  $("flow-note").textContent="按需版与 Slint 相比，打开选择器"+delta(rows[3].responsive_ms-rows[0].responsive_ms)+"，看到方案"+delta(diff)+"。";
+  $("longest").textContent="这 7 轮里，点确认后等得最久的一次，Slint 用了 "+ms(rows[0].confirm_to_report_ms_max)+"，按需版用了 "+ms(rows[3].confirm_to_report_ms_max)+"。";
+}
+function delta(d){return Math.abs(d)<1?"相差不到 1 ms":(d>0?"晚 ":"早 ")+ms(Math.abs(d))}
+function state(value){
+  $("clock").value=value;$("position").textContent=ms(value);
+  items.forEach(({el,s,i})=>{
+    const phase=value<s.visible_ms?"start":value<s.button_ms?"window":!s.full_ms||value<s.full_ms?"native":"full";
+    if(el.dataset.phase===phase)return;
+    el.dataset.phase=phase;
+    const pic=el.querySelector("img"),text=el.querySelector(".state");
+    pic.hidden=phase==="start"||phase==="window";text.hidden=!pic.hidden;
+    if(pic.hidden)text.textContent=phase==="start"?"进程启动中":"窗口已出现";
+    else pic.src=shots[i===0?0:phase==="native"?2:1];
+    el.querySelector(".duration").textContent=pic.hidden?"等待按钮":phase==="native"?"原生入口可选文件":"完整首页可见";
+  })
+}
+function stop(){if(run)cancelAnimationFrame(run);run=0;$("play").textContent="▶　回放"}
+function play(){
+  if(run){stop();return}
+  const value=Number($("clock").value),from=value>=limit?0:value, start=performance.now()-from;
+  $("play").textContent="Ⅱ　暂停";
+  function tick(t){const pos=Math.min(limit,Math.max(0,Math.round(t-start)));state(pos);
+    if(pos>=limit){stop();return}run=requestAnimationFrame(tick)}
+  run=requestAnimationFrame(tick)
+}
+function refresh(){
+  stop();
+  const {cpu,render:r,strategy}=config, home=data.home[cpu],web="web"+r, defer=strategy==="defer";
+  const selected=["slint",web,defer?"defer":"fast"+r].map(key=>home[key]);
+  limit=Math.ceil(Math.max(...selected.map(s=>s.full_ms??s.button_ms))/50)*50;
+  $("clock").max=limit;
+  items=selected.map((s,i)=>{
+    const el=document.createElement("article");el.className="scene";
+    const name=names[i===2&&defer?3:i];
+    const full=s.full_ms?"完整首页 "+ms(s.full_ms):"选文件时加载 Vue";
+    el.innerHTML='<div class="title"><h3>'+name+'</h3><span class="ms">'+ms(s.button_ms)+'</span></div>'+
+      '<div class="frame"><div class="state"></div><img alt="'+name+'首页截图"></div>'+
+      '<div class="bar"><i style="width:'+s.button_ms/limit*100+'%"></i><i style="width:'+((s.full_ms??s.button_ms)-s.button_ms)/limit*100+'%"></i></div>'+
+      '<span class="duration"></span><div class="subtitle"><span>'+full+'</span><span>按钮 P95 '+ms(s.button_ms_p95)+'</span></div>';
+    return {el,s,i}
+  });
+  $("windows").replaceChildren(...items.map(x=>x.el));state(limit);
+  $("verdict").textContent="原生入口的选择按钮比直接加载 Vue "+delta(selected[2].button_ms-selected[1].button_ms)+" 出现。"+(defer?
+    "此时还没有启动 WebView2，切换渲染方式会沿用同一组原生入口数据。":
+    "此时只有选文件可用，完整界面还要再等约 "+ms(selected[2].full_ms-selected[2].button_ms)+"。");
+  const view=home[web];
+  $("mount").textContent="直接启动时，WebView2 在 "+ms(view.internal_controller_ms)+" 创建控件，Vue 在 "+ms(view.internal_loaded_ms)+" 完成挂载，直到 "+ms(view.button_ms)+" 才能在屏幕上看到按钮。"+
+    (r?"":"另一时段常规启动复测为 "+ms(data.display[cpu].web.button_ms)+"，详见下方的波动对照。");
+  updateFlow();
+  drawTable("cost",["slint",web].map((key,i)=>[names[i],num(data.fresh[cpu][key].full_ms),num(home[key].full_ms),
+    num(home[key].full_ms_p95),num(data.reopen[cpu][key].total_ms),fmt(data.idle[cpu][key].private_mib)]));
+  $("mem").textContent="按需版首次选文件前约 "+fmt(data.idle[cpu].defer.private_mib)+"，打开方案后约 "+fmt(data.flow[cpu]["defer"+r].private_mib)+"。后者包含文件选择器和诊断所产生的开销。";
+  const check=data.display[cpu];
+  drawTable("display",["slint","web"].map((key,i)=>[names[i],num(home[key].full_ms),num(check[key+"-bg"].full_ms),num(check[key].full_ms)]));
+  $("saved").textContent="跳过选择器，用启动管道传入同一份小工作簿。启动到方案出现的中位数为 Slint "+ms(data.saved[cpu].slint.total_ms)+"，WebView2 "+ms(data.saved[cpu][web].total_ms)+"。每组 10 轮。"
+}
+for(const id of ["cpu","render","dwell","strategy"]){
+  const buttons=$(id).querySelectorAll("button");
+  buttons.forEach(b=>{
+    b.setAttribute("aria-pressed",b.value===config[id]);
+    b.onclick=()=>{config[id]=b.value;buttons.forEach(other=>other.setAttribute("aria-pressed",b===other));if(id==="dwell")updateFlow();else refresh()}
+  })
+}
+$("play").onclick=play;
+$("clock").oninput=e=>{stop();state(Number(e.target.value))};
+refresh();
+</script>
+</body></html>

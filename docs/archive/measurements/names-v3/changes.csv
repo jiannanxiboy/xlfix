@@ -1,0 +1,6 @@
+sample,address,function,global_with_local,sibling_with_broken_global,removed,remaining_ref
+7,19,19,2,14,54,533
+8,8,0,0,0,8,1564
+10,1,4,161,163,329,106
+11,58,4,1,27,90,778
+14,8,0,0,0,8,1564

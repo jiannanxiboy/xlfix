@@ -1,0 +1,211 @@
+sample,sheet,cell,phase,zone,fields
+8,8,A1,open,business,
+8,8,K1,open,business,
+8,8,A2,open,business,
+8,8,J2,open,business,
+8,8,K2,open,business,
+8,8,K1484,open,business,
+8,8,K1527,open,business,
+8,8,K1689,open,business,
+8,8,L1,open,reserved,
+8,8,XER2,open,reserved,style vertical
+8,8,XER1689,open,reserved,style vertical
+8,8,L2,open,removed,style vertical
+8,8,IV2,open,removed,style vertical
+8,8,IW2,open,removed,
+8,8,XEQ2,open,removed,
+8,8,L1484,open,removed,style vertical fill bg
+8,8,IW1484,open,removed,
+8,8,L1527,open,removed,style vertical fill bg
+8,8,IW1527,open,removed,
+8,8,XEQ1688,open,removed,
+8,8,L1689,open,removed,style vertical
+8,8,XES2,before,outside,
+8,8,XES2,entered,outside,
+8,8,XFD1484,before,outside,
+8,8,XFD1484,entered,outside,
+8,8,XET2,before,outside,
+8,8,XET2,entered,outside,
+8,8,XFD2,before,outside,
+8,8,XFD2,entered,outside,
+8,13,A1,open,business,
+8,13,N1,open,business,
+8,13,A2,open,business,
+8,13,H2,open,business,
+8,13,N2,open,business,
+8,13,H185,open,business,
+8,13,N501,open,business,
+8,13,N875,open,business,
+8,13,N1243,open,business,
+8,13,N1254,open,business,
+8,13,O1,open,reserved,
+8,13,XER2,open,reserved,size face theme style num horizontal wrap
+8,13,XER1254,open,reserved,size face theme style num horizontal wrap
+8,13,O2,open,removed,size face theme style num horizontal wrap
+8,13,IV2,open,removed,size face theme style num horizontal wrap
+8,13,IW2,open,removed,
+8,13,XEQ2,open,removed,
+8,13,O185,open,removed,size face theme style num horizontal wrap fill bg
+8,13,O501,open,removed,size face theme style num horizontal wrap fill bg
+8,13,O795,open,removed,size face theme style num horizontal wrap
+8,13,O875,open,removed,size face theme style num horizontal wrap fill bg
+8,13,O1243,open,removed,size face theme style num horizontal wrap fill bg
+8,13,IW1244,open,removed,
+8,13,XEQ1253,open,removed,
+8,13,O1254,open,removed,size face theme style num horizontal wrap
+8,13,XES2,before,outside,
+8,13,XES2,entered,outside,
+8,13,XFD1243,before,outside,
+8,13,XFD1243,entered,outside,
+8,13,XET2,before,outside,
+8,13,XET2,entered,outside,
+8,13,XFD2,before,outside,
+8,13,XFD2,entered,outside,
+15,5,A1,open,business,
+15,5,A2,open,business,
+15,5,H2,open,business,
+15,5,A3,open,business,
+15,5,C4,open,business,
+15,5,H858,open,business,
+15,5,D858,open,business,
+15,5,E867,open,business,
+15,5,F867,open,business,
+15,5,G867,open,business,
+15,5,A23,open,reserved,
+15,5,G23,open,reserved,
+15,5,H23,open,reserved,
+15,5,J23,open,reserved,
+15,5,M2,open,reserved,
+15,5,A400,open,reserved,
+15,5,J400,open,reserved,
+15,5,H856,open,reserved,
+15,5,H857,open,reserved,
+15,5,A868,open,reserved,
+15,5,B868,open,reserved,
+15,5,G868,open,reserved,
+15,5,H868,open,reserved,
+15,5,I868,open,reserved,
+15,5,J868,open,reserved,
+15,5,B32768,open,reserved,
+15,5,H32768,open,reserved,
+15,5,IS1,open,reserved,
+15,5,IS64690,open,reserved,
+15,5,N2,open,removed,size theme style
+15,5,IS2,open,removed,size theme style
+15,5,N868,open,removed,size theme style
+15,5,IS868,open,removed,size theme style
+15,5,N32768,open,removed,size theme style
+15,5,IS64689,open,removed,size theme style
+15,5,M23,open,removed,size style
+15,5,M400,open,removed,size style
+15,5,M856,open,removed,size style
+15,5,M867,open,removed,size style
+15,5,K868,open,removed,size style
+15,5,M868,open,removed,size style
+15,5,M64689,open,removed,size style
+15,5,A64691,before,outside,
+15,5,A64691,entered,outside,
+15,5,B64691,before,outside,
+15,5,B64691,entered,outside,
+15,5,H64691,before,outside,
+15,5,H64691,entered,outside,
+15,5,N64691,before,outside,size theme style
+15,5,N64691,entered,outside,size theme style
+15,5,IS64691,before,outside,size theme style
+15,5,IS64691,entered,outside,size theme style
+15,5,IT868,before,outside,
+15,5,IT868,entered,outside,
+15,5,N100000,before,outside,size theme style
+15,5,N100000,entered,outside,size theme style
+15,12,A1,open,business,
+15,12,G1,open,business,
+15,12,H1,open,business,
+15,12,G2,open,business,
+15,12,H2,open,business,
+15,12,G1586,open,business,
+15,12,H1586,open,business,
+15,12,AD1586,open,business,
+15,12,AD1590,open,business,
+15,12,M1592,open,business,
+15,12,V1593,open,business,
+15,12,H1587,open,reserved,
+15,12,G1587,open,reserved,
+15,12,G1590,open,reserved,
+15,12,H1593,open,reserved,
+15,12,G1046116,open,reserved,
+15,12,H1046116,open,reserved,
+15,12,G1594,open,removed,style
+15,12,H1594,open,removed,style
+15,12,H32768,open,removed,style
+15,12,H500000,open,removed,style
+15,12,H1046115,open,removed,style
+15,12,G1046117,before,outside,
+15,12,G1046117,entered,outside,
+15,12,H1046117,before,outside,
+15,12,H1046117,entered,outside,
+15,12,H1048576,before,outside,
+15,12,H1048576,entered,outside,
+15,12,AH1594,before,outside,
+15,12,AH1594,entered,outside,
+14,8,A1,open,business,
+14,8,K1,open,business,
+14,8,A2,open,business,
+14,8,J2,open,business,
+14,8,K2,open,business,
+14,8,K1484,open,business,
+14,8,K1527,open,business,
+14,8,K1689,open,business,
+14,8,L1,open,reserved,
+14,8,XER2,open,reserved,style vertical
+14,8,XER1689,open,reserved,style vertical
+14,8,L2,open,removed,style vertical
+14,8,IV2,open,removed,style vertical
+14,8,IW2,open,removed,
+14,8,XEQ2,open,removed,
+14,8,L1484,open,removed,style vertical fill bg
+14,8,IW1484,open,removed,
+14,8,L1527,open,removed,style vertical fill bg
+14,8,IW1527,open,removed,
+14,8,XEQ1688,open,removed,
+14,8,L1689,open,removed,style vertical
+14,8,XES2,before,outside,
+14,8,XES2,entered,outside,
+14,8,XFD1484,before,outside,
+14,8,XFD1484,entered,outside,
+14,8,XET2,before,outside,
+14,8,XET2,entered,outside,
+14,8,XFD2,before,outside,
+14,8,XFD2,entered,outside,
+14,13,A1,open,business,
+14,13,N1,open,business,
+14,13,A2,open,business,
+14,13,H2,open,business,
+14,13,N2,open,business,
+14,13,H185,open,business,
+14,13,N501,open,business,
+14,13,N875,open,business,
+14,13,N1243,open,business,
+14,13,N1254,open,business,
+14,13,O1,open,reserved,
+14,13,XER2,open,reserved,size face theme style num horizontal wrap
+14,13,XER1254,open,reserved,size face theme style num horizontal wrap
+14,13,O2,open,removed,size face theme style num horizontal wrap
+14,13,IV2,open,removed,size face theme style num horizontal wrap
+14,13,IW2,open,removed,
+14,13,XEQ2,open,removed,
+14,13,O185,open,removed,size face theme style num horizontal wrap fill bg
+14,13,O501,open,removed,size face theme style num horizontal wrap fill bg
+14,13,O795,open,removed,size face theme style num horizontal wrap
+14,13,O875,open,removed,size face theme style num horizontal wrap fill bg
+14,13,O1243,open,removed,size face theme style num horizontal wrap fill bg
+14,13,IW1244,open,removed,
+14,13,XEQ1253,open,removed,
+14,13,O1254,open,removed,size face theme style num horizontal wrap
+14,13,XES2,before,outside,
+14,13,XES2,entered,outside,
+14,13,XFD1243,before,outside,
+14,13,XFD1243,entered,outside,
+14,13,XET2,before,outside,
+14,13,XET2,entered,outside,
+14,13,XFD2,before,outside,
+14,13,XFD2,entered,outside,

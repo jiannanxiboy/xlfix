@@ -1,0 +1,24 @@
+{"completed": 0, "elapsed_ms": 5486, "object": "out-recovery.xlsx", "stage": "sync", "total": 1, "unit": "files"}
+{"completed": 0, "elapsed_ms": 5520, "object": "out-recovery.xlsx", "stage": "sync", "total": 1, "unit": "files", "wait_ms": 33}
+{"completed": 0, "elapsed_ms": 5551, "object": "out-recovery.xlsx", "stage": "sync", "total": 1, "unit": "files", "wait_ms": 64}
+{"completed": 0, "elapsed_ms": 5583, "object": "out-recovery.xlsx", "stage": "sync", "total": 1, "unit": "files", "wait_ms": 96}
+{"completed": 0, "elapsed_ms": 5613, "object": "out-recovery.xlsx", "stage": "sync", "total": 1, "unit": "files", "wait_ms": 126}
+{"completed": 0, "elapsed_ms": 5644, "object": "out-recovery.xlsx", "stage": "sync", "total": 1, "unit": "files", "wait_ms": 157}
+{"completed": 0, "elapsed_ms": 5676, "object": "out-recovery.xlsx", "stage": "sync", "total": 1, "unit": "files", "wait_ms": 189}
+{"completed": 0, "elapsed_ms": 5707, "object": "out-recovery.xlsx", "stage": "sync", "total": 1, "unit": "files", "wait_ms": 220}
+{"completed": 0, "elapsed_ms": 5738, "object": "out-recovery.xlsx", "stage": "sync", "total": 1, "unit": "files", "wait_ms": 251}
+{"completed": 0, "elapsed_ms": 5769, "object": "out-recovery.xlsx", "stage": "sync", "total": 1, "unit": "files", "wait_ms": 282}
+{"completed": 0, "elapsed_ms": 5800, "object": "out-recovery.xlsx", "stage": "sync", "total": 1, "unit": "files", "wait_ms": 313}
+{"completed": 0, "elapsed_ms": 5831, "object": "out-recovery.xlsx", "stage": "sync", "total": 1, "unit": "files", "wait_ms": 344}
+{"completed": 0, "elapsed_ms": 5862, "object": "out-recovery.xlsx", "stage": "sync", "total": 1, "unit": "files", "wait_ms": 375}
+{"completed": 0, "elapsed_ms": 5892, "object": "out-recovery.xlsx", "stage": "sync", "total": 1, "unit": "files", "wait_ms": 405}
+{"completed": 0, "elapsed_ms": 5924, "object": "out-recovery.xlsx", "stage": "sync", "total": 1, "unit": "files", "wait_ms": 437}
+{"completed": 0, "elapsed_ms": 5955, "object": "out-recovery.xlsx", "stage": "sync", "total": 1, "unit": "files", "wait_ms": 468}
+{"completed": 0, "elapsed_ms": 5986, "object": "out-recovery.xlsx", "stage": "sync", "total": 1, "unit": "files", "wait_ms": 499}
+{"completed": 0, "elapsed_ms": 6016, "object": "out-recovery.xlsx", "stage": "sync", "total": 1, "unit": "files", "wait_ms": 529}
+{"completed": 0, "elapsed_ms": 6047, "object": "out-recovery.xlsx", "stage": "sync", "total": 1, "unit": "files", "wait_ms": 560}
+{"completed": 0, "elapsed_ms": 6078, "object": "out-recovery.xlsx", "stage": "sync", "total": 1, "unit": "files", "wait_ms": 591}
+{"completed": 1, "elapsed_ms": 6082, "object": "out-recovery.xlsx", "stage": "sync", "total": 1, "unit": "files"}
+{"completed": 0, "elapsed_ms": 6082, "object": "out-recovery.xlsx", "stage": "publish", "total": 1, "unit": "files"}
+{"completed": 1, "elapsed_ms": 6083, "object": "out-recovery.xlsx", "stage": "publish", "total": 1, "unit": "files"}
+{"completed": 1, "elapsed_ms": 6083, "object": "out-recovery.xlsx", "stage": "done", "total": 1, "unit": "files"}

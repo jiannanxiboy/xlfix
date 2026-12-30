@@ -1,0 +1,764 @@
+sample,variant,phase,sheet,cell,zone,size,face,bold,italic,underline,strike,color,theme,style,num,horizontal,vertical,wrap,orientation,shrink,indent,fill,bg,lines,locked,protectedFormula,rowHeight,hidden,colWidth
+15,optimized,open,5,A1,business,9,宋体,False,False,-4142,False,0,0,Normal,0.00_);[Red](0.00),-4108,-4108,True,-4128,False,0,-4142,16777215,,True,False,28.5,False,22.67
+15,optimized,open,5,A2,business,9,宋体,False,False,-4142,False,0,0,Normal,0.00_);[Red](0.00),-4108,-4108,True,-4128,False,0,-4142,16777215,,True,False,15.8,False,22.67
+15,optimized,open,5,H2,business,9,宋体,False,False,-4142,False,0,0,Normal,General,-4108,-4108,True,-4128,False,0,-4142,16777215,,True,False,15.8,False,9.53
+15,optimized,open,5,A3,business,8,宋体,False,False,-4142,False,0,0,Normal,0.00_);[Red](0.00),1,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,22.67
+15,optimized,open,5,C4,business,8,宋体,False,False,-4142,False,0,0,Normal,0.00_);[Red](0.00),1,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,15.13
+15,optimized,open,5,H858,business,8,Arial,False,False,-4142,False,0,0,千位分隔 2 4,"_-* #,##0.00_-;-* #,##0.00_-;_-* -??_-;_-@_-",-4108,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,9.53
+15,optimized,open,5,D858,business,8,Arial,False,False,-4142,False,0,0,千位分隔 2 4,"_-* #,##0.00_-;-* #,##0.00_-;_-* -??_-;_-@_-",1,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,8.53
+15,optimized,open,5,E867,business,12,宋体,False,False,-4142,False,0,0,千位分隔[0] 4,"_ * #,##0_ ;_ * -#,##0_ ;_ * ""-""_ ;_ @_ ",1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,13.27
+15,optimized,open,5,F867,business,8,Arial,False,False,-4142,False,0,0,千位分隔 2 4,"_-* #,##0.00_-;-* #,##0.00_-;_-* -??_-;_-@_-",1,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,11.53
+15,optimized,open,5,G867,business,8,Arial,False,False,-4142,False,0,0,千位分隔 2 4,"_-* #,##0.00_-;-* #,##0.00_-;_-* -??_-;_-@_-",1,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,11.53
+15,optimized,open,5,A23,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,22.67
+15,optimized,open,5,G23,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,11.53
+15,optimized,open,5,H23,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,optimized,open,5,J23,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.67
+15,optimized,open,5,M23,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,optimized,open,5,A400,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,22.67
+15,optimized,open,5,J400,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.67
+15,optimized,open,5,M400,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,optimized,open,5,H856,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,optimized,open,5,M856,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,optimized,open,5,H857,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,optimized,open,5,M867,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,optimized,open,5,A868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,22.67
+15,optimized,open,5,B868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,13.67
+15,optimized,open,5,G868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,11.53
+15,optimized,open,5,H868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,optimized,open,5,I868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10.53
+15,optimized,open,5,J868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.67
+15,optimized,open,5,K868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,optimized,open,5,M868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,optimized,open,5,B32768,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,13.67
+15,optimized,open,5,H32768,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,optimized,open,5,M64689,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,optimized,open,5,IS1,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,28.5,False,8.4
+15,optimized,open,5,IS64690,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,optimized,open,5,N2,removed,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,optimized,open,5,IS2,removed,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,optimized,open,5,N868,removed,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,optimized,open,5,IS868,removed,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,optimized,open,5,N32768,removed,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,optimized,open,5,IS64689,removed,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,optimized,before,5,A64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,22.67
+15,optimized,entered,5,A64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,22.67
+15,optimized,before,5,B64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,13.67
+15,optimized,entered,5,B64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,13.67
+15,optimized,before,5,H64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,optimized,entered,5,H64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,optimized,before,5,N64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,optimized,entered,5,N64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,optimized,before,5,IS64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,optimized,entered,5,IS64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,optimized,before,5,IT868,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,optimized,entered,5,IT868,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,optimized,before,5,N100000,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,optimized,entered,5,N100000,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,optimized,open,12,A1,business,11,宋体,True,False,-4142,False,65280,0,常规 6,General,-4108,-4108,True,-4128,False,0,1,255,1,False,False,27,False,8.4
+15,optimized,open,12,G1,business,11,宋体,True,False,-4142,False,65280,0,Normal,General,-4108,-4108,True,-4128,False,0,1,255,1,False,False,27,False,18
+15,optimized,open,12,H1,business,11,宋体,True,False,-4142,False,65280,0,Normal,General,-4108,-4108,True,-4128,False,0,1,255,1,False,False,27,False,13.13
+15,optimized,open,12,G2,business,10,宋体,False,False,-4142,False,16711680,0,Normal,General,-4108,-4108,True,-4128,False,0,-4142,16777215,1,False,False,51,False,18
+15,optimized,open,12,H2,business,10,宋体,False,False,-4142,False,16711680,0,Normal,General,-4108,-4108,True,-4128,False,0,-4142,16777215,1,False,False,51,False,13.13
+15,optimized,open,12,G1586,business,10,宋体,False,False,-4142,False,16711680,0,Normal,General,-4108,-4108,True,-4128,False,0,-4142,16777215,1,False,False,25.5,False,18
+15,optimized,open,12,H1586,business,10,宋体,False,False,-4142,False,16711680,0,Normal,General,-4108,-4108,True,-4128,False,0,-4142,16777215,1,False,False,25.5,False,13.13
+15,optimized,open,12,AD1586,business,10,宋体,False,False,-4142,False,16711680,0,常规 6,"[$-10804]#,##0.00;-#,##0.00",-4152,-4108,True,-4128,False,0,-4142,16777215,1,False,False,25.5,False,16.67
+15,optimized,open,12,AD1590,business,11,宋体,False,False,-4142,False,0,2,千位分隔 4,"_ * #,##0.00_ ;_ * -#,##0.00_ ;_ * ""-""??_ ;_ @_ ",1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,16.67
+15,optimized,open,12,M1592,business,11,宋体,False,False,-4142,False,0,2,Comma,"_ * #,##0.00_ ;_ * -#,##0.00_ ;_ * ""-""??_ ;_ @_ ",1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,12.13
+15,optimized,open,12,V1593,business,11,宋体,False,False,-4142,False,0,2,Comma,"_ * #,##0.00_ ;_ * -#,##0.00_ ;_ * ""-""??_ ;_ @_ ",1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,17.8
+15,optimized,open,12,H1587,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,optimized,open,12,G1587,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,18
+15,optimized,open,12,G1590,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,18
+15,optimized,open,12,H1593,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,optimized,open,12,G1046116,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,18
+15,optimized,open,12,H1046116,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,optimized,open,12,G1594,removed,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,18
+15,optimized,open,12,H1594,removed,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,optimized,open,12,H32768,removed,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,optimized,open,12,H500000,removed,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,optimized,open,12,H1046115,removed,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,optimized,before,12,G1046117,outside,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,18
+15,optimized,entered,12,G1046117,outside,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,18
+15,optimized,before,12,H1046117,outside,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,optimized,entered,12,H1046117,outside,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,optimized,before,12,H1048576,outside,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,optimized,entered,12,H1048576,outside,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,optimized,before,12,AH1594,outside,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,8.4
+15,optimized,entered,12,AH1594,outside,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,8.4
+15,optimized,reopen,5,A1,business,9,宋体,False,False,-4142,False,0,0,Normal,0.00_);[Red](0.00),-4108,-4108,True,-4128,False,0,-4142,16777215,,True,False,28.5,False,22.67
+15,optimized,reopen,5,A2,business,9,宋体,False,False,-4142,False,0,0,Normal,0.00_);[Red](0.00),-4108,-4108,True,-4128,False,0,-4142,16777215,,True,False,15.8,False,22.67
+15,optimized,reopen,5,H2,business,9,宋体,False,False,-4142,False,0,0,Normal,General,-4108,-4108,True,-4128,False,0,-4142,16777215,,True,False,15.8,False,9.53
+15,optimized,reopen,5,A3,business,8,宋体,False,False,-4142,False,0,0,Normal,0.00_);[Red](0.00),1,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,22.67
+15,optimized,reopen,5,C4,business,8,宋体,False,False,-4142,False,0,0,Normal,0.00_);[Red](0.00),1,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,15.13
+15,optimized,reopen,5,H858,business,8,Arial,False,False,-4142,False,0,0,千位分隔 2 4,"_-* #,##0.00_-;-* #,##0.00_-;_-* -??_-;_-@_-",-4108,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,9.53
+15,optimized,reopen,5,D858,business,8,Arial,False,False,-4142,False,0,0,千位分隔 2 4,"_-* #,##0.00_-;-* #,##0.00_-;_-* -??_-;_-@_-",1,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,8.53
+15,optimized,reopen,5,E867,business,12,宋体,False,False,-4142,False,0,0,千位分隔[0] 4,"_ * #,##0_ ;_ * -#,##0_ ;_ * ""-""_ ;_ @_ ",1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,13.27
+15,optimized,reopen,5,F867,business,8,Arial,False,False,-4142,False,0,0,千位分隔 2 4,"_-* #,##0.00_-;-* #,##0.00_-;_-* -??_-;_-@_-",1,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,11.53
+15,optimized,reopen,5,G867,business,8,Arial,False,False,-4142,False,0,0,千位分隔 2 4,"_-* #,##0.00_-;-* #,##0.00_-;_-* -??_-;_-@_-",1,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,11.53
+15,optimized,reopen,5,A23,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,22.67
+15,optimized,reopen,5,G23,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,11.53
+15,optimized,reopen,5,H23,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,optimized,reopen,5,J23,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.67
+15,optimized,reopen,5,M23,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,optimized,reopen,5,A400,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,22.67
+15,optimized,reopen,5,J400,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.67
+15,optimized,reopen,5,M400,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,optimized,reopen,5,H856,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,optimized,reopen,5,M856,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,optimized,reopen,5,H857,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,optimized,reopen,5,M867,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,optimized,reopen,5,A868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,22.67
+15,optimized,reopen,5,B868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,13.67
+15,optimized,reopen,5,G868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,11.53
+15,optimized,reopen,5,H868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,optimized,reopen,5,I868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10.53
+15,optimized,reopen,5,J868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.67
+15,optimized,reopen,5,K868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,optimized,reopen,5,M868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,optimized,reopen,5,B32768,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,13.67
+15,optimized,reopen,5,H32768,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,optimized,reopen,5,M64689,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,optimized,reopen,5,IS1,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,28.5,False,8.4
+15,optimized,reopen,5,IS64690,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,optimized,reopen,5,N2,removed,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,optimized,reopen,5,IS2,removed,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,optimized,reopen,5,N868,removed,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,optimized,reopen,5,IS868,removed,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,optimized,reopen,5,N32768,removed,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,optimized,reopen,5,IS64689,removed,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,optimized,reopen,5,A64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,22.67
+15,optimized,reopen,5,B64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,13.67
+15,optimized,reopen,5,H64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,optimized,reopen,5,N64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,optimized,reopen,5,IS64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,optimized,reopen,5,IT868,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,optimized,reopen,5,N100000,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,optimized,reopen,12,A1,business,11,宋体,True,False,-4142,False,65280,0,常规 6,General,-4108,-4108,True,-4128,False,0,1,255,1,False,False,27,False,8.4
+15,optimized,reopen,12,G1,business,11,宋体,True,False,-4142,False,65280,0,Normal,General,-4108,-4108,True,-4128,False,0,1,255,1,False,False,27,False,18
+15,optimized,reopen,12,H1,business,11,宋体,True,False,-4142,False,65280,0,Normal,General,-4108,-4108,True,-4128,False,0,1,255,1,False,False,27,False,13.13
+15,optimized,reopen,12,G2,business,10,宋体,False,False,-4142,False,16711680,0,Normal,General,-4108,-4108,True,-4128,False,0,-4142,16777215,1,False,False,51,False,18
+15,optimized,reopen,12,H2,business,10,宋体,False,False,-4142,False,16711680,0,Normal,General,-4108,-4108,True,-4128,False,0,-4142,16777215,1,False,False,51,False,13.13
+15,optimized,reopen,12,G1586,business,10,宋体,False,False,-4142,False,16711680,0,Normal,General,-4108,-4108,True,-4128,False,0,-4142,16777215,1,False,False,25.5,False,18
+15,optimized,reopen,12,H1586,business,10,宋体,False,False,-4142,False,16711680,0,Normal,General,-4108,-4108,True,-4128,False,0,-4142,16777215,1,False,False,25.5,False,13.13
+15,optimized,reopen,12,AD1586,business,10,宋体,False,False,-4142,False,16711680,0,常规 6,"[$-10804]#,##0.00;-#,##0.00",-4152,-4108,True,-4128,False,0,-4142,16777215,1,False,False,25.5,False,16.67
+15,optimized,reopen,12,AD1590,business,11,宋体,False,False,-4142,False,0,2,千位分隔 4,"_ * #,##0.00_ ;_ * -#,##0.00_ ;_ * ""-""??_ ;_ @_ ",1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,16.67
+15,optimized,reopen,12,M1592,business,11,宋体,False,False,-4142,False,0,2,Comma,"_ * #,##0.00_ ;_ * -#,##0.00_ ;_ * ""-""??_ ;_ @_ ",1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,12.13
+15,optimized,reopen,12,V1593,business,11,宋体,False,False,-4142,False,0,2,Comma,"_ * #,##0.00_ ;_ * -#,##0.00_ ;_ * ""-""??_ ;_ @_ ",1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,17.8
+15,optimized,reopen,12,H1587,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,optimized,reopen,12,G1587,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,18
+15,optimized,reopen,12,G1590,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,18
+15,optimized,reopen,12,H1593,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,optimized,reopen,12,G1046116,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,18
+15,optimized,reopen,12,H1046116,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,optimized,reopen,12,G1594,removed,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,18
+15,optimized,reopen,12,H1594,removed,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,optimized,reopen,12,H32768,removed,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,optimized,reopen,12,H500000,removed,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,optimized,reopen,12,H1046115,removed,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,optimized,reopen,12,G1046117,outside,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,18
+15,optimized,reopen,12,H1046117,outside,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,optimized,reopen,12,H1048576,outside,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,optimized,reopen,12,AH1594,outside,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,8.4
+15,source,open,5,A1,business,9,宋体,False,False,-4142,False,0,0,Normal,0.00_);[Red](0.00),-4108,-4108,True,-4128,False,0,-4142,16777215,,True,False,28.5,False,22.67
+15,source,open,5,A2,business,9,宋体,False,False,-4142,False,0,0,Normal,0.00_);[Red](0.00),-4108,-4108,True,-4128,False,0,-4142,16777215,,True,False,15.8,False,22.67
+15,source,open,5,H2,business,9,宋体,False,False,-4142,False,0,0,Normal,General,-4108,-4108,True,-4128,False,0,-4142,16777215,,True,False,15.8,False,9.53
+15,source,open,5,A3,business,8,宋体,False,False,-4142,False,0,0,Normal,0.00_);[Red](0.00),1,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,22.67
+15,source,open,5,C4,business,8,宋体,False,False,-4142,False,0,0,Normal,0.00_);[Red](0.00),1,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,15.13
+15,source,open,5,H858,business,8,Arial,False,False,-4142,False,0,0,千位分隔 2 4,"_-* #,##0.00_-;-* #,##0.00_-;_-* -??_-;_-@_-",-4108,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,9.53
+15,source,open,5,D858,business,8,Arial,False,False,-4142,False,0,0,千位分隔 2 4,"_-* #,##0.00_-;-* #,##0.00_-;_-* -??_-;_-@_-",1,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,8.53
+15,source,open,5,E867,business,12,宋体,False,False,-4142,False,0,0,千位分隔[0] 4,"_ * #,##0_ ;_ * -#,##0_ ;_ * ""-""_ ;_ @_ ",1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,13.27
+15,source,open,5,F867,business,8,Arial,False,False,-4142,False,0,0,千位分隔 2 4,"_-* #,##0.00_-;-* #,##0.00_-;_-* -??_-;_-@_-",1,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,11.53
+15,source,open,5,G867,business,8,Arial,False,False,-4142,False,0,0,千位分隔 2 4,"_-* #,##0.00_-;-* #,##0.00_-;_-* -??_-;_-@_-",1,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,11.53
+15,source,open,5,A23,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,22.67
+15,source,open,5,G23,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,11.53
+15,source,open,5,H23,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,source,open,5,J23,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.67
+15,source,open,5,M23,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,source,open,5,A400,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,22.67
+15,source,open,5,J400,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.67
+15,source,open,5,M400,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,source,open,5,H856,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,source,open,5,M856,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,source,open,5,H857,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,source,open,5,M867,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,source,open,5,A868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,22.67
+15,source,open,5,B868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,13.67
+15,source,open,5,G868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,11.53
+15,source,open,5,H868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,source,open,5,I868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10.53
+15,source,open,5,J868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.67
+15,source,open,5,K868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,source,open,5,M868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,source,open,5,B32768,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,13.67
+15,source,open,5,H32768,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,source,open,5,M64689,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,source,open,5,IS1,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,28.5,False,8.4
+15,source,open,5,IS64690,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,source,open,5,N2,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,source,open,5,IS2,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,source,open,5,N868,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,source,open,5,IS868,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,source,open,5,N32768,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,source,open,5,IS64689,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,source,before,5,A64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,22.67
+15,source,entered,5,A64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,22.67
+15,source,before,5,B64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,13.67
+15,source,entered,5,B64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,13.67
+15,source,before,5,H64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,source,entered,5,H64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,source,before,5,N64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,source,entered,5,N64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,source,before,5,IS64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,source,entered,5,IS64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,source,before,5,IT868,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,source,entered,5,IT868,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,source,before,5,N100000,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,source,entered,5,N100000,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,source,open,12,A1,business,11,宋体,True,False,-4142,False,65280,0,常规 6,General,-4108,-4108,True,-4128,False,0,1,255,1,False,False,27,False,8.4
+15,source,open,12,G1,business,11,宋体,True,False,-4142,False,65280,0,Normal,General,-4108,-4108,True,-4128,False,0,1,255,1,False,False,27,False,18
+15,source,open,12,H1,business,11,宋体,True,False,-4142,False,65280,0,Normal,General,-4108,-4108,True,-4128,False,0,1,255,1,False,False,27,False,13.13
+15,source,open,12,G2,business,10,宋体,False,False,-4142,False,16711680,0,Normal,General,-4108,-4108,True,-4128,False,0,-4142,16777215,1,False,False,51,False,18
+15,source,open,12,H2,business,10,宋体,False,False,-4142,False,16711680,0,Normal,General,-4108,-4108,True,-4128,False,0,-4142,16777215,1,False,False,51,False,13.13
+15,source,open,12,G1586,business,10,宋体,False,False,-4142,False,16711680,0,Normal,General,-4108,-4108,True,-4128,False,0,-4142,16777215,1,False,False,25.5,False,18
+15,source,open,12,H1586,business,10,宋体,False,False,-4142,False,16711680,0,Normal,General,-4108,-4108,True,-4128,False,0,-4142,16777215,1,False,False,25.5,False,13.13
+15,source,open,12,AD1586,business,10,宋体,False,False,-4142,False,16711680,0,常规 6,"[$-10804]#,##0.00;-#,##0.00",-4152,-4108,True,-4128,False,0,-4142,16777215,1,False,False,25.5,False,16.67
+15,source,open,12,AD1590,business,11,宋体,False,False,-4142,False,0,2,千位分隔 4,"_ * #,##0.00_ ;_ * -#,##0.00_ ;_ * ""-""??_ ;_ @_ ",1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,16.67
+15,source,open,12,M1592,business,11,宋体,False,False,-4142,False,0,2,Comma,"_ * #,##0.00_ ;_ * -#,##0.00_ ;_ * ""-""??_ ;_ @_ ",1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,12.13
+15,source,open,12,V1593,business,11,宋体,False,False,-4142,False,0,2,Comma,"_ * #,##0.00_ ;_ * -#,##0.00_ ;_ * ""-""??_ ;_ @_ ",1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,17.8
+15,source,open,12,H1587,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,source,open,12,G1587,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,18
+15,source,open,12,G1590,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,18
+15,source,open,12,H1593,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,source,open,12,G1046116,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,18
+15,source,open,12,H1046116,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,source,open,12,G1594,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,18
+15,source,open,12,H1594,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,source,open,12,H32768,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,source,open,12,H500000,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,source,open,12,H1046115,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,source,before,12,G1046117,outside,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,18
+15,source,entered,12,G1046117,outside,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,18
+15,source,before,12,H1046117,outside,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,source,entered,12,H1046117,outside,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,source,before,12,H1048576,outside,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,source,entered,12,H1048576,outside,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,source,before,12,AH1594,outside,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,8.4
+15,source,entered,12,AH1594,outside,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,8.4
+15,source,reopen,5,A1,business,9,宋体,False,False,-4142,False,0,0,Normal,0.00_);[Red](0.00),-4108,-4108,True,-4128,False,0,-4142,16777215,,True,False,28.5,False,22.67
+15,source,reopen,5,A2,business,9,宋体,False,False,-4142,False,0,0,Normal,0.00_);[Red](0.00),-4108,-4108,True,-4128,False,0,-4142,16777215,,True,False,15.8,False,22.67
+15,source,reopen,5,H2,business,9,宋体,False,False,-4142,False,0,0,Normal,General,-4108,-4108,True,-4128,False,0,-4142,16777215,,True,False,15.8,False,9.53
+15,source,reopen,5,A3,business,8,宋体,False,False,-4142,False,0,0,Normal,0.00_);[Red](0.00),1,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,22.67
+15,source,reopen,5,C4,business,8,宋体,False,False,-4142,False,0,0,Normal,0.00_);[Red](0.00),1,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,15.13
+15,source,reopen,5,H858,business,8,Arial,False,False,-4142,False,0,0,千位分隔 2 4,"_-* #,##0.00_-;-* #,##0.00_-;_-* -??_-;_-@_-",-4108,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,9.53
+15,source,reopen,5,D858,business,8,Arial,False,False,-4142,False,0,0,千位分隔 2 4,"_-* #,##0.00_-;-* #,##0.00_-;_-* -??_-;_-@_-",1,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,8.53
+15,source,reopen,5,E867,business,12,宋体,False,False,-4142,False,0,0,千位分隔[0] 4,"_ * #,##0_ ;_ * -#,##0_ ;_ * ""-""_ ;_ @_ ",1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,13.27
+15,source,reopen,5,F867,business,8,Arial,False,False,-4142,False,0,0,千位分隔 2 4,"_-* #,##0.00_-;-* #,##0.00_-;_-* -??_-;_-@_-",1,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,11.53
+15,source,reopen,5,G867,business,8,Arial,False,False,-4142,False,0,0,千位分隔 2 4,"_-* #,##0.00_-;-* #,##0.00_-;_-* -??_-;_-@_-",1,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,11.53
+15,source,reopen,5,A23,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,22.67
+15,source,reopen,5,G23,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,11.53
+15,source,reopen,5,H23,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,source,reopen,5,J23,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.67
+15,source,reopen,5,M23,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,source,reopen,5,A400,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,22.67
+15,source,reopen,5,J400,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.67
+15,source,reopen,5,M400,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,source,reopen,5,H856,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,source,reopen,5,M856,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,source,reopen,5,H857,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,source,reopen,5,M867,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,source,reopen,5,A868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,22.67
+15,source,reopen,5,B868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,13.67
+15,source,reopen,5,G868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,11.53
+15,source,reopen,5,H868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,source,reopen,5,I868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10.53
+15,source,reopen,5,J868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.67
+15,source,reopen,5,K868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,source,reopen,5,M868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,source,reopen,5,B32768,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,13.67
+15,source,reopen,5,H32768,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,source,reopen,5,M64689,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,source,reopen,5,IS1,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,28.5,False,8.4
+15,source,reopen,5,IS64690,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,source,reopen,5,N2,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,source,reopen,5,IS2,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,source,reopen,5,N868,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,source,reopen,5,IS868,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,source,reopen,5,N32768,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,source,reopen,5,IS64689,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,source,reopen,5,A64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,22.67
+15,source,reopen,5,B64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,13.67
+15,source,reopen,5,H64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,source,reopen,5,N64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,source,reopen,5,IS64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,source,reopen,5,IT868,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,source,reopen,5,N100000,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,source,reopen,12,A1,business,11,宋体,True,False,-4142,False,65280,0,常规 6,General,-4108,-4108,True,-4128,False,0,1,255,1,False,False,27,False,8.4
+15,source,reopen,12,G1,business,11,宋体,True,False,-4142,False,65280,0,Normal,General,-4108,-4108,True,-4128,False,0,1,255,1,False,False,27,False,18
+15,source,reopen,12,H1,business,11,宋体,True,False,-4142,False,65280,0,Normal,General,-4108,-4108,True,-4128,False,0,1,255,1,False,False,27,False,13.13
+15,source,reopen,12,G2,business,10,宋体,False,False,-4142,False,16711680,0,Normal,General,-4108,-4108,True,-4128,False,0,-4142,16777215,1,False,False,51,False,18
+15,source,reopen,12,H2,business,10,宋体,False,False,-4142,False,16711680,0,Normal,General,-4108,-4108,True,-4128,False,0,-4142,16777215,1,False,False,51,False,13.13
+15,source,reopen,12,G1586,business,10,宋体,False,False,-4142,False,16711680,0,Normal,General,-4108,-4108,True,-4128,False,0,-4142,16777215,1,False,False,25.5,False,18
+15,source,reopen,12,H1586,business,10,宋体,False,False,-4142,False,16711680,0,Normal,General,-4108,-4108,True,-4128,False,0,-4142,16777215,1,False,False,25.5,False,13.13
+15,source,reopen,12,AD1586,business,10,宋体,False,False,-4142,False,16711680,0,常规 6,"[$-10804]#,##0.00;-#,##0.00",-4152,-4108,True,-4128,False,0,-4142,16777215,1,False,False,25.5,False,16.67
+15,source,reopen,12,AD1590,business,11,宋体,False,False,-4142,False,0,2,千位分隔 4,"_ * #,##0.00_ ;_ * -#,##0.00_ ;_ * ""-""??_ ;_ @_ ",1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,16.67
+15,source,reopen,12,M1592,business,11,宋体,False,False,-4142,False,0,2,Comma,"_ * #,##0.00_ ;_ * -#,##0.00_ ;_ * ""-""??_ ;_ @_ ",1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,12.13
+15,source,reopen,12,V1593,business,11,宋体,False,False,-4142,False,0,2,Comma,"_ * #,##0.00_ ;_ * -#,##0.00_ ;_ * ""-""??_ ;_ @_ ",1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,17.8
+15,source,reopen,12,H1587,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,source,reopen,12,G1587,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,18
+15,source,reopen,12,G1590,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,18
+15,source,reopen,12,H1593,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,source,reopen,12,G1046116,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,18
+15,source,reopen,12,H1046116,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,source,reopen,12,G1594,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,18
+15,source,reopen,12,H1594,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,source,reopen,12,H32768,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,source,reopen,12,H500000,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,source,reopen,12,H1046115,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,source,reopen,12,G1046117,outside,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,18
+15,source,reopen,12,H1046117,outside,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,source,reopen,12,H1048576,outside,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,source,reopen,12,AH1594,outside,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,8.4
+15,old,open,5,A1,business,9,宋体,False,False,-4142,False,0,0,Normal,0.00_);[Red](0.00),-4108,-4108,True,-4128,False,0,-4142,16777215,,True,False,28.5,False,22.67
+15,old,open,5,A2,business,9,宋体,False,False,-4142,False,0,0,Normal,0.00_);[Red](0.00),-4108,-4108,True,-4128,False,0,-4142,16777215,,True,False,15.8,False,22.67
+15,old,open,5,H2,business,9,宋体,False,False,-4142,False,0,0,Normal,General,-4108,-4108,True,-4128,False,0,-4142,16777215,,True,False,15.8,False,9.53
+15,old,open,5,A3,business,8,宋体,False,False,-4142,False,0,0,Normal,0.00_);[Red](0.00),1,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,22.67
+15,old,open,5,C4,business,8,宋体,False,False,-4142,False,0,0,Normal,0.00_);[Red](0.00),1,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,15.13
+15,old,open,5,H858,business,8,Arial,False,False,-4142,False,0,0,千位分隔 2 4,"_-* #,##0.00_-;-* #,##0.00_-;_-* -??_-;_-@_-",-4108,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,9.53
+15,old,open,5,D858,business,8,Arial,False,False,-4142,False,0,0,千位分隔 2 4,"_-* #,##0.00_-;-* #,##0.00_-;_-* -??_-;_-@_-",1,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,8.53
+15,old,open,5,E867,business,12,宋体,False,False,-4142,False,0,0,千位分隔[0] 4,"_ * #,##0_ ;_ * -#,##0_ ;_ * ""-""_ ;_ @_ ",1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,13.27
+15,old,open,5,F867,business,8,Arial,False,False,-4142,False,0,0,千位分隔 2 4,"_-* #,##0.00_-;-* #,##0.00_-;_-* -??_-;_-@_-",1,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,11.53
+15,old,open,5,G867,business,8,Arial,False,False,-4142,False,0,0,千位分隔 2 4,"_-* #,##0.00_-;-* #,##0.00_-;_-* -??_-;_-@_-",1,-4108,False,-4128,False,0,-4142,16777215,1,True,False,15.8,False,11.53
+15,old,open,5,A23,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,22.67
+15,old,open,5,G23,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,11.53
+15,old,open,5,H23,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,old,open,5,J23,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.67
+15,old,open,5,M23,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,old,open,5,A400,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,22.67
+15,old,open,5,J400,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.67
+15,old,open,5,M400,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,old,open,5,H856,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,old,open,5,M856,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,old,open,5,H857,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,old,open,5,M867,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,old,open,5,A868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,22.67
+15,old,open,5,B868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,13.67
+15,old,open,5,G868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,11.53
+15,old,open,5,H868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,old,open,5,I868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10.53
+15,old,open,5,J868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.67
+15,old,open,5,K868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,old,open,5,M868,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,old,open,5,B32768,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,13.67
+15,old,open,5,H32768,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,old,open,5,M64689,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,10
+15,old,open,5,IS1,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,28.5,False,8.4
+15,old,open,5,IS64690,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,old,open,5,N2,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,old,open,5,IS2,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,old,open,5,N868,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,old,open,5,IS868,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,old,open,5,N32768,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,old,open,5,IS64689,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,old,before,5,A64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,22.67
+15,old,entered,5,A64691,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,22.67
+15,old,before,5,B64691,outside,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,13.67
+15,old,entered,5,B64691,outside,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,13.67
+15,old,before,5,H64691,outside,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,old,entered,5,H64691,outside,11,宋体,False,False,-4142,False,0,2,Normal,General,-4108,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,9.53
+15,old,before,5,N64691,outside,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,old,entered,5,N64691,outside,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,old,before,5,IS64691,outside,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,old,entered,5,IS64691,outside,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,old,before,5,IT868,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,old,entered,5,IT868,outside,12,宋体,False,False,-4142,False,0,0,常规 2 12 2 10,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,old,before,5,N100000,outside,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,old,entered,5,N100000,outside,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,15.8,False,8.4
+15,old,open,12,A1,business,11,宋体,True,False,-4142,False,65280,0,常规 6,General,-4108,-4108,True,-4128,False,0,1,255,1,False,False,27,False,8.4
+15,old,open,12,G1,business,11,宋体,True,False,-4142,False,65280,0,Normal,General,-4108,-4108,True,-4128,False,0,1,255,1,False,False,27,False,18
+15,old,open,12,H1,business,11,宋体,True,False,-4142,False,65280,0,Normal,General,-4108,-4108,True,-4128,False,0,1,255,1,False,False,27,False,13.13
+15,old,open,12,G2,business,10,宋体,False,False,-4142,False,16711680,0,Normal,General,-4108,-4108,True,-4128,False,0,-4142,16777215,1,False,False,51,False,18
+15,old,open,12,H2,business,10,宋体,False,False,-4142,False,16711680,0,Normal,General,-4108,-4108,True,-4128,False,0,-4142,16777215,1,False,False,51,False,13.13
+15,old,open,12,G1586,business,10,宋体,False,False,-4142,False,16711680,0,Normal,General,-4108,-4108,True,-4128,False,0,-4142,16777215,1,False,False,25.5,False,18
+15,old,open,12,H1586,business,10,宋体,False,False,-4142,False,16711680,0,Normal,General,-4108,-4108,True,-4128,False,0,-4142,16777215,1,False,False,25.5,False,13.13
+15,old,open,12,AD1586,business,10,宋体,False,False,-4142,False,16711680,0,常规 6,"[$-10804]#,##0.00;-#,##0.00",-4152,-4108,True,-4128,False,0,-4142,16777215,1,False,False,25.5,False,16.67
+15,old,open,12,AD1590,business,11,宋体,False,False,-4142,False,0,2,千位分隔 4,"_ * #,##0.00_ ;_ * -#,##0.00_ ;_ * ""-""??_ ;_ @_ ",1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,16.67
+15,old,open,12,M1592,business,11,宋体,False,False,-4142,False,0,2,Comma,"_ * #,##0.00_ ;_ * -#,##0.00_ ;_ * ""-""??_ ;_ @_ ",1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,12.13
+15,old,open,12,V1593,business,11,宋体,False,False,-4142,False,0,2,Comma,"_ * #,##0.00_ ;_ * -#,##0.00_ ;_ * ""-""??_ ;_ @_ ",1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,17.8
+15,old,open,12,H1587,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,old,open,12,G1587,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,18
+15,old,open,12,G1590,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,18
+15,old,open,12,H1593,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,old,open,12,G1046116,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,18
+15,old,open,12,H1046116,reserved,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,old,open,12,G1594,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,18
+15,old,open,12,H1594,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,old,open,12,H32768,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,old,open,12,H500000,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,old,open,12,H1046115,removed,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,old,before,12,G1046117,outside,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,18
+15,old,entered,12,G1046117,outside,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,18
+15,old,before,12,H1046117,outside,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,old,entered,12,H1046117,outside,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,old,before,12,H1048576,outside,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,old,entered,12,H1048576,outside,11,宋体,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,13.13
+15,old,before,12,AH1594,outside,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,8.4
+15,old,entered,12,AH1594,outside,11,宋体,False,False,-4142,False,0,2,常规 6,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.5,False,8.4
+8,optimized,open,8,A1,business,10,微软雅黑,True,False,-4142,False,0,0,常规 2,General,-4108,-4160,False,-4128,False,0,1,12566463,1,True,False,14.7,False,6
+8,optimized,open,8,K1,business,10,微软雅黑,True,False,-4142,False,0,0,Normal 17,General,-4108,-4107,False,-4128,False,0,1,12566463,-4142,True,False,14.7,False,65.13
+8,optimized,open,8,A2,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,General,1,-4107,False,-4128,False,0,-4142,16777215,1,True,False,13.9,False,6
+8,optimized,open,8,J2,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,12.47
+8,optimized,open,8,K2,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,65.13
+8,optimized,open,8,K1484,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,65.13
+8,optimized,open,8,K1527,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,65.13
+8,optimized,open,8,K1689,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,65.13
+8,optimized,open,8,L1,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,14.7,False,8.07
+8,optimized,open,8,L2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,optimized,open,8,IV2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,optimized,open,8,IW2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,optimized,open,8,XEQ2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,optimized,open,8,XER2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,optimized,open,8,L1484,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,1,5296274,-4142,True,False,13.9,False,8.07
+8,optimized,open,8,IW1484,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,1,5296274,-4142,True,False,13.9,False,8.07
+8,optimized,open,8,L1527,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,1,11323383,-4142,True,False,13.9,False,8.07
+8,optimized,open,8,IW1527,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,1,11323383,-4142,True,False,13.9,False,8.07
+8,optimized,open,8,XEQ1688,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,optimized,open,8,XER1689,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,optimized,before,8,XES2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,optimized,entered,8,XES2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,optimized,before,8,XFD1484,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,optimized,entered,8,XFD1484,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,optimized,before,8,XET2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,optimized,entered,8,XET2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,optimized,before,8,XFD2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,optimized,entered,8,XFD2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,optimized,open,13,A1,business,10,微软雅黑,True,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,True,-4128,False,0,1,12566463,-4142,True,False,14.7,False,8.47
+8,optimized,open,13,N1,business,10,微软雅黑,True,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,14.7,False,44.33
+8,optimized,open,13,A2,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,optimized,open,13,H2,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,General,-4131,-4108,False,-4128,True,0,-4142,16777215,,False,False,0,True,25.53
+8,optimized,open,13,N2,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,44.33
+8,optimized,open,13,H185,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,General,-4131,-4108,False,-4128,True,0,1,15716082,,False,False,0,True,25.53
+8,optimized,open,13,N501,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,44.33
+8,optimized,open,13,N875,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,44.33
+8,optimized,open,13,N1243,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,44.33
+8,optimized,open,13,N1254,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,44.33
+8,optimized,open,13,O1,reserved,10,微软雅黑,True,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,14.7,False,8.47
+8,optimized,open,13,O2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,optimized,open,13,IV2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,optimized,open,13,IW2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,optimized,open,13,XEQ2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,optimized,open,13,XER2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,optimized,open,13,O185,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,15716082,-4142,True,False,0,True,8.47
+8,optimized,open,13,O501,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,5296274,-4142,True,False,0,True,8.47
+8,optimized,open,13,O795,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,optimized,open,13,O875,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,65535,-4142,True,False,13.9,False,8.47
+8,optimized,open,13,O1243,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,11323383,-4142,True,False,0,True,8.47
+8,optimized,open,13,IW1244,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,11323383,-4142,True,False,13.9,False,8.47
+8,optimized,open,13,XEQ1253,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.47
+8,optimized,open,13,XER1254,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,optimized,before,13,XES2,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,optimized,entered,13,XES2,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,optimized,before,13,XFD1243,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,optimized,entered,13,XFD1243,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,optimized,before,13,XET2,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,optimized,entered,13,XET2,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,optimized,before,13,XFD2,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,optimized,entered,13,XFD2,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,source,open,8,A1,business,10,微软雅黑,True,False,-4142,False,0,0,常规 2,General,-4108,-4160,False,-4128,False,0,1,12566463,1,True,False,14.7,False,6
+8,source,open,8,K1,business,10,微软雅黑,True,False,-4142,False,0,0,Normal 17,General,-4108,-4107,False,-4128,False,0,1,12566463,-4142,True,False,14.7,False,65.13
+8,source,open,8,A2,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,General,1,-4107,False,-4128,False,0,-4142,16777215,1,True,False,13.9,False,6
+8,source,open,8,J2,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,12.47
+8,source,open,8,K2,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,65.13
+8,source,open,8,K1484,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,65.13
+8,source,open,8,K1527,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,65.13
+8,source,open,8,K1689,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,65.13
+8,source,open,8,L1,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,14.7,False,8.07
+8,source,open,8,L2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,source,open,8,IV2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,source,open,8,IW2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,source,open,8,XEQ2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,source,open,8,XER2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,source,open,8,L1484,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,1,5296274,-4142,True,False,13.9,False,8.07
+8,source,open,8,IW1484,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,1,5296274,-4142,True,False,13.9,False,8.07
+8,source,open,8,L1527,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,1,11323383,-4142,True,False,13.9,False,8.07
+8,source,open,8,IW1527,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,1,11323383,-4142,True,False,13.9,False,8.07
+8,source,open,8,XEQ1688,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,source,open,8,XER1689,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,source,before,8,XES2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,source,entered,8,XES2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,source,before,8,XFD1484,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,source,entered,8,XFD1484,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,source,before,8,XET2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,source,entered,8,XET2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,source,before,8,XFD2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,source,entered,8,XFD2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,source,open,13,A1,business,10,微软雅黑,True,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,True,-4128,False,0,1,12566463,-4142,True,False,14.7,False,8.47
+8,source,open,13,N1,business,10,微软雅黑,True,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,14.7,False,44.33
+8,source,open,13,A2,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,source,open,13,H2,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,General,-4131,-4108,False,-4128,True,0,-4142,16777215,,False,False,0,True,25.53
+8,source,open,13,N2,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,44.33
+8,source,open,13,H185,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,General,-4131,-4108,False,-4128,True,0,1,15716082,,False,False,0,True,25.53
+8,source,open,13,N501,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,44.33
+8,source,open,13,N875,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,44.33
+8,source,open,13,N1243,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,44.33
+8,source,open,13,N1254,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,44.33
+8,source,open,13,O1,reserved,10,微软雅黑,True,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,14.7,False,8.47
+8,source,open,13,O2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,source,open,13,IV2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,source,open,13,IW2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,source,open,13,XEQ2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,source,open,13,XER2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,source,open,13,O185,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,15716082,-4142,True,False,0,True,8.47
+8,source,open,13,O501,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,5296274,-4142,True,False,0,True,8.47
+8,source,open,13,O795,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,source,open,13,O875,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,65535,-4142,True,False,13.9,False,8.47
+8,source,open,13,O1243,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,11323383,-4142,True,False,0,True,8.47
+8,source,open,13,IW1244,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,11323383,-4142,True,False,13.9,False,8.47
+8,source,open,13,XEQ1253,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.47
+8,source,open,13,XER1254,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,source,before,13,XES2,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,source,entered,13,XES2,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,source,before,13,XFD1243,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,source,entered,13,XFD1243,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,source,before,13,XET2,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,source,entered,13,XET2,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,source,before,13,XFD2,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,source,entered,13,XFD2,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,old,open,8,A1,business,10,微软雅黑,True,False,-4142,False,0,0,常规 2,General,-4108,-4160,False,-4128,False,0,1,12566463,1,True,False,14.7,False,6
+8,old,open,8,K1,business,10,微软雅黑,True,False,-4142,False,0,0,Normal 17,General,-4108,-4107,False,-4128,False,0,1,12566463,-4142,True,False,14.7,False,65.13
+8,old,open,8,A2,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,General,1,-4107,False,-4128,False,0,-4142,16777215,1,True,False,13.9,False,6
+8,old,open,8,J2,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,12.47
+8,old,open,8,K2,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,65.13
+8,old,open,8,K1484,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,65.13
+8,old,open,8,K1527,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,65.13
+8,old,open,8,K1689,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,65.13
+8,old,open,8,L1,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,14.7,False,8.07
+8,old,open,8,L2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,old,open,8,IV2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,old,open,8,IW2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,old,open,8,XEQ2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,old,open,8,XER2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,old,open,8,L1484,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,1,5296274,-4142,True,False,13.9,False,8.07
+8,old,open,8,IW1484,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,1,5296274,-4142,True,False,13.9,False,8.07
+8,old,open,8,L1527,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,1,11323383,-4142,True,False,13.9,False,8.07
+8,old,open,8,IW1527,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,1,11323383,-4142,True,False,13.9,False,8.07
+8,old,open,8,XEQ1688,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,old,open,8,XER1689,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,old,before,8,XES2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,old,entered,8,XES2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,old,before,8,XFD1484,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,1,5296274,-4142,True,False,13.9,False,8.07
+8,old,entered,8,XFD1484,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,1,5296274,-4142,True,False,13.9,False,8.07
+8,old,before,8,XET2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,old,entered,8,XET2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,old,before,8,XFD2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,old,entered,8,XFD2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+8,old,open,13,A1,business,10,微软雅黑,True,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,True,-4128,False,0,1,12566463,-4142,True,False,14.7,False,8.47
+8,old,open,13,N1,business,10,微软雅黑,True,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,14.7,False,44.33
+8,old,open,13,A2,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,old,open,13,H2,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,General,-4131,-4108,False,-4128,True,0,-4142,16777215,,False,False,0,True,25.53
+8,old,open,13,N2,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,44.33
+8,old,open,13,H185,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,General,-4131,-4108,False,-4128,True,0,1,15716082,,False,False,0,True,25.53
+8,old,open,13,N501,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,44.33
+8,old,open,13,N875,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,44.33
+8,old,open,13,N1243,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,44.33
+8,old,open,13,N1254,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,44.33
+8,old,open,13,O1,reserved,10,微软雅黑,True,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,14.7,False,8.47
+8,old,open,13,O2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,old,open,13,IV2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,old,open,13,IW2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,old,open,13,XEQ2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,old,open,13,XER2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,old,open,13,O185,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,15716082,-4142,True,False,0,True,8.47
+8,old,open,13,O501,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,5296274,-4142,True,False,0,True,8.47
+8,old,open,13,O795,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,old,open,13,O875,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,65535,-4142,True,False,13.9,False,8.47
+8,old,open,13,O1243,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,11323383,-4142,True,False,0,True,8.47
+8,old,open,13,IW1244,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,11323383,-4142,True,False,13.9,False,8.47
+8,old,open,13,XEQ1253,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.47
+8,old,open,13,XER1254,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,old,before,13,XES2,outside,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,old,entered,13,XES2,outside,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,old,before,13,XFD1243,outside,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,11323383,-4142,True,False,0,True,8.47
+8,old,entered,13,XFD1243,outside,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,11323383,-4142,True,False,0,True,8.47
+8,old,before,13,XET2,outside,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,old,entered,13,XET2,outside,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,old,before,13,XFD2,outside,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+8,old,entered,13,XFD2,outside,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,optimized,open,8,A1,business,10,微软雅黑,True,False,-4142,False,0,0,常规 2,General,-4108,-4160,False,-4128,False,0,1,12566463,1,True,False,14.7,False,6
+14,optimized,open,8,K1,business,10,微软雅黑,True,False,-4142,False,0,0,Normal 17,General,-4108,-4107,False,-4128,False,0,1,12566463,-4142,True,False,14.7,False,65.13
+14,optimized,open,8,A2,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,General,1,-4107,False,-4128,False,0,-4142,16777215,1,True,False,13.9,False,6
+14,optimized,open,8,J2,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,12.47
+14,optimized,open,8,K2,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,65.13
+14,optimized,open,8,K1484,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,65.13
+14,optimized,open,8,K1527,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,65.13
+14,optimized,open,8,K1689,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,65.13
+14,optimized,open,8,L1,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,14.7,False,8.07
+14,optimized,open,8,L2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,optimized,open,8,IV2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,optimized,open,8,IW2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,optimized,open,8,XEQ2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,optimized,open,8,XER2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,optimized,open,8,L1484,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,1,5296274,-4142,True,False,13.9,False,8.07
+14,optimized,open,8,IW1484,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,1,5296274,-4142,True,False,13.9,False,8.07
+14,optimized,open,8,L1527,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,1,11323383,-4142,True,False,13.9,False,8.07
+14,optimized,open,8,IW1527,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,1,11323383,-4142,True,False,13.9,False,8.07
+14,optimized,open,8,XEQ1688,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,optimized,open,8,XER1689,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,optimized,before,8,XES2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,optimized,entered,8,XES2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,optimized,before,8,XFD1484,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,optimized,entered,8,XFD1484,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,optimized,before,8,XET2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,optimized,entered,8,XET2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,optimized,before,8,XFD2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,optimized,entered,8,XFD2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,optimized,open,13,A1,business,10,微软雅黑,True,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,True,-4128,False,0,1,12566463,-4142,True,False,14.7,False,8.47
+14,optimized,open,13,N1,business,10,微软雅黑,True,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,14.7,False,44.33
+14,optimized,open,13,A2,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,optimized,open,13,H2,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,General,-4131,-4108,False,-4128,True,0,-4142,16777215,,False,False,0,True,25.53
+14,optimized,open,13,N2,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,44.33
+14,optimized,open,13,H185,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,General,-4131,-4108,False,-4128,True,0,1,15716082,,False,False,0,True,25.53
+14,optimized,open,13,N501,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,44.33
+14,optimized,open,13,N875,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,44.33
+14,optimized,open,13,N1243,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,44.33
+14,optimized,open,13,N1254,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,44.33
+14,optimized,open,13,O1,reserved,10,微软雅黑,True,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,14.7,False,8.47
+14,optimized,open,13,O2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,optimized,open,13,IV2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,optimized,open,13,IW2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,optimized,open,13,XEQ2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,optimized,open,13,XER2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,optimized,open,13,O185,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,15716082,-4142,True,False,0,True,8.47
+14,optimized,open,13,O501,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,5296274,-4142,True,False,0,True,8.47
+14,optimized,open,13,O795,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,optimized,open,13,O875,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,65535,-4142,True,False,13.9,False,8.47
+14,optimized,open,13,O1243,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,11323383,-4142,True,False,0,True,8.47
+14,optimized,open,13,IW1244,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,11323383,-4142,True,False,13.9,False,8.47
+14,optimized,open,13,XEQ1253,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.47
+14,optimized,open,13,XER1254,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,optimized,before,13,XES2,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,optimized,entered,13,XES2,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,optimized,before,13,XFD1243,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,optimized,entered,13,XFD1243,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,optimized,before,13,XET2,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,optimized,entered,13,XET2,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,optimized,before,13,XFD2,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,optimized,entered,13,XFD2,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,source,open,8,A1,business,10,微软雅黑,True,False,-4142,False,0,0,常规 2,General,-4108,-4160,False,-4128,False,0,1,12566463,1,True,False,14.7,False,6
+14,source,open,8,K1,business,10,微软雅黑,True,False,-4142,False,0,0,Normal 17,General,-4108,-4107,False,-4128,False,0,1,12566463,-4142,True,False,14.7,False,65.13
+14,source,open,8,A2,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,General,1,-4107,False,-4128,False,0,-4142,16777215,1,True,False,13.9,False,6
+14,source,open,8,J2,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,12.47
+14,source,open,8,K2,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,65.13
+14,source,open,8,K1484,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,65.13
+14,source,open,8,K1527,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,65.13
+14,source,open,8,K1689,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,65.13
+14,source,open,8,L1,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,14.7,False,8.07
+14,source,open,8,L2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,source,open,8,IV2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,source,open,8,IW2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,source,open,8,XEQ2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,source,open,8,XER2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,source,open,8,L1484,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,1,5296274,-4142,True,False,13.9,False,8.07
+14,source,open,8,IW1484,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,1,5296274,-4142,True,False,13.9,False,8.07
+14,source,open,8,L1527,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,1,11323383,-4142,True,False,13.9,False,8.07
+14,source,open,8,IW1527,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,1,11323383,-4142,True,False,13.9,False,8.07
+14,source,open,8,XEQ1688,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,source,open,8,XER1689,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,source,before,8,XES2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,source,entered,8,XES2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,source,before,8,XFD1484,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,source,entered,8,XFD1484,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,source,before,8,XET2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,source,entered,8,XET2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,source,before,8,XFD2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,source,entered,8,XFD2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,source,open,13,A1,business,10,微软雅黑,True,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,True,-4128,False,0,1,12566463,-4142,True,False,14.7,False,8.47
+14,source,open,13,N1,business,10,微软雅黑,True,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,14.7,False,44.33
+14,source,open,13,A2,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,source,open,13,H2,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,General,-4131,-4108,False,-4128,True,0,-4142,16777215,,False,False,0,True,25.53
+14,source,open,13,N2,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,44.33
+14,source,open,13,H185,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,General,-4131,-4108,False,-4128,True,0,1,15716082,,False,False,0,True,25.53
+14,source,open,13,N501,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,44.33
+14,source,open,13,N875,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,44.33
+14,source,open,13,N1243,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,44.33
+14,source,open,13,N1254,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,44.33
+14,source,open,13,O1,reserved,10,微软雅黑,True,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,14.7,False,8.47
+14,source,open,13,O2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,source,open,13,IV2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,source,open,13,IW2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,source,open,13,XEQ2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,source,open,13,XER2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,source,open,13,O185,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,15716082,-4142,True,False,0,True,8.47
+14,source,open,13,O501,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,5296274,-4142,True,False,0,True,8.47
+14,source,open,13,O795,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,source,open,13,O875,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,65535,-4142,True,False,13.9,False,8.47
+14,source,open,13,O1243,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,11323383,-4142,True,False,0,True,8.47
+14,source,open,13,IW1244,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,11323383,-4142,True,False,13.9,False,8.47
+14,source,open,13,XEQ1253,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.47
+14,source,open,13,XER1254,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,source,before,13,XES2,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,source,entered,13,XES2,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,source,before,13,XFD1243,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,source,entered,13,XFD1243,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,source,before,13,XET2,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,source,entered,13,XET2,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,source,before,13,XFD2,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,source,entered,13,XFD2,outside,11,等线,False,False,-4142,False,0,2,Normal,General,1,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,old,open,8,A1,business,10,微软雅黑,True,False,-4142,False,0,0,常规 2,General,-4108,-4160,False,-4128,False,0,1,12566463,1,True,False,14.7,False,6
+14,old,open,8,K1,business,10,微软雅黑,True,False,-4142,False,0,0,Normal 17,General,-4108,-4107,False,-4128,False,0,1,12566463,-4142,True,False,14.7,False,65.13
+14,old,open,8,A2,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,General,1,-4107,False,-4128,False,0,-4142,16777215,1,True,False,13.9,False,6
+14,old,open,8,J2,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,12.47
+14,old,open,8,K2,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,65.13
+14,old,open,8,K1484,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,65.13
+14,old,open,8,K1527,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,65.13
+14,old,open,8,K1689,business,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,65.13
+14,old,open,8,L1,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,14.7,False,8.07
+14,old,open,8,L2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,old,open,8,IV2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,old,open,8,IW2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,old,open,8,XEQ2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,old,open,8,XER2,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,old,open,8,L1484,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,1,5296274,-4142,True,False,13.9,False,8.07
+14,old,open,8,IW1484,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,1,5296274,-4142,True,False,13.9,False,8.07
+14,old,open,8,L1527,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,1,11323383,-4142,True,False,13.9,False,8.07
+14,old,open,8,IW1527,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,1,11323383,-4142,True,False,13.9,False,8.07
+14,old,open,8,XEQ1688,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,old,open,8,XER1689,reserved,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,old,before,8,XES2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,old,entered,8,XES2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,old,before,8,XFD1484,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,1,5296274,-4142,True,False,13.9,False,8.07
+14,old,entered,8,XFD1484,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,1,5296274,-4142,True,False,13.9,False,8.07
+14,old,before,8,XET2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,old,entered,8,XET2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,old,before,8,XFD2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,old,entered,8,XFD2,outside,10,微软雅黑,False,False,-4142,False,0,0,Normal 17,General,1,-4107,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.07
+14,old,open,13,A1,business,10,微软雅黑,True,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,True,-4128,False,0,1,12566463,-4142,True,False,14.7,False,8.47
+14,old,open,13,N1,business,10,微软雅黑,True,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,14.7,False,44.33
+14,old,open,13,A2,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,old,open,13,H2,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,General,-4131,-4108,False,-4128,True,0,-4142,16777215,,False,False,0,True,25.53
+14,old,open,13,N2,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,44.33
+14,old,open,13,H185,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,General,-4131,-4108,False,-4128,True,0,1,15716082,,False,False,0,True,25.53
+14,old,open,13,N501,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,44.33
+14,old,open,13,N875,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,44.33
+14,old,open,13,N1243,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,44.33
+14,old,open,13,N1254,business,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4131,-4108,False,-4128,False,0,-4142,16777215,-4142,True,False,0,True,44.33
+14,old,open,13,O1,reserved,10,微软雅黑,True,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,14.7,False,8.47
+14,old,open,13,O2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,old,open,13,IV2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,old,open,13,IW2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,old,open,13,XEQ2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,old,open,13,XER2,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,old,open,13,O185,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,15716082,-4142,True,False,0,True,8.47
+14,old,open,13,O501,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,5296274,-4142,True,False,0,True,8.47
+14,old,open,13,O795,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,old,open,13,O875,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,65535,-4142,True,False,13.9,False,8.47
+14,old,open,13,O1243,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,11323383,-4142,True,False,0,True,8.47
+14,old,open,13,IW1244,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,11323383,-4142,True,False,13.9,False,8.47
+14,old,open,13,XEQ1253,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,13.9,False,8.47
+14,old,open,13,XER1254,reserved,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,old,before,13,XES2,outside,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,old,entered,13,XES2,outside,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,old,before,13,XFD1243,outside,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,11323383,-4142,True,False,0,True,8.47
+14,old,entered,13,XFD1243,outside,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,1,11323383,-4142,True,False,0,True,8.47
+14,old,before,13,XET2,outside,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,old,entered,13,XET2,outside,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,old,before,13,XFD2,outside,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47
+14,old,entered,13,XFD2,outside,10,微软雅黑,False,False,-4142,False,0,0,千位分隔 2,"_(* #,##0.00_);_(* (#,##0.00);_(* ""-""??_);_(@_)",-4108,-4108,True,-4128,False,0,-4142,16777215,-4142,True,False,0,True,8.47

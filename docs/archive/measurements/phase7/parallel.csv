@@ -1,0 +1,10 @@
+round,mode,elapsed_ms
+1,pipeline,484
+1,two_serial,428
+1,two_pipelines,286
+2,two_serial,449
+2,two_pipelines,307
+2,pipeline,505
+3,two_pipelines,306
+3,pipeline,497
+3,two_serial,428

@@ -1,0 +1,68 @@
+# Cargo build artifacts
+/target/
+
+# Local workbooks and experiment archives
+/sample/
+/repaired/
+/.local/
+~$*.xls*
+*.xls
+*.xlsx
+*.xlsm
+*.xlsb
+*.xlt
+*.xltx
+*.xltm
+*.xla
+*.xlam
+*.xlk
+*.ods
+*.zip
+*.7z
+*.rar
+
+# Local logs (the reviewed research logs already in Git stay tracked)
+*.log
+*.log.*
+
+# Local credentials, private keys and environment overrides
+.env
+.env.*
+!.env.example
+.npmrc
+.netrc
+_netrc
+.pypirc
+.git-credentials
+.ssh/
+.aws/
+.gnupg/
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+*.keystore
+credentials.json
+credentials.*.json
+client_secret*.json
+service-account*.json
+secrets.json
+secrets.toml
+
+# Python development
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# SDK and offline build artifacts
+node_modules/
+/dist/
+/packages/sdk/dist/
+*.tsbuildinfo

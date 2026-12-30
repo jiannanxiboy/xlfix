@@ -1,0 +1,54 @@
+[workspace]
+members = ["crates/*"]
+default-members = [".", "crates/*"]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+xlfix-core = { path = "crates/xlfix-core" }
+xlfix-native = { path = "crates/xlfix-native" }
+xlfix-cli = { path = "crates/xlfix-cli" }
+anyhow = "1.0.105"
+blake3 = "1.8.9"
+cfb = "0.17.0"
+crc32fast = "1.5"
+flate2 = { version = "1.1.11", features = ["zlib-rs"] }
+libc = "0.2"
+libz-sys = { version = "1.1.33", features = ["static"] }
+memchr = "2.8.4"
+quick-xml = "0.37.5"
+rayon-core = "1.13.0"
+regex = "1.13.2"
+roxmltree = "0.21.3"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+tempfile = "3.27.0"
+zip = { version = "2.4", default-features = false, features = ["deflate"] }
+
+[package]
+name = "xlfix"
+version.workspace = true
+edition.workspace = true
+default-run = "xlfix"
+
+[features]
+sample-tests = []
+
+[dependencies]
+anyhow.workspace = true
+xlfix-native.workspace = true
+xlfix-cli.workspace = true
+
+[dev-dependencies]
+blake3.workspace = true
+cfb.workspace = true
+crc32fast.workspace = true
+memchr.workspace = true
+quick-xml.workspace = true
+roxmltree.workspace = true
+serde_json.workspace = true
+tempfile.workspace = true
+zip.workspace = true

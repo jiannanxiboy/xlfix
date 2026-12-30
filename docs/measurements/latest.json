@@ -1,0 +1,973 @@
+{
+  "schema": 1,
+  "measured_at": "2026-12-29T15:55:31+08:00",
+  "source_sha256": "581f25efe6b80c653d8116e464aa08460cb1b9d0b112afcd1c8ed132cfd22679",
+  "git": {
+    "head": null,
+    "dirty": true
+  },
+  "environment": {
+    "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "python": "3.13.13",
+    "os": "Windows"
+  },
+  "command": [
+    "xlfix",
+    "optimize",
+    "INPUT",
+    "OUTPUT"
+  ],
+  "profile": "release --locked",
+  "rounds": 5,
+  "aggregation": "median of trials, batch totals summed per round before median",
+  "executable_sha256": "d13e358b2f251da8ab86955be5f382c34b01fa92dbf92420576641d6340c7062",
+  "samples": {
+    "workbook1.xlsx": {
+      "input_sha256": "385f6971b3543ad8b688b7c0c056e870b9bb2b46c3afdbc09e030bf99b5f61f7",
+      "output_sha256": "e67b280ec91afa688e85a1fc22f70ab62fba87fb3588476110a06a1c4c89528c",
+      "content_sha256": "07223e070b107e33738f4f37cfc237e34bdae8b567de701fbe1e6f46749da6b6",
+      "input_bytes": 5364,
+      "output_bytes": 4435,
+      "fallback": 0,
+      "growth": 0,
+      "rules": {
+        "formula": 1,
+        "link-title": 1,
+        "name-ref": 1
+      },
+      "actions_sha256": "f6dfd8623b08e8442a5f4ed880c129993a635aeeadfd52a72199d1d816b2e2b6",
+      "wall_ms": [
+        20.47,
+        11.18,
+        11.48,
+        13.58,
+        10.65
+      ],
+      "cpu_ms": [
+        0.0,
+        15.62,
+        0.0,
+        31.25,
+        15.62
+      ],
+      "engine_ms": [
+        13,
+        5,
+        5,
+        6,
+        4
+      ],
+      "diagnosed_ms": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "sheets": 1,
+      "input_open_ms": null,
+      "input_open_error": -2146827284,
+      "output_open_ms": 323
+    },
+    "workbook2.xlsx": {
+      "input_sha256": "a0f0c93e2de7d0fe467c820e96bada2fb882db3e9c24d32252a2670359e3bc8b",
+      "output_sha256": "d8e23038e6d8c4c0badd16ba4fbf854085ece7d987260078747cb05feaf7ba9a",
+      "content_sha256": "eb302a0aeb37105ac778fc76d1a0c0a3325896c40e80110ef745f28b8914ddc3",
+      "input_bytes": 5314,
+      "output_bytes": 4294,
+      "fallback": 0,
+      "growth": 0,
+      "rules": {
+        "formula": 1,
+        "name-ref": 1
+      },
+      "actions_sha256": "39384f9f8f9e0fcb366b92fbc23fa88e9f06a08982f77166e47ebd3eec63d574",
+      "wall_ms": [
+        13.62,
+        10.82,
+        11.28,
+        13.1,
+        10.99
+      ],
+      "cpu_ms": [
+        15.62,
+        0.0,
+        15.62,
+        15.62,
+        0.0
+      ],
+      "engine_ms": [
+        5,
+        5,
+        5,
+        5,
+        4
+      ],
+      "diagnosed_ms": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "sheets": 3,
+      "input_open_ms": null,
+      "input_open_error": -2146827284,
+      "output_open_ms": 321
+    },
+    "workbook3.xlsx": {
+      "input_sha256": "2ce1b825c98f6814c78dace58ee1764ea10097922d6c561a4f0429da55f1624d",
+      "output_sha256": "b1e6f74a63396380140b8456f048b55e53f0fd6ddfb6278d357dddebb56f51db",
+      "content_sha256": "45710833d0bf091c649b1a4ec1f321b7cd5bbecc5e035df3a0692f95d3b54a27",
+      "input_bytes": 113441,
+      "output_bytes": 10461,
+      "fallback": 0,
+      "growth": 0,
+      "rules": {
+        "copies": 1,
+        "formula": 1,
+        "name-ref": 1,
+        "normal": 1
+      },
+      "actions_sha256": "27677b363aa7c7d10edbbff115e4c09dc9f7576722aebfccbc985bc474db8c2c",
+      "wall_ms": [
+        14.57,
+        14.25,
+        12.92,
+        21.93,
+        13.09
+      ],
+      "cpu_ms": [
+        15.62,
+        15.62,
+        15.62,
+        15.62,
+        15.62
+      ],
+      "engine_ms": [
+        7,
+        7,
+        6,
+        13,
+        6
+      ],
+      "diagnosed_ms": [
+        2,
+        2,
+        2,
+        7,
+        2
+      ],
+      "sheets": 1,
+      "input_open_ms": null,
+      "input_open_error": -2146827284,
+      "output_open_ms": 321
+    },
+    "workbook4.xlsx": {
+      "input_sha256": "5855ea572ecf6daf82ec7d9255d07929de3034cf3101ce7d4bc2d27db97a70ed",
+      "output_sha256": "bf242c4d26bee920c0cf45b2972887699b327cc71a65c1ab36c902a578b9a5fa",
+      "content_sha256": "4bb791f7338b4f813b32dd1fa1b5b9d7c936f98a81d12f6958836eee8bd798c3",
+      "input_bytes": 3796,
+      "output_bytes": 3650,
+      "fallback": 0,
+      "growth": 0,
+      "rules": {
+        "formula": 1,
+        "link-title": 1,
+        "name-ref": 1
+      },
+      "actions_sha256": "67246693e988c8c2fe7266eddeecfb5900da62d5a8db63b7bd7b186c53d64f0d",
+      "wall_ms": [
+        12.16,
+        13.98,
+        13.6,
+        18.96,
+        10.27
+      ],
+      "cpu_ms": [
+        31.25,
+        15.62,
+        15.62,
+        15.62,
+        0.0
+      ],
+      "engine_ms": [
+        4,
+        5,
+        5,
+        11,
+        4
+      ],
+      "diagnosed_ms": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "sheets": 1,
+      "input_open_ms": null,
+      "input_open_error": -2146827284,
+      "output_open_ms": 325
+    },
+    "workbook5.xls": {
+      "input_sha256": "f00a73dc6d769ffbf3b3eeb858b61dc544756bbd015d6d7c93dc442fdebb9564",
+      "output_sha256": "14b44888dedb29957952e9e0602620ad054b222a43fe58a59c5f6fdd9cd826e8",
+      "content_sha256": "14b44888dedb29957952e9e0602620ad054b222a43fe58a59c5f6fdd9cd826e8",
+      "input_bytes": 1559552,
+      "output_bytes": 499712,
+      "fallback": 0,
+      "growth": 0,
+      "rules": {
+        "rebuild-biff": 1
+      },
+      "actions_sha256": "55869760a9d61d21dfb81939e72b1f1383ea29d28f11dcbd39f55be506d6137e",
+      "wall_ms": [
+        21.16,
+        25.0,
+        18.92,
+        23.29,
+        17.62
+      ],
+      "cpu_ms": [
+        15.62,
+        15.62,
+        15.62,
+        15.62,
+        15.62
+      ],
+      "engine_ms": [
+        12,
+        16,
+        11,
+        16,
+        12
+      ],
+      "diagnosed_ms": [
+        2,
+        2,
+        2,
+        4,
+        2
+      ],
+      "sheets": 13,
+      "input_open_ms": null,
+      "input_open_error": -2146827284,
+      "output_open_ms": 352
+    },
+    "workbook6.xlsx": {
+      "input_sha256": "7f237f0644cabe17e2ac6f556bc5d393682c95c2967592f29620b874d6f090fd",
+      "output_sha256": "ba568af6876d99ada58ca824264bbfa24c188592170a8586ea8fbf9972fc7788",
+      "content_sha256": "5509d2d731e6fdcee1f17ee8e9ee7a43b5c0cbe2355d39ff8ef5280ec1b20021",
+      "input_bytes": 9014,
+      "output_bytes": 6546,
+      "fallback": 0,
+      "growth": 0,
+      "rules": {
+        "control": 1
+      },
+      "actions_sha256": "c8f670af7c17c8959a93114375ddcf027fc5b7564ae1f22d9e829f61ce5f710b",
+      "wall_ms": [
+        13.04,
+        14.07,
+        21.93,
+        14.46,
+        13.77
+      ],
+      "cpu_ms": [
+        15.62,
+        15.62,
+        31.25,
+        15.62,
+        15.62
+      ],
+      "engine_ms": [
+        5,
+        7,
+        12,
+        7,
+        6
+      ],
+      "diagnosed_ms": [
+        1,
+        1,
+        4,
+        2,
+        1
+      ],
+      "sheets": 1,
+      "input_open_ms": null,
+      "input_open_error": -2146827284,
+      "output_open_ms": 331
+    },
+    "workbook7.xlsx": {
+      "input_sha256": "16b53cf70e92ba2856eb8850d1637cb8828134ea8dbac05ba0219f50b37c5e50",
+      "output_sha256": "16b53cf70e92ba2856eb8850d1637cb8828134ea8dbac05ba0219f50b37c5e50",
+      "content_sha256": "667c3e36649731128c195ff51d61b5dcf75b1bbd55cf683c5b2a7869303c4828",
+      "input_bytes": 70562770,
+      "output_bytes": 70562770,
+      "fallback": 0,
+      "growth": 0,
+      "rules": {},
+      "actions_sha256": "e077897a3b45e3b42ee47675ee88f7e493f3e60accd123182e2f73c656e94f9f",
+      "wall_ms": [
+        320.09,
+        333.65,
+        380.27,
+        308.82,
+        347.63
+      ],
+      "cpu_ms": [
+        406.25,
+        500.0,
+        562.5,
+        421.88,
+        421.88
+      ],
+      "engine_ms": [
+        310,
+        325,
+        367,
+        301,
+        338
+      ],
+      "diagnosed_ms": [
+        238,
+        263,
+        287,
+        240,
+        244
+      ],
+      "sheets": 46,
+      "input_open_ms": 10193,
+      "input_open_error": null,
+      "output_open_ms": 10214
+    },
+    "workbook8.xlsx": {
+      "input_sha256": "d469ade45ab5eec1c3dca53c6f7b5c37cfe001b28aec65f9ecdd3853149dcc6d",
+      "output_sha256": "4bb84bdc144b7b67bd1eb9b214ef3ebd025b2c5654bd13e9d7978fe5006ca325",
+      "content_sha256": "ec7c7a6d381e0347b3db42ce6740ebc5ee7c32ae046d23757c2b593559fd3af4",
+      "input_bytes": 126946314,
+      "output_bytes": 3798829,
+      "fallback": 0,
+      "growth": 0,
+      "rules": {
+        "blank-styles": 2,
+        "compact-links": 10
+      },
+      "actions_sha256": "341be3b815a91d6e2bb6d4b083768ce5b59522d214294a8cc5c17800ff108eac",
+      "wall_ms": [
+        852.14,
+        850.81,
+        813.86,
+        815.55,
+        841.05
+      ],
+      "cpu_ms": [
+        1343.75,
+        1296.88,
+        1265.62,
+        1250.0,
+        1265.62
+      ],
+      "engine_ms": [
+        841,
+        839,
+        807,
+        809,
+        834
+      ],
+      "diagnosed_ms": [
+        700,
+        707,
+        679,
+        674,
+        703
+      ],
+      "sheets": 18,
+      "input_open_ms": 46228,
+      "input_open_error": null,
+      "output_open_ms": 2574
+    },
+    "workbook9.xlsx": {
+      "input_sha256": "03902560dcdadaf0dc3fb6993a3dfe447aa10a3c0fe83b1e2e562e7be0daf32d",
+      "output_sha256": "21d044097fa9972983ed2313c446a6f00af3d95d527a738fa78833edd9b4fad7",
+      "content_sha256": "d4cf364696383baed4c8354dc2db65d8e3521cc4810d21f2bc25d8116b1551d1",
+      "input_bytes": 908682,
+      "output_bytes": 908701,
+      "fallback": 0,
+      "growth": 1,
+      "rules": {
+        "query-range": 1
+      },
+      "actions_sha256": "4ec7ea50cf233353596e64b52af132ccab656a494c4585230662f518adbca033",
+      "wall_ms": [
+        62.77,
+        129.12,
+        56.43,
+        53.62,
+        64.49
+      ],
+      "cpu_ms": [
+        46.88,
+        218.75,
+        93.75,
+        46.88,
+        109.38
+      ],
+      "engine_ms": [
+        52,
+        110,
+        49,
+        47,
+        58
+      ],
+      "diagnosed_ms": [
+        8,
+        10,
+        7,
+        8,
+        10
+      ],
+      "sheets": 15,
+      "input_open_ms": null,
+      "input_open_error": -2146827284,
+      "output_open_ms": 1084
+    },
+    "workbook10.xlsx": {
+      "input_sha256": "24572b8bdb00500232a8a201096e57646ed7b6b7235037c2ea6f8a4e70aadf90",
+      "output_sha256": "24572b8bdb00500232a8a201096e57646ed7b6b7235037c2ea6f8a4e70aadf90",
+      "content_sha256": "dded7026d3066e5c4932dcbb09ffce1554f58e7d109beb66dcac28cf2971abd8",
+      "input_bytes": 16871644,
+      "output_bytes": 16871644,
+      "fallback": 0,
+      "growth": 0,
+      "rules": {},
+      "actions_sha256": "e077897a3b45e3b42ee47675ee88f7e493f3e60accd123182e2f73c656e94f9f",
+      "wall_ms": [
+        85.32,
+        92.6,
+        76.39,
+        87.44,
+        87.0
+      ],
+      "cpu_ms": [
+        78.12,
+        93.75,
+        62.5,
+        93.75,
+        78.12
+      ],
+      "engine_ms": [
+        74,
+        84,
+        69,
+        81,
+        80
+      ],
+      "diagnosed_ms": [
+        57,
+        65,
+        53,
+        58,
+        63
+      ],
+      "sheets": 10,
+      "input_open_ms": 1665,
+      "input_open_error": null,
+      "output_open_ms": 1650
+    },
+    "workbook11.xlsx": {
+      "input_sha256": "501cda4a56ce2e9de635421e17933d8e98e0eac34d646fded98f7fc647da6e8d",
+      "output_sha256": "a39d18cf22506d31c0054fd7e85a9afe3e85ad3fcbb0e0a7fca40b993a93394e",
+      "content_sha256": "9302efe688c8604eae4749ddbeaebbb4107c999dfc40cf399504984e1206f92d",
+      "input_bytes": 15408813,
+      "output_bytes": 14164480,
+      "fallback": 0,
+      "growth": 0,
+      "rules": {
+        "compact-links": 7
+      },
+      "actions_sha256": "cb1242f1f8fd3be66d57283dc3946ab9ee39431de2030db9146c7f72d89e6dba",
+      "wall_ms": [
+        607.68,
+        593.99,
+        584.86,
+        630.83,
+        616.82
+      ],
+      "cpu_ms": [
+        875.0,
+        875.0,
+        859.38,
+        937.5,
+        890.62
+      ],
+      "engine_ms": [
+        598,
+        587,
+        576,
+        624,
+        609
+      ],
+      "diagnosed_ms": [
+        193,
+        195,
+        194,
+        193,
+        198
+      ],
+      "sheets": 48,
+      "input_open_ms": 27065,
+      "input_open_error": null,
+      "output_open_ms": 8080
+    },
+    "workbook12.xls": {
+      "input_sha256": "2eb1bdfa6d7ab74dde1d1c96f09b40701d96710f1574fd31f03f40bb359fda00",
+      "output_sha256": "7750020b154c76e9810bdbd769fa35d5a36aa8bb3bc0e999d0aed08d8ef6a106",
+      "content_sha256": "7750020b154c76e9810bdbd769fa35d5a36aa8bb3bc0e999d0aed08d8ef6a106",
+      "input_bytes": 1703936,
+      "output_bytes": 1703936,
+      "fallback": 0,
+      "growth": 0,
+      "rules": {
+        "sst-runs": 1
+      },
+      "actions_sha256": "b3940d871789f142aab830986c7986f7b3aa4946de3cc46ec19e46728b3e99d9",
+      "wall_ms": [
+        23.29,
+        13.24,
+        25.22,
+        16.21,
+        13.12
+      ],
+      "cpu_ms": [
+        15.62,
+        15.62,
+        31.25,
+        15.62,
+        0.0
+      ],
+      "engine_ms": [
+        8,
+        6,
+        16,
+        9,
+        6
+      ],
+      "diagnosed_ms": [
+        3,
+        2,
+        4,
+        2,
+        2
+      ],
+      "sheets": 23,
+      "input_open_ms": null,
+      "input_open_error": -2146827284,
+      "output_open_ms": 1895
+    },
+    "workbook13.xlsx": {
+      "input_sha256": "8e4e9844eb660d2043b21ac11d6cf21f11487f34863fde5cf94b1887e7e903fb",
+      "output_sha256": "8e4e9844eb660d2043b21ac11d6cf21f11487f34863fde5cf94b1887e7e903fb",
+      "content_sha256": "3a4e44e9a37442eb0f3a882eddea6ea69771de10673615b3abaaa5abe5b2151d",
+      "input_bytes": 67320066,
+      "output_bytes": 67320066,
+      "fallback": 0,
+      "growth": 0,
+      "rules": {},
+      "actions_sha256": "e077897a3b45e3b42ee47675ee88f7e493f3e60accd123182e2f73c656e94f9f",
+      "wall_ms": [
+        344.13,
+        376.74,
+        352.02,
+        349.74,
+        374.13
+      ],
+      "cpu_ms": [
+        484.38,
+        531.25,
+        468.75,
+        500.0,
+        500.0
+      ],
+      "engine_ms": [
+        335,
+        369,
+        345,
+        343,
+        367
+      ],
+      "diagnosed_ms": [
+        268,
+        294,
+        275,
+        277,
+        286
+      ],
+      "sheets": 16,
+      "input_open_ms": 19950,
+      "input_open_error": null,
+      "output_open_ms": 19586
+    },
+    "workbook14.xlsx": {
+      "input_sha256": "cf608b3cbddc8daf616e8b245b47c63ddd7583655e3260dd04f0df3311e63e3d",
+      "output_sha256": "4aad6a0eef85238ed44729f27e52e269dbd5f43bdfb27fc8769392672b960d42",
+      "content_sha256": "83464d0a264e9b610a1c6b16616f74e5771d0582dd9a89e5122492f7181fab86",
+      "input_bytes": 126947950,
+      "output_bytes": 3800321,
+      "fallback": 0,
+      "growth": 0,
+      "rules": {
+        "blank-styles": 2,
+        "compact-links": 10
+      },
+      "actions_sha256": "341be3b815a91d6e2bb6d4b083768ce5b59522d214294a8cc5c17800ff108eac",
+      "wall_ms": [
+        820.54,
+        946.42,
+        890.62,
+        858.0,
+        914.04
+      ],
+      "cpu_ms": [
+        1250.0,
+        1421.88,
+        1343.75,
+        1375.0,
+        1578.12
+      ],
+      "engine_ms": [
+        813,
+        939,
+        883,
+        850,
+        905
+      ],
+      "diagnosed_ms": [
+        676,
+        795,
+        751,
+        703,
+        766
+      ],
+      "sheets": 18,
+      "input_open_ms": 48628,
+      "input_open_error": null,
+      "output_open_ms": 2574
+    },
+    "workbook15.xlsx": {
+      "input_sha256": "fcdf90d4fa594637213ea79cb8d603fccc203ef07fe9d3d6b668630ee4428fb3",
+      "output_sha256": "da8d273d4c404f0252c0d10b7dae66ed7f7807fda28956c65271d9c0fa1cc280",
+      "content_sha256": "1444364a45dd306c7acc18e67deff9b42f671fcc89dd283e7e49146f86ecbbe2",
+      "input_bytes": 58222559,
+      "output_bytes": 7358586,
+      "fallback": 0,
+      "growth": 0,
+      "rules": {
+        "blank-styles": 2,
+        "compact-links": 2
+      },
+      "actions_sha256": "22ac29df6c2b3d852b35c79f954e5c412dcf323fec08bc98cd5bfef26dda0423",
+      "wall_ms": [
+        695.0,
+        764.74,
+        760.88,
+        657.73,
+        662.4
+      ],
+      "cpu_ms": [
+        984.38,
+        1187.5,
+        1187.5,
+        921.88,
+        921.88
+      ],
+      "engine_ms": [
+        687,
+        758,
+        753,
+        651,
+        656
+      ],
+      "diagnosed_ms": [
+        552,
+        624,
+        571,
+        525,
+        531
+      ],
+      "sheets": 12,
+      "input_open_ms": 12839,
+      "input_open_error": null,
+      "output_open_ms": 4663
+    }
+  },
+  "policy": {
+    "scope": "optimize",
+    "goals": [
+      "recovery",
+      "startup",
+      "style",
+      "runtime",
+      "size"
+    ]
+  },
+  "previous": "226701041e8cbd3fb4af55f2cf0cef2021848d686ee620cc739f55b11eace978",
+  "excel": {
+    "version": "16.0.20625",
+    "measured_at": "2026-12-22T13:51:32+08:00",
+    "started_at": "2026-12-22T11:35:41+08:00",
+    "rounds": 5,
+    "aggregation": "median of five eligible read-only Workbooks.Open calls per file, independent Excel instances, startup excluded",
+    "attempts": 384,
+    "excluded": 234,
+    "max_pre_cpu_pct": 15,
+    "max_background_cpu_pct": 15,
+    "other_excel_processes": 0,
+    "trials": {
+      "workbook1.xlsx": {
+        "input_errors": [
+          -2146827284,
+          -2146827284,
+          -2146827284,
+          -2146827284,
+          -2146827284
+        ],
+        "output_ms": [
+          321,
+          323,
+          318,
+          335,
+          323
+        ]
+      },
+      "workbook2.xlsx": {
+        "input_errors": [
+          -2146827284,
+          -2146827284,
+          -2146827284,
+          -2146827284,
+          -2146827284
+        ],
+        "output_ms": [
+          323,
+          319,
+          348,
+          313,
+          321
+        ]
+      },
+      "workbook3.xlsx": {
+        "input_errors": [
+          -2146827284,
+          -2146827284,
+          -2146827284,
+          -2146827284,
+          -2146827284
+        ],
+        "output_ms": [
+          263,
+          331,
+          327,
+          273,
+          321
+        ]
+      },
+      "workbook4.xlsx": {
+        "input_errors": [
+          -2146827284,
+          -2146827284,
+          -2146827284,
+          -2146827284,
+          -2146827284
+        ],
+        "output_ms": [
+          317,
+          325,
+          330,
+          327,
+          285
+        ]
+      },
+      "workbook5.xls": {
+        "input_errors": [
+          -2146827284,
+          -2146827284,
+          -2146827284,
+          -2146827284,
+          -2146827284
+        ],
+        "output_ms": [
+          349,
+          376,
+          360,
+          349,
+          352
+        ]
+      },
+      "workbook6.xlsx": {
+        "input_errors": [
+          -2146827284,
+          -2146827284,
+          -2146827284,
+          -2146827284,
+          -2146827284
+        ],
+        "output_ms": [
+          343,
+          330,
+          347,
+          331,
+          327
+        ]
+      },
+      "workbook7.xlsx": {
+        "input_ms": [
+          10193,
+          10392,
+          10574,
+          9949,
+          9993
+        ],
+        "output_ms": [
+          10823,
+          10214,
+          10691,
+          10155,
+          10043
+        ]
+      },
+      "workbook8.xlsx": {
+        "input_ms": [
+          45815,
+          46338,
+          48783,
+          45810,
+          46228
+        ],
+        "output_ms": [
+          2550,
+          2607,
+          2574,
+          2517,
+          2594
+        ]
+      },
+      "workbook9.xlsx": {
+        "input_errors": [
+          -2146827284,
+          -2146827284,
+          -2146827284,
+          -2146827284,
+          -2146827284
+        ],
+        "output_ms": [
+          3661,
+          1084,
+          918,
+          1144,
+          921
+        ]
+      },
+      "workbook10.xlsx": {
+        "input_ms": [
+          1742,
+          1665,
+          1642,
+          1655,
+          1704
+        ],
+        "output_ms": [
+          1787,
+          1733,
+          1639,
+          1650,
+          1600
+        ]
+      },
+      "workbook11.xlsx": {
+        "input_ms": [
+          27024,
+          28091,
+          28401,
+          27028,
+          27065
+        ],
+        "output_ms": [
+          8080,
+          8324,
+          8560,
+          8002,
+          8027
+        ]
+      },
+      "workbook12.xls": {
+        "input_errors": [
+          -2146827284,
+          -2146827284,
+          -2146827284,
+          -2146827284,
+          -2146827284
+        ],
+        "output_ms": [
+          1888,
+          1842,
+          2281,
+          2178,
+          1895
+        ]
+      },
+      "workbook13.xlsx": {
+        "input_ms": [
+          19999,
+          19950,
+          20544,
+          19543,
+          19353
+        ],
+        "output_ms": [
+          20492,
+          20316,
+          19586,
+          19244,
+          19219
+        ]
+      },
+      "workbook14.xlsx": {
+        "input_ms": [
+          48913,
+          48964,
+          48628,
+          47957,
+          48053
+        ],
+        "output_ms": [
+          2636,
+          2574,
+          2628,
+          2515,
+          2465
+        ]
+      },
+      "workbook15.xlsx": {
+        "input_ms": [
+          12988,
+          12795,
+          12901,
+          12676,
+          12839
+        ],
+        "output_ms": [
+          4663,
+          4692,
+          4572,
+          4888,
+          4612
+        ]
+      }
+    },
+    "reused": true
+  },
+  "workbook_ids": "anonymous"
+}

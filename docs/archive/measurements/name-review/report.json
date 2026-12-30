@@ -1,0 +1,57 @@
+{
+  "blake3": "5bbb8485b73da176b6ba70d5cce770a623641b959c981a1e66de1b7a4b6e5b71",
+  "format": "xlsx",
+  "findings": [
+    {
+      "rule": "dead-names",
+      "scope": "optimize",
+      "goals": [
+        "startup",
+        "size"
+      ],
+      "object": "xl/workbook.xml",
+      "count": 2333,
+      "effect": "移除仅为 #REF! 且未发现引用或作用域冲突的名称。其中 2333 个未隐藏，0 个仅命中文本。请复核动态及外部调用"
+    }
+  ],
+  "metrics": {
+    "dead_names_candidate_keys": 849,
+    "dead_names_candidates": 2574,
+    "dead_names_compound": 22,
+    "dead_names_conflict": 241,
+    "dead_names_conflict_hidden": 0,
+    "dead_names_conflict_keys": 76,
+    "dead_names_conflict_local": 204,
+    "dead_names_dynamic": 0,
+    "dead_names_dynamic_hidden": 0,
+    "dead_names_dynamic_keys": 0,
+    "dead_names_dynamic_local": 0,
+    "dead_names_no_match": 2333,
+    "dead_names_no_match_hidden": 0,
+    "dead_names_no_match_keys": 773,
+    "dead_names_no_match_local": 1560,
+    "dead_names_referenced": 0,
+    "dead_names_referenced_hidden": 0,
+    "dead_names_referenced_keys": 0,
+    "dead_names_referenced_local": 0,
+    "dead_names_reserved": 0,
+    "dead_names_scanned": 1,
+    "dead_names_single": 64,
+    "dead_names_special": 0,
+    "dead_names_text_only": 0,
+    "dead_names_text_only_hidden": 0,
+    "dead_names_text_only_keys": 0,
+    "dead_names_text_only_local": 0,
+    "dead_names_uncertain": 0,
+    "dead_names_uncertain_hidden": 0,
+    "dead_names_uncertain_keys": 0,
+    "dead_names_uncertain_local": 0,
+    "dead_names_unsupported": 0,
+    "defined_names": 3030,
+    "named_styles": 58,
+    "ref_error_per_mille": 870,
+    "ref_errors": 2638,
+    "sheets": 12,
+    "xl/worksheets/sheet5.xml:styled_tail": 0
+  }
+}

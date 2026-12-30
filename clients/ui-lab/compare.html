@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>xlfix · 诊断窗口对照</title>
+<style>
+* {box-sizing:border-box}
+body {margin:0;background:#f3f6f7;color:#192d40;font:15px/1.6 "Microsoft YaHei UI",sans-serif}
+main {margin:36px auto;max-width:1388px;padding:0 24px}
+header {display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:10px}
+strong {color:#006655;font-size:17px}
+h1 {font-size:26px;margin:6px 0 18px}
+nav,.pair {display:flex;gap:12px;flex-wrap:wrap}
+nav {padding-bottom:22px;border-bottom:1px solid #d5dde3}
+button,select {font:inherit;color:inherit;border:1px solid #bbc7d0;border-radius:6px;padding:6px 16px;background:white;cursor:pointer}
+button[aria-pressed=true] {color:white;background:#006655;border-color:#006655}
+button:focus-visible,select:focus-visible {outline:3px solid #49a9cc}
+.pair {justify-content:space-between}
+article {width:min(650px,100%);margin:16px 0}
+label {display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;font-weight:bold}
+img {display:block;width:100%;height:auto;box-shadow:0 3px 18px #142e401a;background:white}
+p,small {color:#455565}
+small {font-size:14px}
+@media (min-width:1000px) and (max-width:1360px){article{width:49%}}
+</style>
+<main>
+<header><strong>xlfix　 /　 Excel 诊断</strong><small>Windows 11　·　100% 缩放　·　650 × 430 客户区</small></header>
+<h1>同一个诊断窗口，四种实现</h1>
+<nav aria-label="对比场景"></nav>
+<div class="pair">
+<article><label>基准<select aria-label="基准框架"></select></label><img width="650" height="430" alt="基准窗口"></article>
+<article><label>对照<select aria-label="对照框架"></select></label><img width="650" height="430" alt="对照窗口"></article>
+</div>
+<p id="note" aria-live="polite"></p>
+<small>截图取自同一台机器。点击截图可在新标签页查看原始像素。诊断秒数由应用实时生成。</small>
+</main>
+<script>
+const variants = {win32:"Win32",femto:"Slint · FemtoVG",skia:"Slint · Skia",gp:"GPUI Kit"};
+const cases = {
+ external:["选择文件","比较标题层级、中文笔画、留白和默认按钮的焦点提示。"],
+ saved:["诊断完成","同一个 workbook1.xlsx，修复候选 3 项、修复并优化候选 3 项、可选发现 1 项。对比可见行数、文件路径和中英文间距。"],
+ scroll:["滚动到底部","检查最后一项 formula 的说明能否完整阅读，并观察滚动条的位置。"],
+ snapshot:["当前快照","检查来源行能否完整显示“不包含快照之后的更改”，以及中文工作簿名的字重。"],
+ error:["读取失败","检查失败原因和错误代码。报告不应泄露源路径。"]
+};
+let scene="saved";
+const panels=[...document.querySelectorAll("article")];
+function render(){
+  for (const p of panels){
+    const name=p.querySelector("select").value;
+    const img=p.querySelector("img");
+    img.src="results/"+name+"-"+scene+".png";
+    img.alt=variants[name]+" · "+cases[scene][0];
+  }
+  for(const b of document.querySelectorAll("button")) b.setAttribute("aria-pressed",String(b.value===scene));
+  document.querySelector("#note").textContent=cases[scene][1];
+}
+panels.forEach((p,i)=>{
+  const select=p.querySelector("select");
+  for(const [id,name] of Object.entries(variants)) select.add(new Option(name,id));
+  select.selectedIndex=i;
+  select.onchange=render;
+  const img=p.querySelector("img");
+  img.onclick=()=>window.open(img.src,"_blank","noopener");
+  img.style.cursor="zoom-in";
+});
+for(const [id,[name]] of Object.entries(cases)){
+  const b=document.createElement("button");
+  b.textContent=name;
+  b.value=id;
+  b.onclick=()=>{scene=id; render()};
+  document.querySelector("nav").append(b);
+}
+render();
+</script>
+</html>

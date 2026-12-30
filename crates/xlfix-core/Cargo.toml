@@ -1,0 +1,27 @@
+[package]
+name = "xlfix-core"
+version.workspace = true
+edition.workspace = true
+
+[features]
+# Native clients can opt into the same inspection evidence and bounded trace
+# as WASM without pulling presentation-only collectors into CLI builds.
+client-diagnostics = []
+
+[dependencies]
+anyhow.workspace = true
+blake3.workspace = true
+cfb.workspace = true
+crc32fast.workspace = true
+flate2.workspace = true
+libc.workspace = true
+libz-sys.workspace = true
+memchr.workspace = true
+quick-xml.workspace = true
+regex.workspace = true
+roxmltree.workspace = true
+serde.workspace = true
+zip.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

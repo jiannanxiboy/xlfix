@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "ES2022", "module": "ESNext", "moduleResolution": "Bundler",
+    "lib": ["ES2022", "DOM"], "strict": true, "skipLibCheck": true, "noEmit": true,
+    "noUncheckedIndexedAccess": true, "noUnusedLocals": true,
+    "paths": {
+      "@/*": ["../web/src/*"],
+      "vue": ["../web/node_modules/vue"],
+      "@xlfix/sdk": ["../../packages/sdk/dist/index.d.ts"]
+    }
+  },
+  "include": ["native.ts"]
+}

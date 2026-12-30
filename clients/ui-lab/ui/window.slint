@@ -1,0 +1,107 @@
+import { TextEdit } from "std-widgets.slint";
+
+component Action inherits Rectangle {
+    in property <string> label;
+    in property <bool> primary;
+    in property <bool> enabled: true;
+    callback clicked;
+    height: 40px;
+    background: touch.pressed ? #cce4f7 : touch.has-hover && enabled ? #e6f3ff : #f7f7f7;
+    border-color: !enabled ? #ccc : focus.has-focus || primary ? #0067c0 : #999;
+    border-width: focus.has-focus ? 2px : 1px;
+    border-radius: 4px;
+    accessible-role: button;
+    accessible-label: label;
+    accessible-enabled: enabled;
+    accessible-action-default => { if (enabled) { root.clicked(); } }
+    forward-focus: focus;
+    focus := FocusScope {
+        enabled: root.enabled;
+        key-pressed(event) => {
+            if (event.text == Key.Return || event.text == " ") {
+                root.clicked();
+                return accept;
+            }
+            return reject;
+        }
+    }
+    Text {
+        text: root.label;
+        color: root.enabled ? #192d40 : #888;
+        horizontal-alignment: center;
+        vertical-alignment: center;
+    }
+    touch := TouchArea {
+        enabled: root.enabled;
+        clicked => { focus.focus(); root.clicked(); }
+    }
+}
+
+export component Diagnostics inherits Window {
+    title: "xlfix  ·  工作簿诊断";
+    width: 650px;
+    height: 430px;
+    background: #fff;
+    default-font-family: "Microsoft YaHei UI";
+    default-font-size: 15px;
+    in property <string> source;
+    in property <string> file;
+    in property <string> status;
+    in property <string> details;
+    in property <int> rows;
+    in property <bool> busy;
+    callback choose;
+    callback dismiss;
+    forward-focus: pick;
+    FocusScope {
+        width: 100%; height: 100%;
+        key-pressed(e) => {
+            if (e.text == Key.Escape) { root.dismiss(); return accept; }
+            if (e.text == Key.Return && !root.busy) { root.choose(); return accept; }
+            return reject;
+        }
+        Text {
+            x: 26px; y: 20px; width: 598px; height: 26px;
+            color: #006655; font-size: 14px; font-weight: 600;
+            text: root.source;
+        }
+        Text {
+            x: 25px; y: 51px; width: 600px; height: 40px;
+            color: #192d40; font-size: 23px; font-weight: 600;
+            text: root.file; overflow: elide;
+        }
+        Text {
+            x: 26px; y: 101px; width: 598px; height: 26px;
+            color: #455565; text: root.status;
+        }
+        Rectangle {
+            x: 26px; y: 138px; width: 598px; height: 204px;
+            // Some text backends underestimate a multiline TextInput's height.
+            // Keep the copyable report intact, including blank lines.
+            measure := Text {
+                visible: false; width: 552px;
+                font-size: 15px; wrap: word-wrap; text: root.details;
+            }
+            TextEdit {
+                width: 100%; height: 100%;
+                read-only: true; text: root.details;
+                font-size: 15px; wrap: word-wrap;
+                content-height: max(self.visible-height, measure.preferred-height, root.rows * 21px);
+            }
+            Rectangle { border-color: #808080; border-width: 1px; border-radius: 3px; }
+        }
+        Text {
+            x: 26px; y: 374px; width: 339px; height: 28px;
+            color: #455565; text: "本机处理   ·   只读诊断，原件保持不变";
+        }
+        pick := Action {
+            x: 370px; y: 366px; width: 144px;
+            primary: true; enabled: !root.busy; label: "选择文件…";
+            clicked => { root.choose(); }
+        }
+        Action {
+            x: 526px; y: 366px; width: 98px;
+            label: "关闭"; clicked => { root.dismiss(); }
+        }
+    }
+}

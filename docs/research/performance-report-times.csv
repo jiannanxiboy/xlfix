@@ -1,0 +1,505 @@
+series,mode,input,round,order,base_us,previous_us,trial_us,delta_us,relative_pct,over_budget,full_sheets,partial_sheets,read_formulas,main_cells
+trial,client,workbook13,1,base previous trial,3573512,3930490,3836919,263407,7.371,0,16,0,1229964,
+trial,client,workbook13,2,base trial previous,3555209,3871530,3838918,283709,7.98,0,16,0,1229964,
+trial,client,workbook13,3,previous base trial,3897433,3850598,3805953,-91480,-2.347,0,16,0,1229964,
+trial,client,workbook13,4,previous trial base,3579607,3910653,3775838,196231,5.482,0,16,0,1229964,
+trial,client,workbook13,5,trial base previous,3634212,3815978,3786958,152746,4.203,0,16,0,1229964,
+trial,client,workbook13,6,trial previous base,3561967,3789884,3773512,211545,5.939,0,16,0,1229964,
+trial,client,workbook13,7,base previous trial,3550309,3901429,4280819,730510,20.576,0,16,0,1229964,
+trial,client,workbook13,8,base trial previous,3447055,3756956,3731416,284361,8.249,0,16,0,1229964,
+trial,client,workbook13,9,previous base trial,3871767,3918575,3804745,-67022,-1.731,0,16,0,1229964,
+trial,client,workbook13,10,previous trial base,3518896,4381231,3824465,305569,8.684,0,16,0,1229964,
+trial,client,workbook13,11,trial base previous,3646504,3918504,3898741,252237,6.917,0,16,0,1229964,
+trial,client,workbook13,12,trial previous base,3720236,4068037,3930602,210366,5.655,0,16,0,1229964,
+trial,client,workbook15,1,base trial previous,901914,1026867,974073,72159,8.001,0,12,0,18236,
+trial,client,workbook15,2,previous base trial,910891,966358,991360,80469,8.834,0,12,0,18236,
+trial,client,workbook15,3,previous trial base,895743,966562,995163,99420,11.099,0,12,0,18236,
+trial,client,workbook15,4,trial base previous,896627,974969,998155,101528,11.323,0,12,0,18236,
+trial,client,workbook15,5,trial previous base,891253,963287,991915,100662,11.294,0,12,0,18236,
+trial,client,workbook15,6,base previous trial,887487,957973,970851,83364,9.393,0,12,0,18236,
+trial,client,workbook15,7,base trial previous,932345,963229,975500,43155,4.629,0,12,0,18236,
+trial,client,workbook15,8,previous base trial,886622,1006674,938821,52199,5.887,0,12,0,18236,
+trial,client,workbook15,9,previous trial base,871504,952698,919881,48377,5.551,0,12,0,18236,
+trial,client,workbook15,10,trial base previous,961823,981399,981480,19657,2.044,0,12,0,18236,
+trial,client,workbook15,11,trial previous base,907630,1000837,1031931,124301,13.695,0,12,0,18236,
+trial,client,workbook15,12,base previous trial,907714,992384,1029648,121934,13.433,0,12,0,18236,
+trial,web,workbook13,1,base previous trial,5899900,6213100,6356700,456800,7.743,0,16,0,1229964,
+trial,web,workbook13,2,base trial previous,5923700,6168300,6454600,530900,8.962,0,16,0,1229964,
+trial,web,workbook13,3,previous base trial,5653300,6324900,6332600,679300,12.016,0,16,0,1229964,
+trial,web,workbook13,4,previous trial base,5627400,6083000,6173800,546400,9.71,0,16,0,1229964,
+trial,web,workbook13,5,trial base previous,5698600,6151300,6134600,436000,7.651,0,16,0,1229964,
+trial,web,workbook13,6,trial previous base,5756500,6212600,6227600,471100,8.184,0,16,0,1229964,
+trial,web,workbook13,7,base previous trial,5647600,6131500,6112600,465000,8.234,0,16,0,1229964,
+trial,web,workbook13,8,base trial previous,5595000,6159500,6114900,519900,9.292,0,16,0,1229964,
+trial,web,workbook13,9,previous base trial,5625900,6090400,6143900,518000,9.207,0,16,0,1229964,
+trial,web,workbook13,10,previous trial base,5605900,6098600,6170000,564100,10.063,0,16,0,1229964,
+trial,web,workbook13,11,trial base previous,5676600,6475800,6205400,528800,9.315,0,16,0,1229964,
+trial,web,workbook13,12,trial previous base,5596800,6301800,6265000,668200,11.939,0,16,0,1229964,
+trial,web,workbook15,1,base trial previous,2307400,2563300,2602100,294700,12.772,0,12,0,18236,
+trial,web,workbook15,2,previous base trial,2359300,2599600,2527300,168000,7.121,0,12,0,18236,
+trial,web,workbook15,3,previous trial base,2212400,2425900,2469800,257400,11.634,0,12,0,18236,
+trial,web,workbook15,4,trial base previous,2257200,2443700,2444800,187600,8.311,0,12,0,18236,
+trial,web,workbook15,5,trial previous base,2323500,2415100,2384300,60800,2.617,0,12,0,18236,
+trial,web,workbook15,6,base previous trial,2180800,2432500,2408700,227900,10.45,0,12,0,18236,
+trial,web,workbook15,7,base trial previous,2160100,2443400,2584000,423900,19.624,0,12,0,18236,
+trial,web,workbook15,8,previous base trial,2211600,2387600,2457200,245600,11.105,0,12,0,18236,
+trial,web,workbook15,9,previous trial base,2237100,2360900,2459100,222000,9.924,0,12,0,18236,
+trial,web,workbook15,10,trial base previous,2231200,2566800,2470600,239400,10.73,0,12,0,18236,
+trial,web,workbook15,11,trial previous base,2222000,2449000,2454200,232200,10.45,0,12,0,18236,
+trial,web,workbook15,12,base previous trial,2199500,2462200,2477600,278100,12.644,0,12,0,18236,
+trial-recheck,web,workbook13,1,base trial,5888400,,6369200,480800,8.165,0,16,0,1229964,
+trial-recheck,web,workbook13,2,trial base,5782800,,6661200,878400,15.19,0,16,0,1229964,
+trial-recheck,web,workbook13,3,base trial,5755500,,6448900,693400,12.048,0,16,0,1229964,
+trial-recheck,web,workbook13,4,trial base,5834400,,7785600,1951200,33.443,0,16,0,1229964,
+trial-recheck,web,workbook13,5,base trial,5917900,,7130800,1212900,20.495,0,16,0,1229964,
+trial-recheck,web,workbook13,6,trial base,5855400,,6817400,962000,16.429,0,16,0,1229964,
+trial-recheck,web,workbook13,7,base trial,5888300,,6396400,508100,8.629,0,16,0,1229964,
+trial-recheck,web,workbook13,8,trial base,5837200,,7168600,1331400,22.809,0,16,0,1229964,
+trial-recheck,web,workbook13,9,base trial,5830000,,6517500,687500,11.792,0,16,0,1229964,
+trial-recheck,web,workbook13,10,trial base,5793100,,6316200,523100,9.03,0,16,0,1229964,
+trial-recheck,web,workbook13,11,base trial,5791300,,6310400,519100,8.963,0,16,0,1229964,
+trial-recheck,web,workbook13,12,trial base,5677700,,6371000,693300,12.211,0,16,0,1229964,
+trial-recheck,web,workbook15,1,trial base,2279600,,2472900,193300,8.48,0,12,0,18236,
+trial-recheck,web,workbook15,2,base trial,2263200,,2537500,274300,12.12,0,12,0,18236,
+trial-recheck,web,workbook15,3,trial base,2384200,,2477800,93600,3.926,0,12,0,18236,
+trial-recheck,web,workbook15,4,base trial,2902800,,3304000,401200,13.821,0,12,0,18236,
+trial-recheck,web,workbook15,5,trial base,2801700,,2884100,82400,2.941,0,12,0,18236,
+trial-recheck,web,workbook15,6,base trial,2908800,,3308300,399500,13.734,0,12,0,18236,
+trial-recheck,web,workbook15,7,trial base,2335200,,2545900,210700,9.023,0,12,0,18236,
+trial-recheck,web,workbook15,8,base trial,2260300,,2757600,497300,22.002,0,12,0,18236,
+trial-recheck,web,workbook15,9,trial base,2418500,,2560200,141700,5.859,0,12,0,18236,
+trial-recheck,web,workbook15,10,base trial,2302700,,2470500,167800,7.287,0,12,0,18236,
+trial-recheck,web,workbook15,11,trial base,2340000,,2495000,155000,6.624,0,12,0,18236,
+trial-recheck,web,workbook15,12,base trial,2248000,,2548700,300700,13.376,0,12,0,18236,
+trial-stress,client,simple,1,base trial,40017,,40888,871,2.177,0,4,0,500000,500000
+trial-stress,client,simple,2,trial base,39083,,41004,1921,4.915,0,4,0,500000,500000
+trial-stress,client,simple,3,base trial,37707,,42390,4683,12.419,0,4,0,500000,500000
+trial-stress,client,simple,4,trial base,36634,,47601,10967,29.937,0,4,0,500000,500000
+trial-stress,client,simple,5,base trial,39607,,41034,1427,3.603,0,4,0,500000,500000
+trial-stress,client,simple,6,trial base,35848,,41178,5330,14.868,0,4,0,500000,500000
+trial-stress,client,simple,7,base trial,35620,,39038,3418,9.596,0,4,0,500000,500000
+trial-stress,client,simple,8,trial base,48690,,48734,44,0.09,0,4,0,500000,500000
+trial-stress,client,simple,9,base trial,40872,,43198,2326,5.691,0,4,0,500000,500000
+trial-stress,client,simple,10,trial base,36298,,39839,3541,9.755,0,4,0,500000,500000
+trial-stress,client,simple,11,base trial,38136,,39021,885,2.321,0,4,0,500000,500000
+trial-stress,client,simple,12,trial base,39188,,42670,3482,8.885,0,4,0,500000,500000
+trial-stress,client,running,1,trial base,42989,,45307,2318,5.392,0,4,0,500000,500000
+trial-stress,client,running,2,base trial,43873,,50161,6288,14.332,0,4,0,500000,500000
+trial-stress,client,running,3,trial base,45131,,47923,2792,6.186,0,4,0,500000,500000
+trial-stress,client,running,4,base trial,44005,,45944,1939,4.406,0,4,0,500000,500000
+trial-stress,client,running,5,trial base,42722,,48292,5570,13.038,0,4,0,500000,500000
+trial-stress,client,running,6,base trial,45577,,48537,2960,6.495,0,4,0,500000,500000
+trial-stress,client,running,7,trial base,50872,,46828,-4044,-7.949,0,4,0,500000,500000
+trial-stress,client,running,8,base trial,43534,,48548,5014,11.517,0,4,0,500000,500000
+trial-stress,client,running,9,trial base,45166,,48294,3128,6.926,0,4,0,500000,500000
+trial-stress,client,running,10,base trial,46680,,46370,-310,-0.664,0,4,0,500000,500000
+trial-stress,client,running,11,trial base,41466,,50464,8998,21.7,0,4,0,500000,500000
+trial-stress,client,running,12,base trial,45105,,51579,6474,14.353,0,4,0,500000,500000
+trial-stress,client,mixed,1,base trial,51768,,53958,2190,4.23,0,3,1,158840,158840
+trial-stress,client,mixed,2,trial base,47871,,55607,7736,16.16,0,3,1,157910,157910
+trial-stress,client,mixed,3,base trial,48358,,60075,11717,24.23,0,3,1,160940,160940
+trial-stress,client,mixed,4,trial base,49478,,56159,6681,13.503,0,3,1,160810,160810
+trial-stress,client,mixed,5,base trial,45520,,58128,12608,27.698,0,3,1,158820,158820
+trial-stress,client,mixed,6,trial base,46249,,54263,8014,17.328,0,3,1,157900,157900
+trial-stress,client,mixed,7,base trial,50154,,54310,4156,8.286,0,3,1,156020,156020
+trial-stress,client,mixed,8,trial base,51482,,64142,12660,24.591,0,3,1,154920,154920
+trial-stress,client,mixed,9,base trial,56425,,58396,1971,3.493,0,3,1,158790,158790
+trial-stress,client,mixed,10,trial base,52446,,55683,3237,6.172,0,3,1,155990,155990
+trial-stress,client,mixed,11,base trial,47713,,54965,7252,15.199,0,3,1,154020,154020
+trial-stress,client,mixed,12,trial base,51292,,60561,9269,18.071,0,3,1,162900,162900
+trial-stress,client,varied,1,trial base,67593,,97279,29686,43.919,0,3,1,144190,144190
+trial-stress,client,varied,2,base trial,62076,,90498,28422,45.786,0,3,1,153260,153260
+trial-stress,client,varied,3,trial base,64899,,77126,12227,18.84,0,3,1,152460,152460
+trial-stress,client,varied,4,base trial,66653,,77115,10462,15.696,0,3,1,150710,150710
+trial-stress,client,varied,5,trial base,65760,,86164,20404,31.028,0,3,1,150230,150230
+trial-stress,client,varied,6,base trial,66534,,75124,8590,12.911,0,3,1,153090,153090
+trial-stress,client,varied,7,trial base,66135,,79850,13715,20.738,0,3,1,150120,150120
+trial-stress,client,varied,8,base trial,71265,,81881,10616,14.897,0,3,1,146580,146580
+trial-stress,client,varied,9,trial base,64163,,77082,12919,20.135,0,3,1,154000,154000
+trial-stress,client,varied,10,base trial,61415,,88841,27426,44.657,0,3,1,154900,154900
+trial-stress,client,varied,11,trial base,71616,,81241,9625,13.44,0,3,1,146660,146660
+trial-stress,client,varied,12,base trial,64099,,79642,15543,24.248,0,3,1,151780,151780
+trial-stress,client,ledger,1,base trial,40756,,45472,4716,11.571,0,4,0,100000,500000
+trial-stress,client,ledger,2,trial base,32911,,45470,12559,38.16,0,4,0,100000,500000
+trial-stress,client,ledger,3,base trial,36753,,45009,8256,22.463,0,4,0,100000,500000
+trial-stress,client,ledger,4,trial base,36225,,44780,8555,23.616,0,4,0,100000,500000
+trial-stress,client,ledger,5,base trial,39789,,44462,4673,11.744,0,4,0,100000,500000
+trial-stress,client,ledger,6,trial base,43349,,46568,3219,7.426,0,4,0,100000,500000
+trial-stress,client,ledger,7,base trial,36138,,61247,25109,69.481,1,4,0,100000,500000
+trial-stress,client,ledger,8,trial base,34820,,45502,10682,30.678,0,4,0,100000,500000
+trial-stress,client,ledger,9,base trial,36542,,44291,7749,21.206,0,4,0,100000,500000
+trial-stress,client,ledger,10,trial base,41397,,45831,4434,10.711,0,4,0,100000,500000
+trial-stress,client,ledger,11,base trial,36792,,44284,7492,20.363,0,4,0,100000,500000
+trial-stress,client,ledger,12,trial base,35224,,44060,8836,25.085,0,4,0,100000,500000
+trial-stress,client,values,1,trial base,27746,,35744,7998,28.826,0,4,0,0,500000
+trial-stress,client,values,2,base trial,29763,,35021,5258,17.666,0,4,0,0,500000
+trial-stress,client,values,3,trial base,28422,,35096,6674,23.482,0,4,0,0,500000
+trial-stress,client,values,4,base trial,33250,,36642,3392,10.202,0,4,0,0,500000
+trial-stress,client,values,5,trial base,29251,,45043,15792,53.988,1,4,0,0,500000
+trial-stress,client,values,6,base trial,31307,,37365,6058,19.35,0,4,0,0,500000
+trial-stress,client,values,7,trial base,30290,,36956,6666,22.007,0,4,0,0,500000
+trial-stress,client,values,8,base trial,30312,,39539,9227,30.44,0,4,0,0,500000
+trial-stress,client,values,9,trial base,27542,,35738,8196,29.758,0,4,0,0,500000
+trial-stress,client,values,10,base trial,27479,,35022,7543,27.45,0,4,0,0,500000
+trial-stress,client,values,11,trial base,31638,,39271,7633,24.126,0,4,0,0,500000
+trial-stress,client,values,12,base trial,31862,,35685,3823,11.999,0,4,0,0,500000
+trial-stress,web,simple,1,base trial,111900,,130700,18800,16.801,0,4,0,500000,500000
+trial-stress,web,simple,2,trial base,111700,,118800,7100,6.356,0,4,0,500000,500000
+trial-stress,web,simple,3,base trial,121300,,121900,600,0.495,0,4,0,500000,500000
+trial-stress,web,simple,4,trial base,107700,,126900,19200,17.827,0,4,0,500000,500000
+trial-stress,web,simple,5,base trial,123100,,129100,6000,4.874,0,4,0,500000,500000
+trial-stress,web,simple,6,trial base,123400,,120600,-2800,-2.269,0,4,0,500000,500000
+trial-stress,web,simple,7,base trial,116700,,155500,38800,33.248,0,4,0,500000,500000
+trial-stress,web,simple,8,trial base,112700,,120000,7300,6.477,0,4,0,500000,500000
+trial-stress,web,simple,9,base trial,112000,,131300,19300,17.232,0,4,0,500000,500000
+trial-stress,web,simple,10,trial base,108100,,141100,33000,30.527,0,4,0,500000,500000
+trial-stress,web,simple,11,base trial,110000,,124900,14900,13.545,0,4,0,500000,500000
+trial-stress,web,simple,12,trial base,123100,,129900,6800,5.524,0,4,0,500000,500000
+trial-stress,web,running,1,trial base,124400,,160200,35800,28.778,0,4,0,500000,500000
+trial-stress,web,running,2,base trial,116900,,134500,17600,15.056,0,4,0,500000,500000
+trial-stress,web,running,3,trial base,125400,,138800,13400,10.686,0,4,0,500000,500000
+trial-stress,web,running,4,base trial,121000,,156600,35600,29.421,0,4,0,500000,500000
+trial-stress,web,running,5,trial base,128300,,135500,7200,5.612,0,4,0,500000,500000
+trial-stress,web,running,6,base trial,130900,,144300,13400,10.237,0,4,0,500000,500000
+trial-stress,web,running,7,trial base,118100,,146500,28400,24.047,0,4,0,500000,500000
+trial-stress,web,running,8,base trial,120600,,153800,33200,27.529,0,4,0,500000,500000
+trial-stress,web,running,9,trial base,136400,,144900,8500,6.232,0,4,0,500000,500000
+trial-stress,web,running,10,base trial,134900,,162900,28000,20.756,0,4,0,500000,500000
+trial-stress,web,running,11,trial base,130300,,137100,6800,5.219,0,4,0,500000,500000
+trial-stress,web,running,12,base trial,126500,,140200,13700,10.83,0,4,0,500000,500000
+trial-stress,web,mixed,1,base trial,130200,,149800,19600,15.054,0,3,1,187800,187800
+trial-stress,web,mixed,2,trial base,130700,,155600,24900,19.051,0,3,1,181890,181890
+trial-stress,web,mixed,3,base trial,130300,,170400,40100,30.775,0,3,1,176920,176920
+trial-stress,web,mixed,4,trial base,129800,,164500,34700,26.733,0,3,1,191810,191810
+trial-stress,web,mixed,5,base trial,126200,,158300,32100,25.436,0,3,1,184000,184000
+trial-stress,web,mixed,6,trial base,140100,,155100,15000,10.707,0,3,1,179140,179140
+trial-stress,web,mixed,7,base trial,130000,,154200,24200,18.615,0,3,1,195570,195570
+trial-stress,web,mixed,8,trial base,125400,,151600,26200,20.893,0,3,1,180970,180970
+trial-stress,web,mixed,9,base trial,130700,,154500,23800,18.21,0,3,1,148560,148560
+trial-stress,web,mixed,10,trial base,132500,,164800,32300,24.377,0,3,1,172040,172040
+trial-stress,web,mixed,11,base trial,126800,,155500,28700,22.634,0,3,1,189830,189830
+trial-stress,web,mixed,12,trial base,131000,,152000,21000,16.031,0,3,1,186830,186830
+trial-stress,web,varied,1,trial base,177000,,205600,28600,16.158,0,3,1,202660,202660
+trial-stress,web,varied,2,base trial,172200,,231800,59600,34.611,0,3,1,230170,230170
+trial-stress,web,varied,3,trial base,175600,,222200,46600,26.538,0,3,1,217130,217130
+trial-stress,web,varied,4,base trial,178200,,225400,47200,26.487,0,3,1,200540,200540
+trial-stress,web,varied,5,trial base,176300,,245400,69100,39.195,0,3,1,187150,187150
+trial-stress,web,varied,6,base trial,177800,,220400,42600,23.96,0,3,1,228550,228550
+trial-stress,web,varied,7,trial base,180800,,234100,53300,29.48,0,3,1,178140,178140
+trial-stress,web,varied,8,base trial,180700,,240200,59500,32.928,0,3,1,212350,212350
+trial-stress,web,varied,9,trial base,180000,,231100,51100,28.389,0,3,1,187700,187700
+trial-stress,web,varied,10,base trial,180000,,226800,46800,26.0,0,3,1,212590,212590
+trial-stress,web,varied,11,trial base,187100,,237600,50500,26.991,0,3,1,213910,213910
+trial-stress,web,varied,12,base trial,173500,,218200,44700,25.764,0,3,1,223740,223740
+trial-stress,web,ledger,1,base trial,103400,,137400,34000,32.882,0,4,0,100000,500000
+trial-stress,web,ledger,2,trial base,100100,,127100,27000,26.973,0,4,0,100000,500000
+trial-stress,web,ledger,3,base trial,100600,,128800,28200,28.032,0,4,0,100000,500000
+trial-stress,web,ledger,4,trial base,96800,,154400,57600,59.504,1,4,0,100000,500000
+trial-stress,web,ledger,5,base trial,105900,,136200,30300,28.612,0,4,0,100000,500000
+trial-stress,web,ledger,6,trial base,99600,,142900,43300,43.474,0,4,0,100000,500000
+trial-stress,web,ledger,7,base trial,97000,,126000,29000,29.897,0,4,0,100000,500000
+trial-stress,web,ledger,8,trial base,100100,,153300,53200,53.147,1,4,0,100000,500000
+trial-stress,web,ledger,9,base trial,101400,,119200,17800,17.554,0,4,0,100000,500000
+trial-stress,web,ledger,10,trial base,104200,,133300,29100,27.927,0,4,0,100000,500000
+trial-stress,web,ledger,11,base trial,101300,,135700,34400,33.959,0,4,0,100000,500000
+trial-stress,web,ledger,12,trial base,102500,,125400,22900,22.341,0,4,0,100000,500000
+trial-stress,web,values,1,trial base,100000,,121500,21500,21.5,0,4,0,0,500000
+trial-stress,web,values,2,base trial,99700,,123200,23500,23.571,0,4,0,0,500000
+trial-stress,web,values,3,trial base,104300,,108300,4000,3.835,0,4,0,0,500000
+trial-stress,web,values,4,base trial,93600,,112800,19200,20.513,0,4,0,0,500000
+trial-stress,web,values,5,trial base,99700,,117900,18200,18.255,0,4,0,0,500000
+trial-stress,web,values,6,base trial,109100,,112400,3300,3.025,0,4,0,0,500000
+trial-stress,web,values,7,trial base,97900,,110400,12500,12.768,0,4,0,0,500000
+trial-stress,web,values,8,base trial,104400,,141200,36800,35.249,0,4,0,0,500000
+trial-stress,web,values,9,trial base,95400,,118000,22600,23.69,0,4,0,0,500000
+trial-stress,web,values,10,base trial,89200,,108600,19400,21.749,0,4,0,0,500000
+trial-stress,web,values,11,trial base,104000,,121300,17300,16.635,0,4,0,0,500000
+trial-stress,web,values,12,base trial,104200,,114300,10100,9.693,0,4,0,0,500000
+windows,repair,workbook13,1,base trial,165563,,158467,-7096,-4.286,0,9,7,19957,
+windows,repair,workbook13,2,trial base,153710,,167215,13505,8.786,0,9,7,19957,
+windows,repair,workbook13,3,base trial,164645,,181280,16635,10.104,0,9,7,19957,
+windows,repair,workbook13,4,trial base,171368,,173957,2589,1.511,0,9,7,19957,
+windows,repair,workbook13,5,base trial,194375,,175247,-19128,-9.841,0,9,7,19957,
+windows,repair,workbook13,6,trial base,146876,,194519,47643,32.438,0,9,7,19957,
+windows,repair,workbook13,7,base trial,157428,,149547,-7881,-5.006,0,9,7,19957,
+windows,repair,workbook13,8,trial base,150308,,166625,16317,10.856,0,9,7,19957,
+windows,repair,workbook13,9,base trial,166421,,164396,-2025,-1.217,0,9,7,19957,
+windows,repair,workbook13,10,trial base,142550,,250510,107960,75.735,1,9,7,19957,
+windows,repair,workbook13,11,base trial,192046,,163973,-28073,-14.618,0,9,7,19957,
+windows,repair,workbook13,12,trial base,146492,,158643,12151,8.295,0,9,7,19957,
+windows,repair,workbook13,13,base trial,199586,,158787,-40799,-20.442,0,9,7,19957,
+windows,repair,workbook13,14,trial base,142561,,200454,57893,40.609,0,9,7,19957,
+windows,repair,workbook13,15,base trial,171884,,146099,-25785,-15.001,0,9,7,19957,
+windows,repair,workbook13,16,trial base,162636,,180278,17642,10.848,0,9,7,19957,
+windows,repair,workbook13,17,base trial,162019,,160284,-1735,-1.071,0,9,7,19957,
+windows,repair,workbook13,18,trial base,176021,,191079,15058,8.555,0,9,7,19957,
+windows,repair,workbook13,19,base trial,150705,,162357,11652,7.732,0,9,7,19957,
+windows,repair,workbook13,20,trial base,159694,,190012,30318,18.985,0,9,7,19957,
+windows,repair,workbook13,21,base trial,178582,,168377,-10205,-5.714,0,9,7,19957,
+windows,repair,workbook13,22,trial base,155012,,182543,27531,17.761,0,9,7,19957,
+windows,repair,workbook13,23,base trial,213348,,160560,-52788,-24.743,0,9,7,19957,
+windows,repair,workbook13,24,trial base,160909,,161185,276,0.172,0,9,7,19957,
+windows,repair,workbook15,1,trial base,213194,,237936,24742,11.605,0,4,8,5846,
+windows,repair,workbook15,2,base trial,239647,,243969,4322,1.803,0,4,8,5846,
+windows,repair,workbook15,3,trial base,210185,,215901,5716,2.72,0,4,8,5846,
+windows,repair,workbook15,4,base trial,237912,,222262,-15650,-6.578,0,4,8,5846,
+windows,repair,workbook15,5,trial base,224465,,273594,49129,21.887,0,4,8,5846,
+windows,repair,workbook15,6,base trial,224532,,231924,7392,3.292,0,4,8,5846,
+windows,repair,workbook15,7,trial base,226353,,221366,-4987,-2.203,0,4,8,5846,
+windows,repair,workbook15,8,base trial,223175,,234490,11315,5.07,0,4,8,5846,
+windows,repair,workbook15,9,trial base,214620,,208911,-5709,-2.66,0,4,8,5846,
+windows,repair,workbook15,10,base trial,274549,,237002,-37547,-13.676,0,4,8,5846,
+windows,repair,workbook15,11,trial base,226304,,262950,36646,16.193,0,4,8,5846,
+windows,repair,workbook15,12,base trial,226854,,214282,-12572,-5.542,0,4,8,5846,
+windows,repair,workbook15,13,trial base,232317,,227950,-4367,-1.88,0,4,8,5846,
+windows,repair,workbook15,14,base trial,268562,,215936,-52626,-19.595,0,4,8,5846,
+windows,repair,workbook15,15,trial base,207576,,259213,51637,24.876,0,4,8,5846,
+windows,repair,workbook15,16,base trial,265681,,218369,-47312,-17.808,0,4,8,5846,
+windows,repair,workbook15,17,trial base,244029,,233848,-10181,-4.172,0,4,8,5846,
+windows,repair,workbook15,18,base trial,227866,,250040,22174,9.731,0,4,8,5846,
+windows,repair,workbook15,19,trial base,235523,,267551,32028,13.599,0,4,8,5846,
+windows,repair,workbook15,20,base trial,251704,,259586,7882,3.131,0,4,8,5846,
+windows,repair,workbook15,21,trial base,217026,,215822,-1204,-0.555,0,4,8,5846,
+windows,repair,workbook15,22,base trial,222983,,228195,5212,2.337,0,4,8,5846,
+windows,repair,workbook15,23,trial base,277764,,291498,13734,4.944,0,4,8,5846,
+windows,repair,workbook15,24,base trial,270513,,222851,-47662,-17.619,0,4,8,5846,
+first-trial,client,workbook13,1,base previous trial,3818240,3900594,4063707,245467,6.429,0,16,0,1229964,
+first-trial,client,workbook13,2,base trial previous,5746159,5109978,5291889,-454270,-7.906,0,16,0,1229964,
+first-trial,client,workbook13,3,previous base trial,4254628,4956421,4330734,76106,1.789,0,16,0,1229964,
+first-trial,client,workbook13,4,previous trial base,3621967,3813876,3839064,217097,5.994,0,16,0,1229964,
+first-trial,client,workbook13,5,trial base previous,3535127,3891838,3825370,290243,8.21,0,16,0,1229964,
+first-trial,client,workbook13,6,trial previous base,4863952,4883304,5212133,348181,7.158,0,16,0,1229964,
+first-trial,client,workbook13,7,base previous trial,4349841,3957460,4467541,117700,2.706,0,16,0,1229964,
+first-trial,client,workbook13,8,base trial previous,4452503,4596570,4544008,91505,2.055,0,16,0,1229964,
+first-trial,client,workbook13,9,previous base trial,4046272,5257112,4476857,430585,10.642,0,16,0,1229964,
+first-trial,client,workbook13,10,previous trial base,4786095,5215730,5543733,757638,15.83,0,16,0,1229964,
+first-trial,client,workbook13,11,trial base previous,4955248,4371649,5321109,365861,7.383,0,16,0,1229964,
+first-trial,client,workbook13,12,trial previous base,3627095,3919296,4084839,457744,12.62,0,16,0,1229964,
+first-trial,client,workbook15,1,base trial previous,946327,1038216,1100859,154532,16.33,0,12,0,18236,
+first-trial,client,workbook15,2,previous base trial,1133692,1016764,1529327,395635,34.898,0,12,0,18236,
+first-trial,client,workbook15,3,previous trial base,1024921,1168321,1115282,90361,8.816,0,12,0,18236,
+first-trial,client,workbook15,4,trial base previous,1016427,987768,1196860,180433,17.752,0,12,0,18236,
+first-trial,client,workbook15,5,trial previous base,1075189,1025647,1100603,25414,2.364,0,12,0,18236,
+first-trial,client,workbook15,6,base previous trial,1374413,1448258,1195879,-178534,-12.99,0,12,0,18236,
+first-trial,client,workbook15,7,base trial previous,996099,1054098,1007216,11117,1.116,0,12,0,18236,
+first-trial,client,workbook15,8,previous base trial,1042016,1011523,1154038,112022,10.751,0,12,0,18236,
+first-trial,client,workbook15,9,previous trial base,1155616,1138162,1243717,88101,7.624,0,12,0,18236,
+first-trial,client,workbook15,10,trial base previous,1331863,1096808,1233137,-98726,-7.413,0,12,0,18236,
+first-trial,client,workbook15,11,trial previous base,1074275,1130358,1122974,48699,4.533,0,12,0,18236,
+first-trial,client,workbook15,12,base previous trial,1061702,1224707,1140660,78958,7.437,0,12,0,18236,
+first-trial,web,workbook13,1,base previous trial,5847900,6477800,7061200,1213300,20.748,0,16,0,1229964,
+first-trial,web,workbook13,2,base trial previous,6502400,6655900,7362200,859800,13.223,0,16,0,1229964,
+first-trial,web,workbook13,3,previous base trial,5796800,6314800,6890500,1093700,18.867,0,16,0,1229964,
+first-trial,web,workbook13,4,previous trial base,5888900,7190800,6522600,633700,10.761,0,16,0,1229964,
+first-trial,web,workbook13,5,trial base previous,6860500,6523000,7185000,324500,4.73,0,16,0,1229964,
+first-trial,web,workbook13,6,trial previous base,6026800,7002600,8521400,2494600,41.392,1,16,0,1229964,
+first-trial,web,workbook13,7,base previous trial,6272600,6703200,6836600,564000,8.991,0,16,0,1229964,
+first-trial,web,workbook13,8,base trial previous,6452500,6684400,6637600,185100,2.869,0,16,0,1229964,
+first-trial,web,workbook13,9,previous base trial,6048500,6405300,6875900,827400,13.679,0,16,0,1229964,
+first-trial,web,workbook13,10,previous trial base,6504800,6507600,6790000,285200,4.384,0,16,0,1229964,
+first-trial,web,workbook13,11,trial base previous,6959100,7680700,7524000,564900,8.117,0,16,0,1229964,
+first-trial,web,workbook13,12,trial previous base,5915000,6637700,6753500,838500,14.176,0,16,0,1229964,
+first-trial,web,workbook15,1,base trial previous,2460100,2844400,2696200,236100,9.597,0,12,0,18236,
+first-trial,web,workbook15,2,previous base trial,2408100,2579300,2921500,513400,21.32,0,12,0,18236,
+first-trial,web,workbook15,3,previous trial base,2249700,2547900,2589300,339600,15.095,0,12,0,18236,
+first-trial,web,workbook15,4,trial base previous,2562400,3121600,2687000,124600,4.863,0,12,0,18236,
+first-trial,web,workbook15,5,trial previous base,3257400,2566200,2707000,-550400,-16.897,0,12,0,18236,
+first-trial,web,workbook15,6,base previous trial,3251600,3435700,3170300,-81300,-2.5,0,12,0,18236,
+first-trial,web,workbook15,7,base trial previous,2404800,2710100,2662700,257900,10.724,0,12,0,18236,
+first-trial,web,workbook15,8,previous base trial,2467800,2840600,2578100,110300,4.47,0,12,0,18236,
+first-trial,web,workbook15,9,previous trial base,2357400,2916200,2797800,440400,18.682,0,12,0,18236,
+first-trial,web,workbook15,10,trial base previous,2489300,2612800,2611600,122300,4.913,0,12,0,18236,
+first-trial,web,workbook15,11,trial previous base,2583200,2757500,2758000,174800,6.767,0,12,0,18236,
+first-trial,web,workbook15,12,base previous trial,3300300,2880400,2613200,-687100,-20.819,0,12,0,18236,
+first-trial-stress,client,simple,1,base trial,40261,,45898,5637,14.001,0,4,0,500000,500000
+first-trial-stress,client,simple,2,trial base,42155,,52320,10165,24.113,0,4,0,500000,500000
+first-trial-stress,client,simple,3,base trial,39982,,43836,3854,9.639,0,4,0,500000,500000
+first-trial-stress,client,simple,4,trial base,40454,,43689,3235,7.997,0,4,0,500000,500000
+first-trial-stress,client,simple,5,base trial,40856,,44104,3248,7.95,0,4,0,500000,500000
+first-trial-stress,client,simple,6,trial base,44006,,42942,-1064,-2.418,0,4,0,500000,500000
+first-trial-stress,client,simple,7,base trial,55454,,46538,-8916,-16.078,0,4,0,500000,500000
+first-trial-stress,client,simple,8,trial base,46684,,43285,-3399,-7.281,0,4,0,500000,500000
+first-trial-stress,client,simple,9,base trial,40671,,46773,6102,15.003,0,4,0,500000,500000
+first-trial-stress,client,simple,10,trial base,39284,,48008,8724,22.208,0,4,0,500000,500000
+first-trial-stress,client,simple,11,base trial,49918,,46213,-3705,-7.422,0,4,0,500000,500000
+first-trial-stress,client,simple,12,trial base,41258,,43659,2401,5.819,0,4,0,500000,500000
+first-trial-stress,client,running,1,trial base,50745,,52653,1908,3.76,0,4,0,500000,500000
+first-trial-stress,client,running,2,base trial,46359,,68999,22640,48.836,0,4,0,500000,500000
+first-trial-stress,client,running,3,trial base,47570,,55036,7466,15.695,0,4,0,500000,500000
+first-trial-stress,client,running,4,base trial,47869,,50955,3086,6.447,0,4,0,500000,500000
+first-trial-stress,client,running,5,trial base,60102,,50921,-9181,-15.276,0,4,0,500000,500000
+first-trial-stress,client,running,6,base trial,51011,,46865,-4146,-8.128,0,4,0,500000,500000
+first-trial-stress,client,running,7,trial base,53974,,62107,8133,15.068,0,4,0,500000,500000
+first-trial-stress,client,running,8,base trial,48336,,54862,6526,13.501,0,4,0,500000,500000
+first-trial-stress,client,running,9,trial base,45250,,51508,6258,13.83,0,4,0,500000,500000
+first-trial-stress,client,running,10,base trial,53307,,49168,-4139,-7.764,0,4,0,500000,500000
+first-trial-stress,client,running,11,trial base,45771,,72655,26884,58.736,1,4,0,500000,500000
+first-trial-stress,client,running,12,base trial,54694,,58178,3484,6.37,0,4,0,500000,500000
+first-trial-stress,client,mixed,1,base trial,55528,,65842,10314,18.574,0,3,1,113130,113130
+first-trial-stress,client,mixed,2,trial base,52154,,62295,10141,19.444,0,3,1,103500,103500
+first-trial-stress,client,mixed,3,base trial,64311,,69790,5479,8.52,0,3,1,108320,108320
+first-trial-stress,client,mixed,4,trial base,52217,,75727,23510,45.024,0,3,1,98600,98600
+first-trial-stress,client,mixed,5,base trial,50266,,59429,9163,18.229,0,3,1,116120,116120
+first-trial-stress,client,mixed,6,trial base,59362,,61538,2176,3.666,0,3,1,115230,115230
+first-trial-stress,client,mixed,7,base trial,48284,,61547,13263,27.469,0,3,1,111320,111320
+first-trial-stress,client,mixed,8,trial base,50850,,60997,10147,19.955,0,3,1,115180,115180
+first-trial-stress,client,mixed,9,base trial,50242,,58253,8011,15.945,0,3,1,115150,115150
+first-trial-stress,client,mixed,10,trial base,57956,,61952,3996,6.895,0,3,1,108340,108340
+first-trial-stress,client,mixed,11,base trial,69703,,66090,-3613,-5.183,0,3,1,115160,115160
+first-trial-stress,client,mixed,12,trial base,51231,,65560,14329,27.969,0,3,1,98690,98690
+first-trial-stress,client,varied,1,trial base,81481,,99975,18494,22.697,0,3,1,42130,42130
+first-trial-stress,client,varied,2,base trial,74248,,85021,10773,14.509,0,3,1,41430,41430
+first-trial-stress,client,varied,3,trial base,71030,,83777,12747,17.946,0,3,1,42160,42160
+first-trial-stress,client,varied,4,base trial,79876,,92351,12475,15.618,0,3,1,42050,42050
+first-trial-stress,client,varied,5,trial base,71857,,83228,11371,15.824,0,3,1,38120,38120
+first-trial-stress,client,varied,6,base trial,70770,,84894,14124,19.958,0,3,1,39810,39810
+first-trial-stress,client,varied,7,trial base,75441,,78274,2833,3.755,0,3,1,35810,35810
+first-trial-stress,client,varied,8,base trial,67806,,81543,13737,20.259,0,3,1,37380,37380
+first-trial-stress,client,varied,9,trial base,71253,,98166,26913,37.771,0,3,1,36560,36560
+first-trial-stress,client,varied,10,base trial,74080,,86085,12005,16.205,0,3,1,42250,42250
+first-trial-stress,client,varied,11,trial base,77416,,83370,5954,7.691,0,3,1,16580,16580
+first-trial-stress,client,varied,12,base trial,70705,,93102,22397,31.677,0,3,1,43630,43630
+first-trial-stress,client,ledger,1,base trial,41620,,52487,10867,26.11,0,4,0,100000,500000
+first-trial-stress,client,ledger,2,trial base,39641,,54013,14372,36.255,0,4,0,100000,500000
+first-trial-stress,client,ledger,3,base trial,37529,,51684,14155,37.717,0,4,0,100000,500000
+first-trial-stress,client,ledger,4,trial base,36795,,52190,15395,41.84,0,4,0,100000,500000
+first-trial-stress,client,ledger,5,base trial,55203,,49003,-6200,-11.231,0,4,0,100000,500000
+first-trial-stress,client,ledger,6,trial base,42553,,56950,14397,33.833,0,4,0,100000,500000
+first-trial-stress,client,ledger,7,base trial,36891,,55156,18265,49.511,0,4,0,100000,500000
+first-trial-stress,client,ledger,8,trial base,37215,,55941,18726,50.318,1,4,0,100000,500000
+first-trial-stress,client,ledger,9,base trial,36209,,58542,22333,61.678,1,4,0,100000,500000
+first-trial-stress,client,ledger,10,trial base,36900,,50316,13416,36.358,0,4,0,100000,500000
+first-trial-stress,client,ledger,11,base trial,36005,,78082,42077,116.864,1,4,0,100000,500000
+first-trial-stress,client,ledger,12,trial base,40117,,51076,10959,27.318,0,4,0,100000,500000
+first-trial-stress,client,values,1,trial base,32357,,55620,23263,71.895,1,4,0,0,500000
+first-trial-stress,client,values,2,base trial,33074,,44737,11663,35.263,0,4,0,0,500000
+first-trial-stress,client,values,3,trial base,39052,,44933,5881,15.059,0,4,0,0,500000
+first-trial-stress,client,values,4,base trial,38489,,40777,2288,5.945,0,4,0,0,500000
+first-trial-stress,client,values,5,trial base,34601,,41470,6869,19.852,0,4,0,0,500000
+first-trial-stress,client,values,6,base trial,48877,,64491,15614,31.945,0,4,0,0,500000
+first-trial-stress,client,values,7,trial base,31191,,40515,9324,29.893,0,4,0,0,500000
+first-trial-stress,client,values,8,base trial,31504,,42856,11352,36.034,0,4,0,0,500000
+first-trial-stress,client,values,9,trial base,38213,,41313,3100,8.112,0,4,0,0,500000
+first-trial-stress,client,values,10,base trial,34770,,42688,7918,22.773,0,4,0,0,500000
+first-trial-stress,client,values,11,trial base,43873,,42753,-1120,-2.553,0,4,0,0,500000
+first-trial-stress,client,values,12,base trial,46301,,46154,-147,-0.317,0,4,0,0,500000
+first-trial-stress,web,simple,1,base trial,121900,,125700,3800,3.117,0,4,0,500000,500000
+first-trial-stress,web,simple,2,trial base,107900,,125400,17500,16.219,0,4,0,500000,500000
+first-trial-stress,web,simple,3,base trial,119100,,122500,3400,2.855,0,4,0,500000,500000
+first-trial-stress,web,simple,4,trial base,109400,,128500,19100,17.459,0,4,0,500000,500000
+first-trial-stress,web,simple,5,base trial,116100,,129500,13400,11.542,0,4,0,500000,500000
+first-trial-stress,web,simple,6,trial base,108400,,119700,11300,10.424,0,4,0,500000,500000
+first-trial-stress,web,simple,7,base trial,111500,,126400,14900,13.363,0,4,0,500000,500000
+first-trial-stress,web,simple,8,trial base,112500,,121600,9100,8.089,0,4,0,500000,500000
+first-trial-stress,web,simple,9,base trial,109400,,124600,15200,13.894,0,4,0,500000,500000
+first-trial-stress,web,simple,10,trial base,110500,,128300,17800,16.109,0,4,0,500000,500000
+first-trial-stress,web,simple,11,base trial,110700,,126600,15900,14.363,0,4,0,500000,500000
+first-trial-stress,web,simple,12,trial base,114600,,139200,24600,21.466,0,4,0,500000,500000
+first-trial-stress,web,running,1,trial base,123200,,139100,15900,12.906,0,4,0,500000,500000
+first-trial-stress,web,running,2,base trial,140700,,153000,12300,8.742,0,4,0,500000,500000
+first-trial-stress,web,running,3,trial base,151200,,148000,-3200,-2.116,0,4,0,500000,500000
+first-trial-stress,web,running,4,base trial,125400,,140400,15000,11.962,0,4,0,500000,500000
+first-trial-stress,web,running,5,trial base,136500,,155500,19000,13.919,0,4,0,500000,500000
+first-trial-stress,web,running,6,base trial,121300,,135400,14100,11.624,0,4,0,500000,500000
+first-trial-stress,web,running,7,trial base,121900,,147800,25900,21.247,0,4,0,500000,500000
+first-trial-stress,web,running,8,base trial,159000,,135700,-23300,-14.654,0,4,0,500000,500000
+first-trial-stress,web,running,9,trial base,119800,,133700,13900,11.603,0,4,0,500000,500000
+first-trial-stress,web,running,10,base trial,125300,,140200,14900,11.891,0,4,0,500000,500000
+first-trial-stress,web,running,11,trial base,129800,,136400,6600,5.085,0,4,0,500000,500000
+first-trial-stress,web,running,12,base trial,145300,,164400,19100,13.145,0,4,0,500000,500000
+first-trial-stress,web,mixed,1,base trial,130600,,155200,24600,18.836,0,3,1,120260,120260
+first-trial-stress,web,mixed,2,trial base,141700,,188200,46500,32.816,0,3,1,112510,112510
+first-trial-stress,web,mixed,3,base trial,134700,,166600,31900,23.682,0,3,1,123120,123120
+first-trial-stress,web,mixed,4,trial base,138900,,164300,25400,18.287,0,3,1,126030,126030
+first-trial-stress,web,mixed,5,base trial,140900,,164600,23700,16.82,0,3,1,105540,105540
+first-trial-stress,web,mixed,6,trial base,134700,,157400,22700,16.852,0,3,1,118380,118380
+first-trial-stress,web,mixed,7,base trial,132400,,166300,33900,25.604,0,3,1,141700,141700
+first-trial-stress,web,mixed,8,trial base,132800,,164600,31800,23.946,0,3,1,128920,128920
+first-trial-stress,web,mixed,9,base trial,132700,,169300,36600,27.581,0,3,1,120490,120490
+first-trial-stress,web,mixed,10,trial base,140800,,186800,46000,32.67,0,3,1,115470,115470
+first-trial-stress,web,mixed,11,base trial,145600,,163500,17900,12.294,0,3,1,130890,130890
+first-trial-stress,web,mixed,12,trial base,146300,,175100,28800,19.686,0,3,1,117430,117430
+first-trial-stress,web,varied,1,trial base,183500,,222700,39200,21.362,0,3,1,43870,43870
+first-trial-stress,web,varied,2,base trial,187100,,231900,44800,23.944,0,3,1,41480,41480
+first-trial-stress,web,varied,3,trial base,179400,,215100,35700,19.9,0,3,1,41300,41300
+first-trial-stress,web,varied,4,base trial,186400,,211800,25400,13.627,0,3,1,46880,46880
+first-trial-stress,web,varied,5,trial base,187600,,235600,48000,25.586,0,3,1,48450,48450
+first-trial-stress,web,varied,6,base trial,183900,,212900,29000,15.769,0,3,1,33310,33310
+first-trial-stress,web,varied,7,trial base,176500,,217900,41400,23.456,0,3,1,42770,42770
+first-trial-stress,web,varied,8,base trial,182900,,230200,47300,25.861,0,3,1,45410,45410
+first-trial-stress,web,varied,9,trial base,180800,,221700,40900,22.622,0,3,1,39130,39130
+first-trial-stress,web,varied,10,base trial,187100,,227700,40600,21.7,0,3,1,50950,50950
+first-trial-stress,web,varied,11,trial base,175400,,213800,38400,21.893,0,3,1,44480,44480
+first-trial-stress,web,varied,12,base trial,190700,,230700,40000,20.975,0,3,1,45440,45440
+first-trial-stress,web,ledger,1,base trial,106700,,144800,38100,35.708,0,4,0,100000,500000
+first-trial-stress,web,ledger,2,trial base,104200,,160100,55900,53.647,1,4,0,100000,500000
+first-trial-stress,web,ledger,3,base trial,102600,,135900,33300,32.456,0,4,0,100000,500000
+first-trial-stress,web,ledger,4,trial base,103800,,143100,39300,37.861,0,4,0,100000,500000
+first-trial-stress,web,ledger,5,base trial,105400,,166400,61000,57.875,1,4,0,100000,500000
+first-trial-stress,web,ledger,6,trial base,104000,,138500,34500,33.173,0,4,0,100000,500000
+first-trial-stress,web,ledger,7,base trial,102400,,139300,36900,36.035,0,4,0,100000,500000
+first-trial-stress,web,ledger,8,trial base,106200,,143000,36800,34.652,0,4,0,100000,500000
+first-trial-stress,web,ledger,9,base trial,104600,,135900,31300,29.924,0,4,0,100000,500000
+first-trial-stress,web,ledger,10,trial base,122500,,139200,16700,13.633,0,4,0,100000,500000
+first-trial-stress,web,ledger,11,base trial,97900,,141700,43800,44.74,0,4,0,100000,500000
+first-trial-stress,web,ledger,12,trial base,108200,,142700,34500,31.885,0,4,0,100000,500000
+first-trial-stress,web,values,1,trial base,95300,,115900,20600,21.616,0,4,0,0,500000
+first-trial-stress,web,values,2,base trial,94400,,116200,21800,23.093,0,4,0,0,500000
+first-trial-stress,web,values,3,trial base,93600,,115300,21700,23.184,0,4,0,0,500000
+first-trial-stress,web,values,4,base trial,96300,,116700,20400,21.184,0,4,0,0,500000
+first-trial-stress,web,values,5,trial base,94900,,121600,26700,28.135,0,4,0,0,500000
+first-trial-stress,web,values,6,base trial,101800,,118100,16300,16.012,0,4,0,0,500000
+first-trial-stress,web,values,7,trial base,97600,,121500,23900,24.488,0,4,0,0,500000
+first-trial-stress,web,values,8,base trial,94700,,124100,29400,31.045,0,4,0,0,500000
+first-trial-stress,web,values,9,trial base,111400,,124400,13000,11.67,0,4,0,0,500000
+first-trial-stress,web,values,10,base trial,91800,,120800,29000,31.59,0,4,0,0,500000
+first-trial-stress,web,values,11,trial base,96500,,119000,22500,23.316,0,4,0,0,500000
+first-trial-stress,web,values,12,base trial,99300,,116800,17500,17.623,0,4,0,0,500000
+first-windows,repair,workbook13,1,base trial,144032,,155457,11425,7.932,0,9,7,19957,
+first-windows,repair,workbook13,2,trial base,152466,,244647,92181,60.46,1,9,7,19957,
+first-windows,repair,workbook13,3,base trial,199283,,176209,-23074,-11.579,0,9,7,19957,
+first-windows,repair,workbook13,4,trial base,141851,,146748,4897,3.452,0,9,7,19957,
+first-windows,repair,workbook13,5,base trial,144094,,150088,5994,4.16,0,9,7,19957,
+first-windows,repair,workbook13,6,trial base,150408,,182662,32254,21.444,0,9,7,19957,
+first-windows,repair,workbook13,7,base trial,164780,,157035,-7745,-4.7,0,9,7,19957,
+first-windows,repair,workbook13,8,trial base,155010,,169754,14744,9.512,0,9,7,19957,
+first-windows,repair,workbook13,9,base trial,195799,,145102,-50697,-25.892,0,9,7,19957,
+first-windows,repair,workbook13,10,trial base,171173,,240842,69669,40.701,0,9,7,19957,
+first-windows,repair,workbook13,11,base trial,176995,,178905,1910,1.079,0,9,7,19957,
+first-windows,repair,workbook13,12,trial base,154266,,229466,75200,48.747,0,9,7,19957,
+first-windows,repair,workbook13,13,base trial,175524,,156373,-19151,-10.911,0,9,7,19957,
+first-windows,repair,workbook13,14,trial base,159495,,158605,-890,-0.558,0,9,7,19957,
+first-windows,repair,workbook13,15,base trial,189199,,163739,-25460,-13.457,0,9,7,19957,
+first-windows,repair,workbook13,16,trial base,152644,,200896,48252,31.611,0,9,7,19957,
+first-windows,repair,workbook13,17,base trial,227788,,162089,-65699,-28.842,0,9,7,19957,
+first-windows,repair,workbook13,18,trial base,153599,,175146,21547,14.028,0,9,7,19957,
+first-windows,repair,workbook13,19,base trial,155010,,148113,-6897,-4.449,0,9,7,19957,
+first-windows,repair,workbook13,20,trial base,164940,,243633,78693,47.71,0,9,7,19957,
+first-windows,repair,workbook13,21,base trial,203035,,156232,-46803,-23.052,0,9,7,19957,
+first-windows,repair,workbook13,22,trial base,143140,,158178,15038,10.506,0,9,7,19957,
+first-windows,repair,workbook13,23,base trial,146556,,162342,15786,10.771,0,9,7,19957,
+first-windows,repair,workbook13,24,trial base,174161,,224933,50772,29.152,0,9,7,19957,
+first-windows,repair,workbook15,1,trial base,233861,,228368,-5493,-2.349,0,4,8,5846,
+first-windows,repair,workbook15,2,base trial,237265,,277266,40001,16.859,0,4,8,5846,
+first-windows,repair,workbook15,3,trial base,261719,,283180,21461,8.2,0,4,8,5846,
+first-windows,repair,workbook15,4,base trial,244791,,257437,12646,5.166,0,4,8,5846,
+first-windows,repair,workbook15,5,trial base,249308,,238198,-11110,-4.456,0,4,8,5846,
+first-windows,repair,workbook15,6,base trial,220696,,238385,17689,8.015,0,4,8,5846,
+first-windows,repair,workbook15,7,trial base,229172,,317693,88521,38.626,0,4,8,5846,
+first-windows,repair,workbook15,8,base trial,301452,,246831,-54621,-18.119,0,4,8,5846,
+first-windows,repair,workbook15,9,trial base,230204,,229233,-971,-0.422,0,4,8,5846,
+first-windows,repair,workbook15,10,base trial,236822,,219196,-17626,-7.443,0,4,8,5846,
+first-windows,repair,workbook15,11,trial base,221094,,263948,42854,19.383,0,4,8,5846,
+first-windows,repair,workbook15,12,base trial,263618,,254118,-9500,-3.604,0,4,8,5846,
+first-windows,repair,workbook15,13,trial base,231627,,235420,3793,1.638,0,4,8,5846,
+first-windows,repair,workbook15,14,base trial,238218,,228532,-9686,-4.066,0,4,8,5846,
+first-windows,repair,workbook15,15,trial base,246159,,275655,29496,11.982,0,4,8,5846,
+first-windows,repair,workbook15,16,base trial,215806,,217118,1312,0.608,0,4,8,5846,
+first-windows,repair,workbook15,17,trial base,223470,,239865,16395,7.337,0,4,8,5846,
+first-windows,repair,workbook15,18,base trial,234828,,220837,-13991,-5.958,0,4,8,5846,
+first-windows,repair,workbook15,19,trial base,239233,,224394,-14839,-6.203,0,4,8,5846,
+first-windows,repair,workbook15,20,base trial,211709,,226271,14562,6.878,0,4,8,5846,
+first-windows,repair,workbook15,21,trial base,223867,,269563,45696,20.412,0,4,8,5846,
+first-windows,repair,workbook15,22,base trial,244957,,257026,12069,4.927,0,4,8,5846,
+first-windows,repair,workbook15,23,trial base,233283,,236556,3273,1.403,0,4,8,5846,
+first-windows,repair,workbook15,24,base trial,227580,,250590,23010,10.111,0,4,8,5846,

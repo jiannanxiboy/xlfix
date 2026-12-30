@@ -1,0 +1,23 @@
+{
+  "version": "148.0.7778.96",
+  "html": "1db9e74fcaf7fede81aed5a04a6799a7ee0f6ec22f70ee7bc9cae44a6baf2c6e",
+  "extension_empty_limit": true,
+  "malformed": true,
+  "cancel_analysis": true,
+  "cancel_execution": true,
+  "scratch_64k": true,
+  "changed_source": "READ",
+  "excel_fallback": [
+    4846,
+    5201,
+    4846
+  ],
+  "fast_fallback": [
+    4846,
+    6598,
+    4846
+  ],
+  "repeats": 3,
+  "offline_requests": 0,
+  "mock_origin_requests_after_html": 0
+}

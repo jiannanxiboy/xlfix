@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-__SCRIPT_HASH__' 'wasm-unsafe-eval'; style-src 'sha256-__STYLE_HASH__'; worker-src blob:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>xlfix · 工作簿修复</title>
+<style>__STYLE__</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#116354"/><path d="M9 10h18v5H9zm0 8h6v8H9z" fill="#ecfff2"/><path d="m18 22 3 3 6-7" stroke="#bdeb94" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>xlfix</div>
+  <span class="privacy"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></svg>仅在本机处理</span>
+</div></header>
+<main class="wrap">
+  <h1>Excel 工作簿修复</h1>
+  <p class="intro">先检查文件，再确认修复计划。原件始终保留，处理过程无需联网。</p>
+  <div class="grid">
+    <section id="panel">
+      <h2>工作簿</h2>
+      <label id="drop">
+        <input type="file" id="file" accept=".xls,.xlsx">
+        <svg class="book" viewBox="0 0 156 110" aria-hidden="true">
+          <ellipse cx="78" cy="98" rx="57" ry="6" fill="#ddebe3"/>
+          <g transform="rotate(-10 73 64)"><rect x="41" y="16" width="65" height="75" rx="6" fill="#a9d3ba" stroke="#438771" stroke-width="2"/></g>
+          <path d="M57 11h38l18 18v58a6 6 0 0 1-6 6H57a6 6 0 0 1-6-6V17a6 6 0 0 1 6-6Z" fill="#fff" stroke="#1a6255" stroke-width="2.4"/>
+          <path d="M95 11v14a5 5 0 0 0 5 5h13" fill="#d0edde" stroke="#1a6255" stroke-width="2.4"/>
+          <rect x="63" y="39" width="37" height="35" rx="2" fill="#eef8f3" stroke="#4d927a" stroke-width="1.6"/>
+          <path d="M63 48h37m-37 9h37m-37 9h37M76 39v35m12-35v35" stroke="#4d927a" stroke-width="1.6"/>
+          <path d="M63 39h37v9H63z" fill="#31816b"/>
+          <circle cx="111" cy="79" r="17" fill="#f8cd78" stroke="#fff" stroke-width="3"/>
+          <path d="M111 72v14m-7-7h14" stroke="#443c23" stroke-width="2.8" stroke-linecap="round"/>
+        </svg>
+        <strong id="filename">拖放工作簿到这里</strong>
+        <span class="hint" id="filesize">XLSX 或 XLS（BIFF8） · 最大 128 MiB</span>
+        <span class="choose" id="choose">选择文件</span>
+      </label>
+    </section>
+    <section class="options">
+      <h2>处理方式</h2>
+      <div class="modes">
+        <label><input type="radio" name="mode" id="repair" checked>仅修复</label>
+        <label><input type="radio" name="mode" id="optimize">修复并优化</label>
+      </div>
+      <p id="description"></p>
+      <label class="field" for="codec">XLSX 压缩方式</label>
+      <select id="codec">
+        <option value="excel">Excel 兼容 · zlib</option>
+        <option value="fast">实验对照 · 快速 Deflate</option>
+      </select>
+      <div class="buttons">
+        <button type="button" class="main" id="action" disabled>开始诊断</button>
+        <button type="button" class="main alt" id="cancel" hidden>取消处理</button>
+        <a class="main" id="download" hidden>下载副本</a>
+      </div>
+    </section>
+  </div>
+  <section id="status" hidden>
+    <div class="head"><h2 id="title" role="status"></h2><button type="button" id="clear">重新选择</button></div>
+    <p id="details"></p>
+    <div class="track" id="track" hidden></div>
+    <div id="findings"></div>
+    <label id="risk" hidden><input id="confirm" type="checkbox">我已核对标为“需确认”的操作，了解可能丢失的内容，确认生成副本。</label>
+    <div id="metrics"></div>
+  </section>
+  <footer><span>xlfix · v0.2 客户端协议</span><span>仅用于可信文件，暂不支持加密或宏工作簿。</span></footer>
+</main>
+<script type="module">__SCRIPT__</script>
+</body>
+</html>

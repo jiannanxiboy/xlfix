@@ -1,0 +1,25 @@
+16.0 20625
+opening workbook4.xlsx
+failed 97ms Unable to get the Open property of the Workbooks class
+opening workbook2.xlsx
+failed 25ms Unable to get the Open property of the Workbooks class
+opening workbook1.xlsx
+failed 25ms Unable to get the Open property of the Workbooks class
+opening workbook6.xlsx
+failed 13ms Unable to get the Open property of the Workbooks class
+opening workbook3.xlsx
+failed 26ms Unable to get the Open property of the Workbooks class
+opening workbook9.xlsx
+failed 321ms Unable to get the Open property of the Workbooks class
+opening workbook5.xls
+failed 59ms Office has detected a problem with this file. To help protect your computer this file cannot be opened.
+opening workbook12.xls
+failed 555ms Unable to get the Open property of the Workbooks class
+opening workbook11.xlsx
+ok 29479ms sheets=48 repair= saved=True styles=2773 names=49753
+opening workbook10.xlsx
+ok 1366ms sheets=10 repair= saved=True styles=1425 names=52678
+opening workbook7.xlsx
+ok 10369ms sheets=46 repair= saved=True styles=110 names=131543
+opening workbook8.xlsx
+ok 49238ms sheets=18 repair= saved=True styles=78 names=38935

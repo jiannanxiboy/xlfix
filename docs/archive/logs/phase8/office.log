@@ -1,0 +1,31 @@
+16.0 20625
+opening workbook4.xlsx
+ok 352ms sheets=1 repair= saved=True styles=47 names=2
+opening workbook1.xlsx
+ok 40ms sheets=1 repair= saved=True styles=47 names=3
+opening workbook2.xlsx
+ok 47ms sheets=3 repair= saved=True styles=47 names=2
+opening workbook6.xlsx
+ok 40ms sheets=1 repair= saved=True styles=47 names=0
+opening workbook3.xlsx
+ok 44ms sheets=1 repair= saved=True styles=1147 names=2
+opening workbook5.xls
+ok 66ms sheets=13 repair= saved=True styles=42 names=0
+opening workbook9.xlsx
+ok 851ms sheets=15 repair= saved=True styles=54 names=25
+opening workbook12.xls
+ok 1675ms sheets=23 repair= saved=True styles=519 names=23
+opening workbook8.xlsx
+ok 2385ms sheets=18 repair= saved=True styles=78 names=32701
+opening workbook14.xlsx
+ok 1611ms sheets=18 repair= saved=True styles=78 names=32701
+opening workbook11.xlsx
+ok 5352ms sheets=48 repair= saved=True styles=2773 names=11588
+opening workbook10.xlsx
+ok 1001ms sheets=10 repair= saved=True styles=1425 names=35049
+opening workbook15.xlsx
+ok 12439ms sheets=12 repair= saved=True styles=102 names=3031
+opening workbook13.xlsx
+ok 20336ms sheets=16 repair= saved=True styles=9962 names=12
+opening workbook7.xlsx
+ok 4640ms sheets=46 repair= saved=True styles=110 names=49220

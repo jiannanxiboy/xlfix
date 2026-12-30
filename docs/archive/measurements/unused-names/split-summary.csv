@@ -1,0 +1,7 @@
+sample,group,open_median_ms,open_delta_ms,open_change_pct,faster_rounds,calc_median_ms,calc_delta_ms,calc_change_pct,checked,different,errors
+7,control,3310,0,0.0,0,3904,0,0.0,1313567,0,165
+7,codes,2895,-415,-12.54,3,3956,52,1.33,1313567,0,165
+7,rest,3320,10,0.3,1,3989,85,2.18,1313567,0,165
+10,control,826,0,0.0,0,427,0,0.0,81627,0,7
+10,codes,684,-142,-17.19,3,404,-23,-5.39,81627,0,7
+10,rest,780,-46,-5.57,3,389,-38,-8.9,81627,0,7
